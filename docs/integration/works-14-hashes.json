@@ -1,0 +1,16 @@
+[
+  {
+    "source": "FUSION PARK(FUSION选品会开幕视频)_1.mp4",
+    "path": "assets/videos/fusion-opening.mp4",
+    "bytes": 13947118,
+    "sha256": "0e50fd02a9d36f4470991da9487d734dd1dd3de84094b0a273262297ed126a57",
+    "unchanged": true
+  },
+  {
+    "source": "黄湖雁鸭.mp4",
+    "path": "assets/videos/huanghu-wildfowl.mp4",
+    "bytes": 13840353,
+    "sha256": "c4e82b8c5093c7b8bb7fa7c216a1c816ed99893f30a5353b6505fcae91045f50",
+    "unchanged": true
+  }
+]

@@ -2,9 +2,28 @@
 
 本轮继续更新同一分支 integrate-approved-portfolio 和同一 PR #15，不创建重复 PR，不合并 main。
 
-预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=gemini-13
+预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=works-14
 
-## 本轮：接入最新双子星原视频（gemini-13）
+## 本轮：FUSION和黄湖雁鸭接入，五部视频齐全（works-14）
+
+用户本次两份附件已逐字节接入，不重剪、不转码、不静音：
+- FUSION PARK(FUSION选品会开幕视频)_1.mp4 → assets/videos/fusion-opening.mp4，13,947,118B，34.28秒，1920×1080，H.264/AAC双声道48kHz；SHA-256 0e50fd02a9d36f4470991da9487d734dd1dd3de84094b0a273262297ed126a57。
+- 黄湖雁鸭.mp4 → assets/videos/huanghu-wildfowl.mp4，13,840,353B，32.72秒，1920×1080，H.264/AAC双声道48kHz；SHA-256 c4e82b8c5093c7b8bb7fa7c216a1c816ed99893f30a5353b6505fcae91045f50。
+
+五部顺序不变，现均有封面和视频。第3部保持上一轮最新双子星固定原文件地址，第2/4部与所有封面不改。继续使用白圆播放按钮和原生控制栏；只修改数据路径与资源，不改布局/播放器/导航/轮盘逻辑。公共入口升级缓存版本。
+
+Chromium本地HTTP实际检查：
+- 1440×900：两支均完整播放至ended。FUSION857帧、黄湖雁鸭818帧，0丢帧；仅播放前initial waiting，没有playing后的再次waiting/stalled。单次点击首帧约87.1/41.3ms，playing约103.6/82.9ms。
+- 390×844触屏仿真：两支各约5秒、各137帧，0丢帧；首帧约83.4/39.9ms，playing约100.4/67.0ms。未测试手机整支或实机。
+- 轮盘和详情打开0视频请求，只在点击圆形按钮后请求对应新文件；默认FUSION，五部数据均有cover/video。先显示原封面，播放后按钮隐藏；音量1、muted=false、AAC解码字节>0。
+- X关闭清除src，分别回轮盘01/05，JS错误0。封面和视频与原附件一致，哈希/语法/Git差异通过。
+- 第二次播放的测试探针重复绑定导致原始事件表有成对条目，不将其视为额外缓冲；生产代码没有增加监听器。采样脚本不提交。
+
+本轮没有在受网络限制的实际预览域名测量线上首帧/缓冲；这些单次本地样本不代表真实网络、所有手机或人工听音验收。原媒体、摘要和两张截图为有意保留。
+
+[数据](docs/integration/works-14-checks.json) · [原文件校验](docs/integration/works-14-hashes.json) · [FUSION桌面实播](docs/integration/previews/works-14/fusion-desktop.png) · [黄湖雁鸭手机视口实播](docs/integration/previews/works-14/huanghu-mobile.png)。
+
+## 历史：接入最新双子星原视频（gemini-13）
 
 唯一有效版本为用户本次上传「22.12.12 双子星出走计划_1.mp4」，此前所有双子星附件作废。已成功读取并逐字节保存为media-sources/gemini-revised.mp4，33,331,700B，1920×1080，67.4674秒，H.264 + AAC双声道48kHz。SHA-256：6cd91a07748ffa2dbaa501d28cd84db10206c88ecf4a496c8c10b62858c4bdf5，与附件一致，无压缩、转码、重剪或静音。moov位于文件前部，未改写文件。
 

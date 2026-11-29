@@ -1,0 +1,150 @@
+[
+  {
+    "width": 1440,
+    "samples": [
+      {
+        "start": 2180.1999999955297,
+        "events": [
+          {
+            "type": "waiting",
+            "ms": 8.100000001490116
+          },
+          {
+            "type": "playing",
+            "ms": 103.60000000149012
+          },
+          {
+            "type": "ended",
+            "ms": 34455.10000000149
+          }
+        ],
+        "firstFrameMs": 87.10000000447053,
+        "id": "placeholder-01",
+        "src": "assets/videos/fusion-opening.mp4",
+        "duration": 34.28,
+        "width": 1920,
+        "height": 1080,
+        "muted": false,
+        "volume": 1,
+        "audioBytes": 810514,
+        "ended": true,
+        "totalFrames": 857,
+        "droppedFrames": 0
+      },
+      {
+        "start": 40141.10000000149,
+        "events": [
+          {
+            "type": "waiting",
+            "ms": 11.599999994039536
+          },
+          {
+            "type": "waiting",
+            "ms": 11.599999994039536
+          },
+          {
+            "type": "playing",
+            "ms": 82.89999999850988
+          },
+          {
+            "type": "playing",
+            "ms": 82.89999999850988
+          },
+          {
+            "type": "ended",
+            "ms": 32861.09999999404
+          },
+          {
+            "type": "ended",
+            "ms": 32861.19999999553
+          }
+        ],
+        "firstFrameMs": 41.29999999851134,
+        "id": "placeholder-05",
+        "src": "assets/videos/huanghu-wildfowl.mp4",
+        "duration": 32.72,
+        "width": 1920,
+        "height": 1080,
+        "muted": false,
+        "volume": 1,
+        "audioBytes": 774609,
+        "ended": true,
+        "totalFrames": 818,
+        "droppedFrames": 0
+      }
+    ],
+    "requests": [
+      "http://127.0.0.1:8010/assets/videos/fusion-opening.mp4",
+      "http://127.0.0.1:8010/assets/videos/huanghu-wildfowl.mp4"
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "samples": [
+      {
+        "start": 1892.6000000014901,
+        "events": [
+          {
+            "type": "waiting",
+            "ms": 9.200000002980232
+          },
+          {
+            "type": "playing",
+            "ms": 100.39999999850988
+          }
+        ],
+        "firstFrameMs": 83.39999999850988,
+        "id": "placeholder-01",
+        "src": "assets/videos/fusion-opening.mp4",
+        "duration": 34.28,
+        "width": 1920,
+        "height": 1080,
+        "muted": false,
+        "volume": 1,
+        "audioBytes": 132768,
+        "ended": false,
+        "totalFrames": 137,
+        "droppedFrames": 0
+      },
+      {
+        "start": 10535.80000000447,
+        "events": [
+          {
+            "type": "waiting",
+            "ms": 9.5
+          },
+          {
+            "type": "waiting",
+            "ms": 9.5
+          },
+          {
+            "type": "playing",
+            "ms": 67
+          },
+          {
+            "type": "playing",
+            "ms": 67
+          }
+        ],
+        "firstFrameMs": 39.89999999553038,
+        "id": "placeholder-05",
+        "src": "assets/videos/huanghu-wildfowl.mp4",
+        "duration": 32.72,
+        "width": 1920,
+        "height": 1080,
+        "muted": false,
+        "volume": 1,
+        "audioBytes": 133268,
+        "ended": false,
+        "totalFrames": 137,
+        "droppedFrames": 0
+      }
+    ],
+    "requests": [
+      "http://127.0.0.1:8010/assets/videos/fusion-opening.mp4",
+      "http://127.0.0.1:8010/assets/videos/huanghu-wildfowl.mp4"
+    ],
+    "errors": []
+  }
+]

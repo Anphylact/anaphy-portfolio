@@ -4,7 +4,7 @@
 
 ## 预览
 
-https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=gemini-13
+https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=works-14
 
 使用当前 ChatGPT 账号访问；该独立预览不覆盖正式网站或旧原型。
 
@@ -51,7 +51,7 @@ ABOUT模块展开及关闭途中隐藏、禁用NEXT；返回五圆环概览后�
 
 ## 本轮真实视频接入状态
 
-五部顺序为FUSION、湖南旅发大会、双子星、重视生物安全、黄湖雁鸭。普通WORKS入口默认FUSION，详情/返回仍保留选中状态。湖南旅发大会、双子星、重视生物安全已接入，FUSION和黄湖雁鸭等待网页播放版。双子星以最新的「22.12.12 双子星出走计划_1.mp4」为准，所有先前版本作废。五张原图封面继续用于轮盘和详情poster。
+五部顺序为FUSION、湖南旅发大会、双子星、重视生物安全、黄湖雁鸭。普通WORKS入口默认FUSION，详情/返回仍保留选中状态。五部视频现已全部接入：FUSION、湖南旅发大会、双子星、重视生物安全、黄湖雁鸭。FUSION使用新上传的开幕视频_1，黄湖雁鸭使用新上传的黄湖雁鸭.mp4。双子星以最新的「22.12.12 双子星出走计划_1.mp4」为准，所有先前版本作废。五张原图封面继续用于轮盘和详情poster。
 
 双子星33,331,700B原文件放在media-sources/gemini-revised.mp4，数据中使用固定Git提交的公开媒体URL，按需播放且支持HTTP字节范围；不将大媒体复制进Sites静态发布包。公开仓库媒体源属于预览依赖，后续可将video字符串换为正式媒体CDN地址，无需改播放器。文件没有重剪、转码或静音，原文件哈希与验收见INTEGRATION-GUIDE.md。
 
