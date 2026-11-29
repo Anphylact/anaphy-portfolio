@@ -4,7 +4,7 @@
 
 ## 预览
 
-https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=copy-15
+https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=headings-16
 
 使用当前 ChatGPT 账号访问；该独立预览不覆盖正式网站或旧原型。
 
@@ -23,7 +23,7 @@ python3 -m http.server 8000 --bind 127.0.0.1
 - project.html：作品详情内可循环切换上一部/下一部；关闭恢复最后浏览的作品。视频仅点击播放时加载，换片/关闭释放源。
 - assets/css/site.css、assets/js/site.js：纵向位移、吸附、单一固定指示横杠、双语导航及页面桥接。
 
-NEXT 使用双层白色小折角；左上角只保留品牌文字，不再有加号或重复菜单。桌面轮盘统一缩小至原视觉尺寸的 90%，手机尺寸不变。
+NEXT 使用双层白色小折角；左上角只保留品牌文字，不再有加号或重复菜单。WORKS新增中文页面标题，当前作品名与轮盘下移；轮盘按安全舞台等比例拟合，为右侧导航及底部按钮留空。三页主标题与固定品牌标识使用统一左边线。
 
 顺序 HOME → WORKS → ABOUT → CONTACT → HOME。NEXT 和允许区域的鼠标滚轮播放约 1 秒整页位移；CONTACT 的按钮显示 BACK TO HOME / 返回首页，沿现有轨道约 1 秒向上回卷经过 ABOUT、WORKS 到 HOME；右侧导航直接定位目标，只有指示横杠平滑移动。向上滚轮可返回上一章。
 

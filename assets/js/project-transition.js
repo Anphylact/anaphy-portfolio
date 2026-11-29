@@ -84,7 +84,7 @@
       animate(clone, [{ opacity: 1, offset: 0 }, { opacity: 1, offset: .78 }, { opacity: 0, offset: 1 }], { easing: 'linear' });
       recordStyle(source, 'visibility', 'hidden');
       const remaining = [...carousel.querySelectorAll('.circular-carousel__card')].filter(node => node !== source);
-      for (const node of [...remaining, ...doc.querySelectorAll('#app > h1, #app > .controls, #site-brand')]) animate(node, [{ opacity: 1, offset: 0 }, { opacity: 0, offset: .36 }, { opacity: 0, offset: 1 }]);
+      for (const node of [...remaining, ...doc.querySelectorAll('#app > .current-project-title, #app > .controls, #site-brand')]) animate(node, [{ opacity: 1, offset: 0 }, { opacity: 0, offset: .36 }, { opacity: 0, offset: 1 }]);
       const detailDoc = frame.contentDocument;
       for (const node of revealNodes(detailDoc)) {
         // A transformed header would make its fixed X scroll with the header on short phones.

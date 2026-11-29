@@ -2,9 +2,23 @@
 
 本轮继续更新同一分支 integrate-approved-portfolio 和同一 PR #15，不创建重复 PR，不合并 main。
 
-预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=copy-15
+预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=headings-16
 
-## 本轮：用户确认文案与名称优先排版（copy-15）
+## 本轮：三页中文主标题与共享品牌标识（headings-16）
+
+统一左上固定标识：HOME保留GAO MINGYUAN，其余为GAO MINGYUAN / WORKS、ABOUT、CONTACT。桌面left=4.5vw、top=32px、12px/400；手机left=24px、top=24px、11px/400。三页中文主标题共享左边线，英文为辅助字号；作品切换不改变小字标识。
+
+WORKS新增「作品 / WORKS」h1，当前作品名改为较小h2，并与轮盘整体下移；可用舞台统一拟合缩小，3D几何/曲率/透视/惯性/数据不改。桌面为导航留160px，手机40px；切换控件仍以viewport居中，NEXT保持原位。实际所有测试宽度中舞台与导航点击区间隔桌面32px、手机23px，轮盘舞台→作品切换20px、作品切换→NEXT桌面28px/手机30px。详情页排版未改，只有共享动画选择器适配新h2。
+
+ABOUT初始改为「关于我 / ABOUT ME → 影像创作者 → 高明媛 · GAO MINGYUAN → 剪辑 · 摄影 · 导演」。仅整合章启用稳定字号与整体transform移动，沿原展开进度移动/缩小并原路恢复；五个模块图形、路径、内容与节奏保持。320px短屏PROFILE概览起点稍下移，避免新增文字重叠；独立原型不启用新分支。
+
+CONTACT新增「联系 / CONTACT」，邀请语中文「让我们一起创造」，英文辅助；保留原对焦、快门、联系方式布局规则和占位状态。短屏CONTACT沿用独立滚动，不压缩文字。
+
+实际本地HTTP Chromium：1920×1080、1440×900、1366×768、390×844、320×568检查标题左边线、品牌字号/字重/固定位置、WORKS安全区和按钮点击区，无横向溢出。1440/1366/390/320实际打开作品并X返回选中项，ABOUT逐一展开/关闭五模块且NEXT隐藏恢复，CONTACT拍摄后focused，无JS错误，轮盘/详情0视频预加载。五作品详情原文/顺序/奖项及返回05状态另逐尺寸回归。手机为触屏仿真，不宣称真实设备或新增性能数据；线上域名受执行网络限制未进行线上浏览器复核。
+
+[桌面作品](docs/integration/previews/headings-16/works-1440.png) · [手机作品](docs/integration/previews/headings-16/works-390.png) · [桌面关于](docs/integration/previews/headings-16/about-1440.png) · [手机关于](docs/integration/previews/headings-16/about-390.png) · [桌面联系](docs/integration/previews/headings-16/contact-focused-1440.png) · [手机联系](docs/integration/previews/headings-16/contact-focused-390.png) · [验收记录](docs/integration/headings-16-checks.json)。
+
+## 历史：用户确认文案与名称优先排版（copy-15）
 
 五部作品按用户原文填写title/role/description；轮盘和详情同一数据源，旅发大会名称统一为「湖南省旅发大会地铁大屏宣传片」。顺序保持FUSION→旅发大会→双子星→生物安全→黄湖雁鸭，普通WORKS默认FUSION；媒体ID、cover、video与上一版逐项一致。
 

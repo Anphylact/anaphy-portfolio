@@ -1,0 +1,90 @@
+{
+  "scope": "PR #15 overview headings only",
+  "browser": "Local HTTP Chromium; mobile viewport/touch emulation, not physical devices",
+  "layout": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "navigationGap": 32,
+      "sceneToControlsGap": 20,
+      "controlsToNextGap": 28,
+      "sharedBrand": true,
+      "alignedTitles": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "navigationGap": 32,
+      "sceneToControlsGap": 20,
+      "controlsToNextGap": 28,
+      "sharedBrand": true,
+      "alignedTitles": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "navigationGap": 32,
+      "sceneToControlsGap": 20,
+      "controlsToNextGap": 28,
+      "sharedBrand": true,
+      "alignedTitles": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "navigationGap": 23,
+      "sceneToControlsGap": 20,
+      "controlsToNextGap": 30,
+      "sharedBrand": true,
+      "alignedTitles": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "navigationGap": 23,
+      "sceneToControlsGap": 20,
+      "controlsToNextGap": 30,
+      "sharedBrand": true,
+      "alignedTitles": true
+    }
+  ],
+  "interaction": [
+    {
+      "width": 1440,
+      "height": 900,
+      "detailReturn": true,
+      "aboutAllFive": true,
+      "contactState": "focused",
+      "mediaRequests": 0,
+      "errors": []
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "detailReturn": true,
+      "aboutAllFive": true,
+      "contactState": "focused",
+      "mediaRequests": 0,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "detailReturn": true,
+      "aboutAllFive": true,
+      "contactState": "focused",
+      "mediaRequests": 0,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "detailReturn": true,
+      "aboutAllFive": true,
+      "contactState": "focused",
+      "mediaRequests": 0,
+      "errors": []
+    }
+  ],
+  "limits": "Hosted preview domain blocked by execution network; no online browser verification or new performance benchmark claimed. 320px short CONTACT retains independent scroll."
+}

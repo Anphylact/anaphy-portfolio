@@ -59,7 +59,8 @@
       const existing=document.querySelector('.name, .masthead > span:first-child, .signature > span:first-child');
       const brand=existing||document.createElement('span');brand.id='site-brand';
       if(existing){if(chapter==='home')brand.firstChild.textContent='GAO MINGYUAN';}
-      else{brand.textContent='GAO MINGYUAN';brand.className='site-brand-new';document.body.append(brand);}
+      else{brand.className='site-brand-new';document.body.append(brand);}
+      if(chapter!=='home')brand.textContent=`GAO MINGYUAN / ${chapter.toUpperCase()}`;
       document.addEventListener('click',event=>{
         const a=event.target.closest('a[href]');
         if(!a||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||a.hasAttribute('download')||(a.target&&a.target!=='_self'))return;

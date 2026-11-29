@@ -101,6 +101,7 @@
     const overview = mobile
       ? [[.68,.53,1.30],[.78,.31,.88],[.28,.67,1.15],[.72,.80,.87],[.24,.40,.70]]
       : [[.56,.35,1.30],[.82,.23,.88],[.80,.65,1.34],[.47,.77,.87],[.25,.21,.66]];
+    if(root.dataset.chapterHeading&&mobile&&H<700)overview[4]=[.24,.43,.70];
     return { mobile, R, origin, edge, overview };
   }
   let mobileName = null;
@@ -155,6 +156,14 @@
       node.style.transform=`translate(${dx}px,${dy}px) scale(${sx},${sy})`;
     });
   }
+  function renderChapterIdentity(layout) {
+    // Integrated chapter only: stable type metrics, one continuous group transform.
+    const mobile=W<=650,short=mobile&&H<700;
+    const left=mobile?24:W*.045,startY=short?80:mobile?88:96;
+    const endY=mobile?64:Math.max(64,H*.073),scale=mix(1,mobile?.48:.44,layout);
+    identity.style.transform=`translate(${left}px,${mix(startY,endY,layout)}px) scale(${scale})`;
+    identity.querySelector('.latin').style.opacity=String(1-phase(progress,0,.70));
+  }
   function render() {
     const { mobile, R, origin, edge, overview } = positions();
     const layout = phase(progress, 0, .85), morph = phase(progress, .24, .90);
@@ -206,7 +215,7 @@
       }
     });
     root.style.setProperty('--overview-label-scale', mix(1.30, 1, layout));
-    if(mobile)renderMobileIdentity(layout);else{clearMobileIdentity();legacyIdentity(identity,false,layout);}
+    if(root.dataset.chapterHeading)renderChapterIdentity(layout);else if(mobile)renderMobileIdentity(layout);else{clearMobileIdentity();legacyIdentity(identity,false,layout);}
     identity.querySelector('.role').style.opacity = String(1 - phase(progress, 0, .45));
     identity.querySelector('.role').style.visibility = progress > .8 ? 'hidden' : 'visible';
     const textProgress = phase(progress, .40, .94);

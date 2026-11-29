@@ -81,11 +81,11 @@ function Works() {
     else location.href = destination;
   };
   if (!projects.length) return <>
-    <h1>暂时还没有作品</h1>
+    <h2 className="current-project-title">暂时还没有作品</h2>
     <nav className="controls" aria-label="作品切换"><button disabled aria-label="上一个作品">←</button><span id="counter">00 / 00</span><button disabled aria-label="下一个作品">→</button></nav>
   </>;
   return <>
-    <h1 key={selected}>{items[selected].title}</h1>
+    <h2 className="current-project-title" key={selected}>{items[selected].title}</h2>
     <div className="installation" ref={region}>
       <CircularCarousel apiRef={api} initialIndex={initialIndex} items={items} preset="cylinder" intro="none"
         cardWidth={width} visualScale={visualScale} aspectRatio={16 / 9} gap={width * .10} curve={1} tilt={-2}
