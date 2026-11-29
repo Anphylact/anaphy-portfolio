@@ -1,0 +1,128 @@
+[
+  {
+    "width": 1440,
+    "geometry": {
+      "frame": {
+        "x": 511.421875,
+        "y": 249.34375,
+        "width": 768.578125,
+        "height": 432.3125,
+        "top": 249.34375,
+        "right": 1280,
+        "bottom": 681.65625,
+        "left": 511.421875
+      },
+      "media": {
+        "x": 511.421875,
+        "y": 249.34375,
+        "width": 768.578125,
+        "height": 432.3125,
+        "top": 249.34375,
+        "right": 1280,
+        "bottom": 681.65625,
+        "left": 511.421875
+      },
+      "button": {
+        "x": 867.703125,
+        "y": 437.5,
+        "width": 56,
+        "height": 56,
+        "top": 437.5,
+        "right": 923.703125,
+        "bottom": 493.5,
+        "left": 867.703125
+      },
+      "background": "rgb(255, 255, 255)",
+      "radius": "50%",
+      "text": ""
+    },
+    "requests": [
+      "http://127.0.0.1:8010/assets/videos/hunan-tourism-screen.mp4"
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "geometry": {
+      "frame": {
+        "x": 24,
+        "y": 469.578125,
+        "width": 326,
+        "height": 183.375,
+        "top": 469.578125,
+        "right": 350,
+        "bottom": 652.953125,
+        "left": 24
+      },
+      "media": {
+        "x": 24,
+        "y": 469.578125,
+        "width": 326,
+        "height": 183.375,
+        "top": 469.578125,
+        "right": 350,
+        "bottom": 652.953125,
+        "left": 24
+      },
+      "button": {
+        "x": 163,
+        "y": 537.265625,
+        "width": 48,
+        "height": 48,
+        "top": 537.265625,
+        "right": 211,
+        "bottom": 585.265625,
+        "left": 163
+      },
+      "background": "rgb(255, 255, 255)",
+      "radius": "50%",
+      "text": ""
+    },
+    "requests": [
+      "http://127.0.0.1:8010/assets/videos/hunan-tourism-screen.mp4"
+    ],
+    "errors": []
+  },
+  {
+    "width": 320,
+    "geometry": {
+      "frame": {
+        "x": 24,
+        "y": 504.375,
+        "width": 256,
+        "height": 144,
+        "top": 504.375,
+        "right": 280,
+        "bottom": 648.375,
+        "left": 24
+      },
+      "media": {
+        "x": 24,
+        "y": 504.375,
+        "width": 256,
+        "height": 144,
+        "top": 504.375,
+        "right": 280,
+        "bottom": 648.375,
+        "left": 24
+      },
+      "button": {
+        "x": 128,
+        "y": 552.375,
+        "width": 48,
+        "height": 48,
+        "top": 552.375,
+        "right": 176,
+        "bottom": 600.375,
+        "left": 128
+      },
+      "background": "rgb(255, 255, 255)",
+      "radius": "50%",
+      "text": ""
+    },
+    "requests": [
+      "http://127.0.0.1:8010/assets/videos/hunan-tourism-screen.mp4"
+    ],
+    "errors": []
+  }
+]

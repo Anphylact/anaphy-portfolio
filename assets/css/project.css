@@ -24,7 +24,6 @@ video[hidden],.placeholder[hidden],.project-poster[hidden],.play-video[hidden]{d
 .placeholder span{font-size:11px;letter-spacing:2px;opacity:.6}
 .placeholder p{font-size:clamp(18px,1.6vw,24px);margin:18px 0 10px;font-weight:400}
 .placeholder small{font-size:12px;opacity:.7}
-.video-note{font-size:12px;opacity:.7;line-height:1.6;margin:12px 0 0}
 .project-navigation{display:flex;align-items:center;justify-content:center;gap:28px;min-width:0;margin-top:28px}
 .project-navigation button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;min-width:48px;padding:8px;border:0;background:transparent;color:white;cursor:pointer;font:12px Arial,"Microsoft YaHei",sans-serif}
 .project-navigation svg{width:20px;height:20px;flex:none}
@@ -34,7 +33,10 @@ video[hidden],.placeholder[hidden],.project-poster[hidden],.play-video[hidden]{d
 .project-nav-label{display:flex;flex-direction:column;gap:4px;font-size:12px}
 .project-nav-label [lang="en"]{font-size:11px;letter-spacing:.5px}
 .project-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}
-.play-video{position:absolute;inset:0;z-index:2;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;border:0;background:transparent;color:white;cursor:pointer;font-size:14px;text-shadow:0 1px 3px #001f70}
+.play-video{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;display:grid;place-items:center;width:56px;height:56px;padding:15px;border:0;border-radius:50%;background:white;color:#001f70;cursor:pointer;box-shadow:0 2px 12px #0004;touch-action:manipulation}
+.play-video svg{display:block;width:24px;height:24px;fill:currentColor;pointer-events:none}
+.play-video:hover{box-shadow:0 3px 16px #0006}
+@media(max-width:650px){.play-video{width:48px;height:48px;padding:11px}}
 @media(max-width:900px){main{grid-template-columns:1fr;gap:28px}.project-content{justify-content:flex-start}.project-role{font-size:28px}h1{font-size:24px}}
 @media(max-width:650px){
   :root{--project-left:max(24px,env(safe-area-inset-left,0px));--project-right:max(40px,env(safe-area-inset-right,0px))}

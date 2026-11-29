@@ -38,7 +38,7 @@
     function animate(node, frames, options = {}) {
       const a = node.animate(frames, { duration, easing, fill: 'both', ...options }); a.pause(); a.currentTime = 0; animations.push(a); return a;
     }
-    function revealNodes(doc) { return [doc.querySelector('header'), doc.querySelector('.information'), doc.querySelector('.video-note'), doc.querySelector('.project-navigation')].filter(Boolean); }
+    function revealNodes(doc) { return [doc.querySelector('header'), doc.querySelector('.information'), doc.querySelector('.project-navigation')].filter(Boolean); }
     function targetRect(ensureVisible) {
       const box = frame.contentDocument.querySelector('.video-frame');
       // The approved stacked mobile layout may put the video below the fold.

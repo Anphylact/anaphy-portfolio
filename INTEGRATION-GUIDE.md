@@ -2,9 +2,21 @@
 
 本轮继续更新同一分支 integrate-approved-portfolio 和同一 PR #15，不创建重复 PR，不合并 main。
 
-预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=covers-11
+预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=player-12
 
-## 本轮：ZIP原图封面（covers-11）
+## 本轮：简化详情播放器（player-12）
+
+删除video-note元素及其样式、文本更新、playing监听和共享动画选择器，不留视频下方提示或占位高度。播放失败仍沿用画框内部的错误处理；不再在视频下方输出加载/自动播放说明。
+
+中央PLAY VIDEO文字换为白色圆形按钮和深蓝色右三角，浅色封面上使用轻微阴影。桌面56px、手机48px，保留双语aria-label、键盘焦点及触摸操作。点击前仍无video.src；点击才加载并播放、立即隐藏中央按钮，暂停后不重新覆盖原生controls。所有作品共用同一模板，没有视频的作品仍只有封面，不提供假播放入口。
+
+Chromium本地HTTP：1440×900、390×844、320×844。测量media高度与video-frame高度一致，无提示留白；圆形按钮中心与画框中心误差<1px，白底、50%圆角、按钮无可见文字。进入详情0视频请求，桌面Enter/手机tap后真实播放旅发大会，仅请求对应文件；原生controls保留、中央按钮播放/暂停后均隐藏。全部5部循环切换无src残留、无提示元素和JS错误；X关闭保持02。实际查看桌面/手机截图，语法与Git差异检查通过。
+
+未改变封面、视频字节/原声、作品内容、轮盘或其他章节设计。没有新增循环或滤镜；本轮未声称线上性能或实机验收。
+
+[桌面播放前](docs/integration/previews/player-12/before-1440.png) · [手机播放前](docs/integration/previews/player-12/before-390.png) · [手机原生控制栏](docs/integration/previews/player-12/playing-390.png) · [检查记录](docs/integration/player-12-checks.json)。
+
+## 历史：ZIP原图封面（covers-11）
 
 五张封面已从作品集封面.zip逐字节取出，未重绘、裁剪、重编码或修改视频内容。按文件名对应现有顺序：FUSION→旅发大会→双子星→重视生物安全→黄湖雁鸭。轮盘、详情播放前img及video.poster共用同一cover字段。取消轮盘旧的grayscale(1)滤镜，让封面与详情保持用户原色；不改轮盘的几何、尺寸、透视、惯性或共享展开逻辑。
 
