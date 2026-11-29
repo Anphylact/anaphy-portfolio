@@ -2,9 +2,27 @@
 
 本轮继续更新同一分支 integrate-approved-portfolio 和同一 PR #15，不创建重复 PR，不合并 main。
 
-预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=player-12
+预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=gemini-13
 
-## 本轮：简化详情播放器（player-12）
+## 本轮：接入最新双子星原视频（gemini-13）
+
+唯一有效版本为用户本次上传「22.12.12 双子星出走计划_1.mp4」，此前所有双子星附件作废。已成功读取并逐字节保存为media-sources/gemini-revised.mp4，33,331,700B，1920×1080，67.4674秒，H.264 + AAC双声道48kHz。SHA-256：6cd91a07748ffa2dbaa501d28cd84db10206c88ecf4a496c8c10b62858c4bdf5，与附件一致，无压缩、转码、重剪或静音。moov位于文件前部，未改写文件。
+
+视频使用该仓库固定提交ccecc4a80ec2c18d29650335f0819c1a0212ed43的原文件HTTPS地址，避免较大媒体进入Sites静态资源包；同一原生播放器直接支持此video URL，无新增播放器或框架。HTTP HEAD 200、实际Range请求206，Content-Range bytes 0-1023/33331700，支持字节范围；不依赖可变分支的最新版内容。公开仓库媒体地址是预览依赖，今后可将video字段换成专用媒体CDN直链。
+
+只接入第3部，其他四部数据、两支既有视频、五张封面、顺序、圆形按钮和关闭动画均未改。第1 FUSION和第5黄湖雁鸭仍待网页播放版；现在第2/3/4部可播放。
+
+Chromium实际测试（本地HTTP详情文档 + 真实GitHub远程媒体源，沿用环境代理，不拦截/替换媒体响应）：
+- 1440×900：轮盘/详情进入0视频请求，双子星原封面先显示；点击按钮后首个requestVideoFrameCallback约354.7ms，playing约355.6ms。整支播放至ended，约67.9s墙钟，2022视频帧、0丢帧；仅初始waiting，playing后无再次waiting/stalled。
+- 390×844触屏仿真：点击首帧约274.1ms，playing约290.4ms；约5秒采样164帧、0丢帧，采样内无中途缓冲；没有宣称手机整支已测。
+- 两视口muted=false、volume=1、AAC音频解码字节>0；仅保留原声设置和原始音轨，没有人工听音或实机扬声器验收。
+- X关闭释放src并返回轮盘03，封面保持gemini.png，JS错误0。语法/差异/附件哈希检查通过。
+
+这是实际远程媒体播放测试，但不是受网络限制的chatgpt.site预览页在线端到端测量；不能将单次样本当作所有网络/设备的稳定性能承诺。手机为触屏仿真，不是实机。临时测试程序未提交，原始媒体和验收摘要有意保留。
+
+[测试JSON](docs/integration/gemini-13-checks.json) · [桌面封面](docs/integration/previews/gemini-13/before-1440.png) · [桌面播放结束](docs/integration/previews/gemini-13/playing-1440.png) · [手机播放](docs/integration/previews/gemini-13/playing-390.png)。
+
+## 历史：简化详情播放器（player-12）
 
 删除video-note元素及其样式、文本更新、playing监听和共享动画选择器，不留视频下方提示或占位高度。播放失败仍沿用画框内部的错误处理；不再在视频下方输出加载/自动播放说明。
 

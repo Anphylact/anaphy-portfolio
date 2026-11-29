@@ -1,0 +1,77 @@
+[
+  {
+    "width": 1440,
+    "sample": {
+      "start": 1987.1000000014901,
+      "events": [
+        {
+          "type": "waiting",
+          "t": 8.5
+        },
+        {
+          "type": "playing",
+          "t": 355.59999999403954
+        },
+        {
+          "type": "ended",
+          "t": 67898.19999999553
+        }
+      ],
+      "firstFrameMs": 354.69999999851007,
+      "firstMediaTime": 0,
+      "duration": 67.4674,
+      "width": 1920,
+      "height": 1080,
+      "muted": false,
+      "volume": 1,
+      "audioBytes": 1597276,
+      "ended": true,
+      "totalFrames": 2022,
+      "droppedFrames": 0,
+      "src": "https://raw.githubusercontent.com/Anphylact/anaphy-portfolio/ccecc4a80ec2c18d29650335f0819c1a0212ed43/media-sources/gemini-revised.mp4"
+    },
+    "requests": [
+      "https://raw.githubusercontent.com/Anphylact/anaphy-portfolio/ccecc4a80ec2c18d29650335f0819c1a0212ed43/media-sources/gemini-revised.mp4"
+    ],
+    "fails": [],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "sample": {
+      "start": 1801.0999999940395,
+      "events": [
+        {
+          "type": "waiting",
+          "t": 12.900000005960464
+        },
+        {
+          "type": "playing",
+          "t": 290.40000000596046
+        }
+      ],
+      "firstFrameMs": 274.1000000059603,
+      "firstMediaTime": 0,
+      "duration": 67.4674,
+      "width": 1920,
+      "height": 1080,
+      "muted": false,
+      "volume": 1,
+      "audioBytes": 133176,
+      "ended": false,
+      "totalFrames": 164,
+      "droppedFrames": 0,
+      "src": "https://raw.githubusercontent.com/Anphylact/anaphy-portfolio/ccecc4a80ec2c18d29650335f0819c1a0212ed43/media-sources/gemini-revised.mp4"
+    },
+    "requests": [
+      "https://raw.githubusercontent.com/Anphylact/anaphy-portfolio/ccecc4a80ec2c18d29650335f0819c1a0212ed43/media-sources/gemini-revised.mp4"
+    ],
+    "fails": [
+      {
+        "url": "https://raw.githubusercontent.com/Anphylact/anaphy-portfolio/ccecc4a80ec2c18d29650335f0819c1a0212ed43/media-sources/gemini-revised.mp4",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "errors": []
+  }
+]
