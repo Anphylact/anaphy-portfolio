@@ -140,6 +140,7 @@
       root.dataset.sitePage=pages[current][0];root.dataset.siteReady=String(slots[current].ready);document.title=`${pages[current][2]} / ${pages[current][3]} · GAO MINGYUAN`;
       links.forEach((a,i)=>{for(const link of[a]){if(i===current)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');}});
       const target=pages[(current+1)%4],last=current===3;next.dataset.next=target[0];
+      next.querySelector('.site-next-icon path').setAttribute('d',last?'M5 11L12 5L19 11 M5 21L12 15L19 21':'M5 5L12 11L19 5 M5 15L12 21L19 15');
       next.querySelector('.site-next-label .site-en').textContent=last?'BACK TO HOME':'NEXT';
       next.querySelector('.site-next-label .site-zh').textContent=last?'返回首页':'下一页';
       next.setAttribute('aria-label',last?'返回首页 / Back to home':`下一页：${target[3]} / Next: ${target[2]}`);placeIndicator(instant);syncNext();

@@ -2,7 +2,8 @@
 (() => {
   const $ = id => document.getElementById(id);
   const root=$('contact'), frame=$('viewfinder'), autofocus=$('autofocus'), flash=$('shutter-flash'), trigger=$('focus-trigger'), panel=$('contact-panel');
-  const control=$('capture-control'), feedback=$('copy-feedback');
+  const control=$('capture-control'), feedback=$('copy-feedback'), invitation=frame.querySelector('.headline');
+  let feedbackTimer=0;
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   let chapterVisible=parent===window||!document.documentElement.dataset.chapter,inactiveAt=performance.now();
   const corners=[...$('af-corners').children];
@@ -26,6 +27,7 @@
     const blur=goal===0&&animation?animation.fromBlur+(20-animation.fromBlur)*reset:goal===0?20:sample(blurStops,playhead);
     const filter=blur===0?'none':`blur(${blur.toFixed(3)}px)`;
     if(panel.style.filter!==filter)panel.style.filter=filter;
+    if(invitation){invitation.style.opacity=String(1-phase(0,.25));invitation.setAttribute('aria-hidden',String(playhead>.25));}
     // A permanent cross and nearby corner strokes form one compact AF reticle.
     const tightening=phase(0,.18)*(1-phase(.25,.43))+.65*phase(.46,.64)*(1-phase(.72,.78));
     const inset=34-7*tightening, arm=12;
@@ -61,7 +63,7 @@
   }
   function go(next) {
     cancelAnimationFrame(raf);raf=0;
-    feedbackToken++;feedback.replaceChildren();
+    feedbackToken++;clearTimeout(feedbackTimer);feedback.replaceChildren();
     const fromBlur=panel.style.filter==='none'?0:parseFloat(panel.style.filter.match(/[\d.]+/)?.[0]||'20');
     goal=next;
     if(reduced.matches){finish(next);return;}
@@ -101,9 +103,11 @@
   function configure(next={}) {
     const merged={...contact,...next};
     const valid={email:emailValue(merged.email),wechat:wechatValue(merged.wechat),resumeUrl:assetValue(merged.resumeUrl),wechatQrUrl:assetValue(merged.wechatQrUrl)};
-    contact=valid;copyEpoch++;feedbackToken++;feedback.replaceChildren();
+    contact=valid;copyEpoch++;feedbackToken++;clearTimeout(feedbackTimer);feedback.replaceChildren();
     $('email-value').textContent=contact.email||'邮箱待接入';$('wechat-value').textContent=contact.wechat||'微信号待接入';$('resume-note').textContent=contact.resumeUrl?'PDF 个人简历':'PDF 简历待接入';
-    if(contact.email){$('email').href=`mailto:${encodeURIComponent(contact.email)}`;$('email').removeAttribute('aria-disabled');}else{$('email').removeAttribute('href');$('email').setAttribute('aria-disabled','true');}
+    if($('email').tagName==='BUTTON'){$('email').disabled=!contact.email;}
+    else if(contact.email){$('email').href=`mailto:${encodeURIComponent(contact.email)}`;$('email').removeAttribute('aria-disabled');}else{$('email').removeAttribute('href');$('email').setAttribute('aria-disabled','true');}
+    if($('wechat-value').tagName==='BUTTON')$('wechat-value').disabled=!contact.wechat;
     $('copy-email').disabled=!contact.email;$('copy-wechat').disabled=!contact.wechat;
     link($('resume-view'),contact.resumeUrl);link($('resume-download'),contact.resumeUrl,{download:true});
     link($('wechat-qr'),contact.wechatQrUrl);$('wechat-qr').hidden=!contact.wechatQrUrl;
@@ -111,13 +115,28 @@
   function showFeedback(english,chinese) {
     feedback.replaceChildren();const en=document.createElement('span'),zh=document.createElement('span');en.lang='en';en.textContent=english;zh.textContent=chinese;feedback.append(en,zh);
   }
-  for(const field of ['email','wechat'])$('copy-'+field).addEventListener('click',async()=>{
+  async function copyContact(field,event) {
+    event?.preventDefault();
     if(!contact[field]||playhead!==1||goal!==1)return;
-    const epoch=copyEpoch,ticket=++feedbackToken,button=$('copy-'+field),value=contact[field];button.disabled=true;
-    try{if(!navigator.clipboard?.writeText)throw new Error('clipboard_unavailable');await navigator.clipboard.writeText(value);if(epoch===copyEpoch&&ticket===feedbackToken)showFeedback(field==='email'?'EMAIL COPIED.':'WECHAT ID COPIED.',field==='email'?'邮箱已复制。':'微信号已复制。');}
-    catch{if(epoch===copyEpoch&&ticket===feedbackToken)showFeedback('PLEASE COPY MANUALLY.','未能自动复制，请选中上方信息手动复制。');}
-    finally{if(epoch===copyEpoch)button.disabled=!contact[field];}
-  });
+    const epoch=copyEpoch,ticket=++feedbackToken,value=contact[field];
+    clearTimeout(feedbackTimer);feedback.replaceChildren();
+    try{
+      if(!navigator.clipboard?.writeText)throw new Error('clipboard_unavailable');
+      await navigator.clipboard.writeText(value);
+      if(epoch===copyEpoch&&ticket===feedbackToken){
+        showFeedback(field==='email'?'EMAIL COPIED.':'WECHAT COPIED.','已复制');
+        feedbackTimer=setTimeout(()=>{if(ticket===feedbackToken)feedback.replaceChildren();},1800);
+      }
+    }catch{
+      if(epoch===copyEpoch&&ticket===feedbackToken)showFeedback('PLEASE COPY MANUALLY.','未能自动复制，请选中上方信息手动复制。');
+    }
+  }
+  for(const field of ['email','wechat']){
+    $('copy-'+field).addEventListener('click',event=>copyContact(field,event));
+    const value=$(field==='email'?'email':'wechat-value');
+    // Only the integrated chapter uses copy buttons; standalone mail links retain their behavior.
+    if(value.tagName==='BUTTON')value.addEventListener('click',event=>copyContact(field,event));
+  }
   window.PortfolioContact=Object.freeze({setActive(value){
     value=!!value;if(value===chapterVisible)return;
     if(!value){inactiveAt=performance.now();cancelAnimationFrame(raf);raf=0;}

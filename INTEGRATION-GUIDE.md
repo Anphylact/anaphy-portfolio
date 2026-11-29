@@ -2,9 +2,23 @@
 
 本轮继续更新同一分支 integrate-approved-portfolio 和同一 PR #15，不创建重复 PR，不合并 main。
 
-预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=headings-16
+预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=contact-17
 
-## 本轮：三页中文主标题与共享品牌标识（headings-16）
+## 本轮：CONTACT中央邀请与真实联系方式（contact-17）
+
+保留左上「GAO MINGYUAN / CONTACT」和「联系 / CONTACT」，邀请语「让我们一起创造 / LET'S MAKE SOMETHING.」移回取景器中央；沿原对焦进度退出，信息仍在固定DOM中按原二次寻焦→锁定→快门变清晰。四角固定清晰，最终显示真实联系方式。单独的整合章contact-config.js配置真实邮箱和微信，简历/二维码保持null；没有改独立原型的配置。
+
+邮箱本身、微信号码本身为原生button，和下方复制按钮共用Clipboard API逻辑。微信旁「手机同号」不进入复制值。成功显示中英「已复制」反馈，1.8s后清除；连续操作清掉上次反馈和定时器，按序号防止旧异步结果覆盖新操作。反馈绝对定位不挤动三列。失败允许手动选择复制。简历仍待接入，无虚假链接。
+
+CONTACT底部沿用原向上回卷逻辑，只将图形改成向上双折角；移除片尾THANK YOU FOR WATCHING/感谢观看整行及其占位，返回首页在底部中央。其他章节保持向下折角。
+
+真实本地HTTP Chromium在1920×1080、1440×900、1366×768、390×844、320×568完成：初始→对焦→锁定→快门→联系方式，逐一点击邮箱、复制邮箱、微信号码、复制微信，再向临时输入框执行原生Control+V，四个入口粘贴值逐字相等（共20次）；微信仅号码。验证反馈自动消失、重新对焦、向上按钮回HOME、简历无href，JS错误0。最后桌面三列行高对齐后复测1440/390，8次复制粘贴通过；390减少动态效果/键盘Enter复制也通过。截图已实际查看。
+
+手机为触屏仿真，不宣称实机。线上预览域名被执行环境代理CONNECT 403拦截，不能声称在线上链接内点击验收；本地使用同一待部署资源与真实系统剪贴板，无mock。HOME/WORKS/ABOUT内容与动画未变，其HTML只更新缓存版本。临时粘贴输入框与测试脚本未提交。
+
+[桌面初始](docs/integration/previews/contact-17/before-1440.png) · [桌面完成](docs/integration/previews/contact-17/after-1440.png) · [手机初始](docs/integration/previews/contact-17/before-390.png) · [手机完成](docs/integration/previews/contact-17/after-390.png) · [测试记录](docs/integration/contact-17-checks.json)。
+
+## 历史：三页中文主标题与共享品牌标识（headings-16）
 
 统一左上固定标识：HOME保留GAO MINGYUAN，其余为GAO MINGYUAN / WORKS、ABOUT、CONTACT。桌面left=4.5vw、top=32px、12px/400；手机left=24px、top=24px、11px/400。三页中文主标题共享左边线，英文为辅助字号；作品切换不改变小字标识。
 
