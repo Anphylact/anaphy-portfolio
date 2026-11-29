@@ -5,7 +5,7 @@ main { width: 100%; height: 100svh; display: flex; flex-direction: column; align
 h1 { position: relative; z-index: 1; flex: none; font-size: clamp(23px, 2.3vw, 40px); font-weight: 400; text-align: center; margin: 0; padding: 0 20px; animation: title-enter .24s ease-out; }
 @keyframes title-enter { from { opacity: .3; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
 .installation { position: relative; z-index: 0; width: 98vw; height: min(70svh, 800px); min-height: 0; flex: 0 1 auto; }
-.circular-carousel__photo { filter: grayscale(1); }
+.circular-carousel__photo { filter: none; }
 .controls { position: relative; z-index: 1; flex: none; display: flex; gap: 28px; align-items: center; }
 .controls button { width: 44px; height: 44px; border: 1px solid #ffffff60; border-radius: 50%; color: white; background: transparent; font-size: 20px; cursor: pointer; }
 .controls button:hover { background: #ffffff12; }

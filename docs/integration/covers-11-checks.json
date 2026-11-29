@@ -1,0 +1,80 @@
+[
+  {
+    "width": 1440,
+    "states": [
+      {
+        "index": 1,
+        "cover": "assets/covers/fusion.png",
+        "poster": true,
+        "noVideoRequest": true
+      },
+      {
+        "index": 2,
+        "cover": "assets/covers/hunan-tourism.png",
+        "poster": true,
+        "noVideoRequest": true
+      },
+      {
+        "index": 3,
+        "cover": "assets/covers/gemini.png",
+        "poster": true,
+        "noVideoRequest": true
+      },
+      {
+        "index": 4,
+        "cover": "assets/covers/biosafety.png",
+        "poster": true,
+        "noVideoRequest": true
+      },
+      {
+        "index": 5,
+        "cover": "assets/covers/huanghu.png",
+        "poster": true,
+        "noVideoRequest": true
+      }
+    ],
+    "requests": [
+      "http://127.0.0.1:8010/assets/videos/biosafety-excerpt.mp4"
+    ],
+    "errors": []
+  },
+  {
+    "width": 390,
+    "states": [
+      {
+        "index": 1,
+        "cover": "assets/covers/fusion.png",
+        "poster": true,
+        "noVideoRequest": true
+      },
+      {
+        "index": 2,
+        "cover": "assets/covers/hunan-tourism.png",
+        "poster": true,
+        "noVideoRequest": true
+      },
+      {
+        "index": 3,
+        "cover": "assets/covers/gemini.png",
+        "poster": true,
+        "noVideoRequest": true
+      },
+      {
+        "index": 4,
+        "cover": "assets/covers/biosafety.png",
+        "poster": true,
+        "noVideoRequest": true
+      },
+      {
+        "index": 5,
+        "cover": "assets/covers/huanghu.png",
+        "poster": true,
+        "noVideoRequest": true
+      }
+    ],
+    "requests": [
+      "http://127.0.0.1:8010/assets/videos/biosafety-excerpt.mp4"
+    ],
+    "errors": []
+  }
+]

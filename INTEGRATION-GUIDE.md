@@ -2,9 +2,25 @@
 
 本轮继续更新同一分支 integrate-approved-portfolio 和同一 PR #15，不创建重复 PR，不合并 main。
 
-预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=media-10
+预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=covers-11
 
-## 追加：新版双子星与封面等待，原视频音频/播放采样
+## 本轮：ZIP原图封面（covers-11）
+
+五张封面已从作品集封面.zip逐字节取出，未重绘、裁剪、重编码或修改视频内容。按文件名对应现有顺序：FUSION→旅发大会→双子星→重视生物安全→黄湖雁鸭。轮盘、详情播放前img及video.poster共用同一cover字段。取消轮盘旧的grayscale(1)滤镜，让封面与详情保持用户原色；不改轮盘的几何、尺寸、透视、惯性或共享展开逻辑。
+
+- FUSION PARK(FUSION选品会开幕视频)_封面.png → assets/covers/fusion.png
+- 第二届湖南旅发大会宣传视频_封面.png → assets/covers/hunan-tourism.png
+- 22.12.12 双子星出走计划_封面.png → assets/covers/gemini.png
+- 生物安全_封面.png → assets/covers/biosafety.png
+- 21.12.30 黄湖雁鸭_封面.png → assets/covers/huanghu.png
+
+Chromium本地HTTP检查1440×900、390×844：五封面均成功加载，普通WORKS默认FUSION；详情逐一切换五部，poster对应同一原图，视频无src且0媒体请求；点击播放第4部才请求对应视频，X收回保持作品04、清除视频src。实际检查桌面/手机轮盘及详情截图。封面齐全，但第1/3/5部视频仍等待网页播放版，双子星仅用重剪版，未伪称已接入；另两原视频未修改。
+
+本轮未进行受网络限制的线上首帧/整支缓冲测试，也未新增性能基准。未改HOME/ABOUT/CONTACT设计、视频原声或播放器逻辑。临时脚本不提交，封面与验收摘要有意保留。
+
+[原文件映射及SHA-256](docs/integration/covers-11-map.json) · [浏览器检查](docs/integration/covers-11-checks.json) · [桌面轮盘](docs/integration/previews/covers-11/works-1440.png) · [手机轮盘](docs/integration/previews/covers-11/works-390.png) · [手机详情](docs/integration/previews/covers-11/detail-390.png)。
+
+## 历史追加：新版双子星与封面等待，原视频音频/播放采样
 
 用户最新「双子星出走计划_片段1.mp4」替代先前版本，是唯一有效待接入版本；download_file仍返回超过32MiB限制。双子星video继续留空，不能回退旧版，也不改变其他四支。用户已决定FUSION/双子星/黄湖雁鸭先保留封面、后补网页播放版。
 
