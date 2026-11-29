@@ -2,9 +2,23 @@
 
 本轮继续更新同一分支 integrate-approved-portfolio 和同一 PR #15，不创建重复 PR，不合并 main。
 
-预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=works-14
+预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=copy-15
 
-## 本轮：FUSION和黄湖雁鸭接入，五部视频齐全（works-14）
+## 本轮：用户确认文案与名称优先排版（copy-15）
+
+五部作品按用户原文填写title/role/description；轮盘和详情同一数据源，旅发大会名称统一为「湖南省旅发大会地铁大屏宣传片」。顺序保持FUSION→旅发大会→双子星→生物安全→黄湖雁鸭，普通WORKS默认FUSION；媒体ID、cover、video与上一版逐项一致。
+
+详情文案区顺序为h1作品名→职责→简介→有奖项才显示的奖项，删除上方编号/ROLE标签及年份/类型占位行。数据也移除year/type字段，不保留年份占位。标题20–24px/400，职责22–28px/600；900px以下标题22px、职责24px；正文16px/1.85。仅双子星有award：「釜山东西大学第四届电影艺术展 · 最佳剪辑奖」，无附加年份；其他作品无奖项元素留白，切换时清空旧奖项。正文不含提醒用星号，没有改写、扩写或添加经历。
+
+320px短屏发现旧自动滚到视频逻辑会裁掉标题。现在打开详情保留文案顶部，不因视频在折叠线下就滚走标题；共享图层依然移动至视频的真实位置。详情内换片在180ms淡出后的不可见中点同步scrollTo(0,0)，再180ms进入新文案，避免新作品停留在上一部的滚动位置。原封面动画800ms、曲面路径、媒体播放与导航保持，不增加动画循环/计时器或逐帧测量。
+
+实际Chromium本地HTTP测试1920×1080、1440×900、1366×768、390×844、320×568，每尺寸逐一遍历五部：逐字核对用户原文、DOM顺序和标题/职责/正文边界；无年份/占位/星号、无横向溢出，标题始终从文案顶部显示。奖项只在第三部显示、换片后清空。进入详情0视频请求、同封面poster，X返回最后05与对应标题，JS错误0。
+
+另在1440×900、390×568、320×568暂停浏览器真实共享动画，核对起终点边界误差<0.1px、打开不自动滚走标题；滚动至圆形按钮可真实播放旅发大会，X收回返回02。未声称真实设备/线上预览或新增性能基准。五个原视频、五张封面、轮盘与HOME/ABOUT/CONTACT设计不变。临时脚本不提交，摘要及截图有意保留。
+
+[桌面旅发大会](docs/integration/previews/copy-15/project-2-1440.png) · [手机双子星奖项](docs/integration/previews/copy-15/project-3-390.png) · [320px标题与长文](docs/integration/previews/copy-15/project-2-320.png) · [验收记录](docs/integration/copy-15-checks.json)。
+
+## 历史：FUSION和黄湖雁鸭接入，五部视频齐全（works-14）
 
 用户本次两份附件已逐字节接入，不重剪、不转码、不静音：
 - FUSION PARK(FUSION选品会开幕视频)_1.mp4 → assets/videos/fusion-opening.mp4，13,947,118B，34.28秒，1920×1080，H.264/AAC双声道48kHz；SHA-256 0e50fd02a9d36f4470991da9487d734dd1dd3de84094b0a273262297ed126a57。

@@ -39,13 +39,12 @@
       const a = node.animate(frames, { duration, easing, fill: 'both', ...options }); a.pause(); a.currentTime = 0; animations.push(a); return a;
     }
     function revealNodes(doc) { return [doc.querySelector('header'), doc.querySelector('.information'), doc.querySelector('.project-navigation')].filter(Boolean); }
-    function targetRect(ensureVisible) {
-      const box = frame.contentDocument.querySelector('.video-frame');
-      // The approved stacked mobile layout may put the video below the fold.
-      const r = rect(box); if (ensureVisible && (r.bottom > frame.clientHeight || r.top < 0)) box.scrollIntoView({ block: 'nearest', behavior: 'instant' });
-      return rect(box);
+    function targetRect() {
+      // Keep title-first reading on small screens; animate to the real media position,
+      // even when it is below the fold, without scrolling the text out of view.
+      return rect(frame.contentDocument.querySelector('.video-frame'));
     }
-    function build(ensureVisible = true) {
+    function build() {
       clearVisual();
       const win = works().contentWindow, doc = win.document, carousel = doc.querySelector('.circular-carousel');
       source = carousel?.querySelector(`[data-cc-index="${win.PortfolioWorks.getIndex()}"]`);
@@ -75,7 +74,7 @@
         transforms.push([tile, tile.style.transform, `translateX(${offset + parseFloat(tile.style.width) / 2 - width / 2}px) rotateY(${back ? 180 : 0}deg)`]);
       }
       transforms.forEach(([node,, end]) => node.style.transform = end);
-      const flat = bounds(clone.querySelectorAll('.circular-carousel__frame')), target = targetRect(ensureVisible);
+      const flat = bounds(clone.querySelectorAll('.circular-carousel__frame')), target = targetRect();
       if (!Number.isFinite(flat.width) || flat.width < 1) { clone.remove(); clone = null; return false; }
       const sx = target.width / flat.width, sy = target.height / flat.height;
       const dx = target.left - r.left - (flat.left - r.left) * sx, dy = target.top - r.top - (flat.top - r.top) * sy;
@@ -176,7 +175,7 @@
       if (state === 'loading') { ++motion; const done = closeAfter; closeAfter = null; cleanup(); done?.(); return; }
       frame.contentDocument.querySelector('video')?.pause();
       if (state === 'switching') await frame.contentWindow.PortfolioProject.show(id);
-      if (state === 'open'||state === 'switching') { build(false); animations.forEach(a => a.currentTime = duration); }
+      if (state === 'open'||state === 'switching') { build(); animations.forEach(a => a.currentTime = duration); }
       if (!await drive(false)) return;
       const done = closeAfter; closeAfter = null; cleanup(); done?.(); works().contentDocument?.querySelector('.circular-carousel')?.focus({ preventScroll: true });
     }

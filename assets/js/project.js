@@ -7,6 +7,7 @@
   const placeholder = document.getElementById('placeholder'), poster = document.getElementById('poster');
   const play = document.getElementById('play-video');
   const nav = document.getElementById('project-navigation'), counter = document.getElementById('project-counter');
+  const award = document.getElementById('award'), awardText = document.getElementById('award-text');
   const content = [document.querySelector('.information'), document.querySelector('.media')];
   let index = -1, busy = false, generation = 0, animations = [];
   const pad = n => String(n).padStart(2, '0');
@@ -25,18 +26,18 @@
     poster.hidden = true; poster.removeAttribute('src'); play.hidden = true; placeholder.hidden = false;
     nav.querySelectorAll('button').forEach(button => button.disabled = projects.length < 2);
     counter.textContent = `${pad(Math.max(0,index + 1))} / ${pad(projects.length)}`;
+    award.hidden = !project?.award; awardText.textContent = project?.award || '';
     if (!project) {
       document.getElementById('title').textContent = '未找到作品';
       document.getElementById('description').textContent = '作品可能已移除，或链接不完整。请返回作品选集重新选择。';
-      for (const key of ['year','type','role']) document.getElementById(key).textContent = '—';
+      document.getElementById('role').textContent = '';
       placeholder.querySelector('p').textContent = '暂无可显示的影像';
       placeholder.querySelector('small').textContent = '可切换作品，或关闭后返回作品选集';
       return;
     }
     document.title = `${project.title} · GAO MINGYUAN`;
     try { sessionStorage.setItem('anaphy-selected',project.id); } catch {}
-    document.getElementById('number').textContent = `作品 ${pad(index+1)} / ${pad(projects.length)}`;
-    for (const key of ['title','year','type','role','description']) document.getElementById(key).textContent = project[key] || (key === 'year' ? '年份待填写' : '待填写');
+    for (const key of ['title','role','description']) document.getElementById(key).textContent = project[key] || '';
     if (project.cover) { poster.src = project.cover; poster.hidden = false; video.poster = project.cover; }
     placeholder.querySelector('span').textContent = project.video ? 'VIDEO / 作品影像' : 'VIDEO / COMING SOON';
     placeholder.querySelector('p').textContent = project.video ? '' : '视频待接入';
@@ -55,6 +56,8 @@
     await move(false); if(turn!==generation)return false;
     // No new document, stylesheets or video nodes are created during a switch.
     render(id); const rendered=generation;
+    // Reset at the invisible midpoint so the next project starts with its title.
+    if(animate)window.scrollTo(0,0);
     nav.querySelectorAll('button').forEach(button=>button.disabled=true);
     await move(true); if(rendered!==generation)return false;
     cancel(); busy=false; nav.removeAttribute('aria-busy');
