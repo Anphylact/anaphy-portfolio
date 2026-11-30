@@ -1,0 +1,215 @@
+/* Integrated overview typography only; standalone prototypes retain their own layouts. */
+:root{--chapter-left:4.5vw;--chapter-right:160px;--chapter-title:clamp(36px,3.5vw,52px);--chapter-heading-top:96px}
+.chapter-heading{position:absolute;left:var(--chapter-left);top:var(--chapter-heading-top);z-index:4;margin:0;padding:0;color:white;pointer-events:none}
+.chapter-heading h1,html[data-chapter='about'] .identity h1{margin:0;padding:0;font-size:var(--chapter-title);font-weight:400;line-height:1.1;letter-spacing:0;text-align:left;animation:none}
+.chapter-heading p{margin:10px 0 0;font-size:16px;line-height:1.3;letter-spacing:1.5px}
+/* A smaller ring fits the safe content area; controls keep their viewport bands. */
+html[data-chapter='works'] #app{position:absolute;inset:0 var(--chapter-right) 0 var(--chapter-left);width:auto;height:auto;padding:clamp(210px,26svh,280px) 0 168px;justify-content:flex-start;gap:12px}
+.current-project-title{font-size:clamp(19px,1.8vw,28px);font-weight:400;line-height:1.4;text-align:center;margin:0;flex:none;animation:title-enter .24s ease-out}
+html[data-chapter='works'] .installation{width:100%;height:auto;flex:1 1 auto;min-height:0}
+html[data-chapter='works'] .controls{position:fixed;left:50%;bottom:104px;transform:translateX(-50%)}
+/* The same identity group follows the approved opening/closing timeline. */
+html[data-chapter='about'] .identity .latin{margin-top:10px!important;font-size:16px;line-height:1.3;letter-spacing:1.5px}
+html[data-chapter='about'] .identity .role{margin-top:18px!important;letter-spacing:0;white-space:nowrap}
+html[data-chapter='about'] .identity .identity-profession{font-size:20px;line-height:1.5}
+html[data-chapter='about'] .identity .identity-name{font-size:14px;line-height:1.5;margin-top:7px}
+html[data-chapter='about'] .identity .identity-practice{font-size:13px;line-height:1.5;margin-top:7px}
+/* Contact retains its viewfinder and optical animation; only the intro changes. */
+html[data-chapter='contact'] .contact-shell{height:100svh;min-height:0;padding-inline:var(--chapter-left) var(--chapter-right);grid-template-rows:0 minmax(0,1fr) auto}
+html[data-chapter='contact'] .topbar{min-height:0;padding:0}
+html[data-chapter='contact'] .theme{position:fixed;right:var(--chapter-right);top:32px}
+html[data-chapter='contact'] main{justify-content:flex-start;align-items:stretch;padding:clamp(190px,24svh,250px) 0 110px;min-height:0}
+html[data-chapter='contact'] .headline{width:100%;text-align:left;flex:none}
+html[data-chapter='contact'] .headline .contact-invitation{margin:0;font-size:28px;line-height:1.4;letter-spacing:0}
+html[data-chapter='contact'] .headline .contact-invitation-en{margin:6px 0 0;font-size:14px;line-height:1.4;letter-spacing:1px}
+html[data-chapter='contact'] .viewfinder{width:100%;height:clamp(360px,calc(100svh - 500px),520px);margin-top:16px}
+html[data-chapter='contact'] footer{padding:0 0 24px;gap:12px}
+@media(max-width:650px){
+ :root{--chapter-left:24px;--chapter-right:40px;--chapter-title:40px;--chapter-heading-top:88px}
+ .chapter-heading p{font-size:14px;margin-top:8px}
+ html[data-chapter='works'] #app{padding-top:clamp(168px,30svh,250px);padding-bottom:196px}
+ .current-project-title{font-size:19px;line-height:1.4}
+ html[data-chapter='works'] .controls{bottom:132px}
+ html[data-chapter='about'] .identity .latin{font-size:14px;margin-top:8px!important}
+ html[data-chapter='about'] .identity .role{margin-top:18px!important}
+ html[data-chapter='about'] .identity .identity-profession{font-size:20px}
+ html[data-chapter='contact'] .theme{display:none}
+ html[data-chapter='contact'] main{padding-top:190px;padding-bottom:85px}
+ html[data-chapter='contact'] .headline .contact-invitation{font-size:26px}
+ html[data-chapter='contact'] .viewfinder{height:clamp(400px,calc(100svh - 430px),500px)}
+ html[data-chapter='contact'] footer{padding-bottom:18px}
+}
+@media(max-width:650px) and (max-height:700px){
+ :root{--chapter-title:34px;--chapter-heading-top:80px}
+ html[data-chapter='about'] .identity .latin{font-size:14px;margin-top:6px!important}
+ html[data-chapter='about'] .identity .role{margin-top:12px!important}
+ html[data-chapter='about'] .identity .identity-profession{font-size:18px}
+ html[data-chapter='about'] .identity .identity-name{font-size:13px;margin-top:6px}
+ html[data-chapter='about'] .identity .identity-practice{display:none}
+ html[data-chapter='contact'] .contact-shell{height:auto;min-height:100svh;display:block}
+ html[data-chapter='contact'] main{padding-top:176px;padding-bottom:0}
+ html[data-chapter='contact'] .headline .contact-invitation{font-size:22px}
+ html[data-chapter='contact'] .viewfinder{height:400px}
+ html[data-chapter='contact'] footer{margin-top:20px;padding-bottom:32px}
+}
+@media(prefers-reduced-motion:reduce){.current-project-title{animation:none}}
+
+/* CONTACT: one central optical composition, no separate invitation or credits band. */
+html[data-chapter='contact'] .contact-shell{display:block;height:100svh}
+html[data-chapter='contact'] main{height:100%;padding:210px 0 104px;justify-content:center}
+html[data-chapter='contact'] .viewfinder{margin:0;height:100%;min-height:360px;max-height:640px}
+html[data-chapter='contact'] .headline{position:absolute;left:16px;right:16px;top:50%;transform:translateY(-50%);width:auto;text-align:center;pointer-events:none;z-index:4}
+html[data-chapter='contact'] .headline .contact-invitation{font-size:clamp(28px,3.4vw,54px)}
+html[data-chapter='contact'] .headline .contact-invitation-en{font-size:clamp(14px,1.35vw,20px);margin-top:14px}
+html[data-chapter='contact'] .autofocus{top:calc(50% - 76px)}
+html[data-chapter='contact'] .copy-value{border:0;background:none;color:inherit;font:inherit;padding:0;cursor:pointer;min-height:44px;overflow-wrap:anywhere;text-align:inherit;user-select:text}
+html[data-chapter='contact'] .copy-value:hover{text-decoration:underline;text-underline-offset:4px}
+html[data-chapter='contact'] .wechat-contact{display:flex;flex-direction:column;align-items:center}
+html[data-chapter='contact'] .wechat-note{font-size:14px;line-height:1.5}
+html[data-chapter='contact'] .copy-feedback{position:absolute;left:0;right:0;bottom:-8px;pointer-events:none}
+@media(max-width:650px){
+ html[data-chapter='contact'] main{padding:190px 0 104px}
+ html[data-chapter='contact'] .viewfinder{min-height:400px;max-height:600px}
+ html[data-chapter='contact'] .headline .contact-invitation{font-size:26px}
+ html[data-chapter='contact'] .headline .contact-invitation-en{font-size:14px}
+ html[data-chapter='contact'] .wechat-contact{align-items:flex-start}
+ html[data-chapter='contact'] .contact-item{grid-template-columns:68px minmax(0,1fr);gap:0 8px}
+ html[data-chapter='contact'] .contact-panel{padding-inline:6px}
+ html[data-chapter='contact'] .copy-value{min-height:44px}
+}
+@media(max-width:650px) and (max-height:700px){
+ html[data-chapter='contact'] .contact-shell{height:auto;min-height:100svh}
+ html[data-chapter='contact'] main{height:auto;padding:176px 0 24px}
+ html[data-chapter='contact'] .viewfinder{height:440px}
+}
+
+@media(min-width:651px){html[data-chapter='contact'] .contact-item{grid-template-rows:auto 72px 44px}html[data-chapter='contact'] .contact-value{align-self:center}}
+
+/* Bilingual module titles share one left edge; graphics and timing stay unchanged. */
+html[data-chapter='about'] .module-title-zh{display:block;font-size:20px;line-height:1.5;letter-spacing:0;margin-top:9px}
+html[data-chapter='about'] .module-zh{display:block;font-size:14px;line-height:1.5;letter-spacing:0;margin-top:5px;text-align:center}
+html[data-chapter='about'] .module .explore{top:calc(100% + 65px)}
+html[data-chapter='about'] #related{font-size:14px;line-height:1.5;min-height:44px}
+@media(max-width:650px){html[data-chapter='about'] .module-title-zh{font-size:18px;margin-top:6px}html[data-chapter='about'] .module-zh{font-size:14px;margin-top:3px}html[data-chapter='about'] .module .explore{top:calc(100% + 57px)}}
+@media(max-width:650px) and (max-height:700px){
+ html[data-chapter='about'] .description{top:calc(22svh + 80px);max-height:calc(41svh - 90px);overflow-y:auto;overscroll-behavior:contain;pointer-events:auto;scrollbar-width:thin}
+}
+@media(max-width:650px) and (max-height:700px){
+ html[data-chapter='about'] .description .lead{font-size:18px;line-height:1.55;margin-bottom:12px}
+ html[data-chapter='about'] .description .detail{line-height:1.7}
+}
+
+/* PROFILE uses the supplied biography inside its existing independent scroller. */
+html[data-chapter='about'] .profile-track p{font-size:16px;line-height:1.85}
+html[data-chapter='about'] .profile-track h3{font-size:12px}
+html[data-chapter='about'] .profile-track h3 span{font-size:14px;opacity:1}
+html[data-chapter='about'] .profile-entry{margin-top:22px}
+html[data-chapter='about'] .profile-entry-title{font-weight:600;margin-bottom:8px}
+@media(max-width:650px){html[data-chapter='about'] .profile-track p{font-size:15px}}
+@media(max-width:650px) and (max-height:700px){html[data-chapter='about'] #profile-scroll{top:calc(22svh + 80px);height:calc(63svh - 80px)}}
+
+/* Chinese groups lead, with a smaller English companion on the same baseline. */
+html[data-chapter='about'] .profile-track .profile-group-title{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;line-height:1.4;letter-spacing:0}
+html[data-chapter='about'] .profile-track .profile-group-zh{font-size:20px;font-weight:700;line-height:1.4;opacity:1}
+html[data-chapter='about'] .profile-track .profile-group-en{font-size:12px;font-weight:400;line-height:1.4;letter-spacing:1px;opacity:1}
+html[data-chapter='about'] #resume-link{font-size:16px;line-height:1.6;min-height:44px;padding:10px 0}
+@media(max-width:650px){html[data-chapter='about'] .profile-track .profile-group-zh{font-size:18px}html[data-chapter='about'] #resume-link{font-size:15px}}
+html[data-chapter='about'] #resume-link[hidden]{display:none!important}
+
+/* The invitation is a persistent heading above the viewfinder, outside optical content. */
+html[data-chapter='contact'] main{padding-top:200px}
+html[data-chapter='contact'] .headline{position:static;inset:auto;transform:none;width:100%;flex:none;margin-bottom:24px;opacity:1;text-align:center}
+html[data-chapter='contact'] .viewfinder{flex:1 1 auto;height:auto;min-height:320px}
+html[data-chapter='contact'] .autofocus{top:50%}
+html[data-chapter='contact'] .contact-shell:not([data-state='focused']) .focus-message{top:calc(50% - 78px)}
+html[data-chapter='contact'] .contact-shell:not([data-state='focused']) .frame-controls{top:calc(50% + 30px);bottom:auto}
+@media(max-width:650px){html[data-chapter='contact'] main{padding-top:190px}html[data-chapter='contact'] .viewfinder{min-height:400px}}
+@media(max-width:650px) and (max-height:700px){html[data-chapter='contact'] main{padding-top:176px}html[data-chapter='contact'] .viewfinder{height:440px;flex:none}}
+
+/* Single-screen CONTACT: reserve fixed bands rather than scrolling the chapter or grid. */
+html[data-chapter='contact'],html[data-chapter='contact'] body{height:100%;overflow:hidden}
+html[data-chapter='contact'] .contact-shell{height:100svh;min-height:0;overflow:hidden}
+html[data-chapter='contact'] main{height:100%;padding:150px 0 calc(92px + env(safe-area-inset-bottom,0px));justify-content:flex-start;min-height:0}
+html[data-chapter='contact'] .headline{margin-bottom:16px}
+html[data-chapter='contact'] .viewfinder{flex:1 1 0;height:auto;min-height:0;max-height:none}
+html[data-chapter='contact'] .contact-grid{overflow:visible}
+html[data-chapter='contact'] .contact-shell[data-state='focused'] .focus-message{top:18px}
+html[data-chapter='contact'] .contact-panel{padding-block:8px}
+html[data-chapter='contact'] .frame-controls{bottom:8px}
+html[data-chapter='contact'] .copy-feedback{bottom:-3px}
+@media(max-width:650px){
+ html[data-chapter='contact'] main{padding-top:172px}
+ html[data-chapter='contact'] .headline .contact-invitation-en{margin-top:8px}
+ html[data-chapter='contact'] .contact-panel{padding:0}
+ html[data-chapter='contact'] .contact-grid{grid-template-rows:repeat(3,minmax(64px,1fr));gap:2px}
+ html[data-chapter='contact'] .contact-item{grid-template-columns:64px minmax(0,1fr) 44px;grid-template-rows:auto;grid-template-areas:'heading value actions';gap:0 6px;align-items:center;align-content:center}
+ html[data-chapter='contact'] .contact-item .contact-value{align-self:center}
+ html[data-chapter='contact'] .contact-grid .item-actions{align-self:center;justify-content:center;gap:0}
+ html[data-chapter='contact'] .contact-grid .inline-action{flex-direction:column;justify-content:center;gap:0;min-width:44px;padding:0}
+ html[data-chapter='contact'] #resume-view[aria-disabled='true'],html[data-chapter='contact'] #resume-download[aria-disabled='true']{display:none}
+ html[data-chapter='contact'] .copy-feedback{bottom:-2px}
+ html[data-chapter='contact'] .copy-feedback span{display:inline;margin-inline:3px}
+}
+@media(max-width:650px) and (max-height:700px){
+ html[data-chapter='contact'] .chapter-heading{top:56px}
+ html[data-chapter='contact'] .chapter-heading h1{font-size:28px}
+ html[data-chapter='contact'] .chapter-heading p{font-size:14px;margin-top:4px}
+ html[data-chapter='contact'] main{padding-top:116px;padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+ html[data-chapter='contact'] .headline{margin-bottom:10px}
+}
+
+@media(max-width:650px){
+ /* Mobile success stays on the copy control, with a live-region announcement. */
+ html[data-chapter='contact'] .copy-feedback{width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+}
+
+html[data-chapter='contact'] .contact-panel{display:block}
+html[data-chapter='contact'] .contact-grid{height:100%}
+@media(max-width:650px){
+ html[data-chapter='contact'] .contact-shell[data-state='focused'] .focus-message{top:30px}
+ html[data-chapter='contact'] .contact-grid{grid-template-rows:repeat(3,minmax(64px,max-content));align-content:center}
+}
+@media(max-width:650px) and (max-height:700px){
+ html[data-chapter='contact'] main{padding-top:112px;padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+ html[data-chapter='contact'] .headline{margin-bottom:8px}
+ html[data-chapter='contact'] .headline .contact-invitation{font-size:24px;line-height:1.25}
+ html[data-chapter='contact'] .headline .contact-invitation-en{margin-top:6px;line-height:1.3}
+}
+
+/* Short landscape screens retain three columns with actions beside their values. */
+@media(min-width:651px) and (max-height:500px){
+ html[data-chapter='contact'] .chapter-heading{top:58px;display:flex;gap:8px;align-items:baseline}
+ html[data-chapter='contact'] .chapter-heading h1{font-size:24px}
+ html[data-chapter='contact'] .chapter-heading p{font-size:12px;margin:0}
+ html[data-chapter='contact'] main{padding-top:36px;padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+ html[data-chapter='contact'] .headline{margin-bottom:8px}
+ html[data-chapter='contact'] .headline .contact-invitation{font-size:26px;line-height:1.15}
+ html[data-chapter='contact'] .headline .contact-invitation-en{font-size:12px;line-height:1.3;margin-top:4px}
+ html[data-chapter='contact'] .contact-panel{padding:0}
+ html[data-chapter='contact'] .contact-shell[data-state='focused'] .focus-message{top:34px;flex-direction:row;justify-content:center;gap:12px}
+ html[data-chapter='contact'] .contact-grid{gap:12px}
+ html[data-chapter='contact'] .contact-item{grid-template-columns:minmax(0,1fr) 44px;grid-template-rows:auto auto;grid-template-areas:'heading heading' 'value actions';gap:4px 6px}
+ html[data-chapter='contact'] .contact-item h2{flex-direction:row;justify-content:center;align-items:baseline;gap:8px}
+ html[data-chapter='contact'] .item-actions{align-self:center}
+ html[data-chapter='contact'] .contact-grid .inline-action{flex-direction:column;justify-content:center;gap:0;min-width:44px;padding:0}
+ html[data-chapter='contact'] #resume-view[aria-disabled='true'],html[data-chapter='contact'] #resume-download[aria-disabled='true']{display:none}
+ html[data-chapter='contact'] .copy-feedback{width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+}
+@media(min-width:651px) and (max-height:500px){html[data-chapter='contact'] .contact-item{grid-template-rows:26px 66px}}
+
+/* Shared original PDF: separate view/download actions, with full tap targets. */
+html[data-chapter='about'] .resume-actions{display:flex;gap:12px 24px;flex-wrap:wrap}
+html[data-chapter='about'] #resume-view-link,html[data-chapter='about'] #resume-link{display:inline-flex;flex-direction:column;justify-content:center;min-height:44px;padding:10px 0;font-size:16px;line-height:1.6;color:white;text-decoration:none;border-bottom:1px solid white}
+html[data-chapter='about'] .resume-actions small{font-size:11px;letter-spacing:.5px}
+html[data-chapter='about'] #resume-view-link[hidden]{display:none!important}
+@media(max-width:650px){
+ html[data-chapter='about'] #resume-view-link,html[data-chapter='about'] #resume-link{font-size:15px}
+ html[data-chapter='contact'] .contact-item:has(#resume-view[href]){grid-template-areas:'heading value value' 'heading actions actions';grid-template-rows:20px 44px}
+ html[data-chapter='contact'] .contact-item:has(#resume-view[href]) .item-actions{justify-content:flex-start;gap:8px}
+ html[data-chapter='contact'] .contact-item:has(#resume-view[href]) .inline-action{flex-direction:row;gap:4px}
+}
+@media(min-width:651px) and (max-height:500px){
+ html[data-chapter='contact'] .contact-item:has(#resume-view[href]){grid-template-areas:'heading heading' 'actions actions'}
+ html[data-chapter='contact'] .contact-item:has(#resume-view[href]) .contact-value{display:none}
+ html[data-chapter='contact'] .contact-item:has(#resume-view[href]) .item-actions{flex-wrap:nowrap;gap:6px;justify-content:center}
+}

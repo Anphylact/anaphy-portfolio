@@ -1,0 +1,339 @@
+{
+  "browser": "Local HTTP Chromium; mobile viewport/touch emulation, not physical devices",
+  "sourceBytes": 292214,
+  "pdfPages": 1,
+  "sha256": "5cf942123907aea90ed251bcfc73bae075dc2fda2e7a62c3a180689fe3f979e9",
+  "runs": [
+    {
+      "width": 1440,
+      "height": 900,
+      "viewTabs": true,
+      "bothDownloadNames": true,
+      "bothDownloadHash": "5cf942123907aea90ed251bcfc73bae075dc2fda2e7a62c3a180689fe3f979e9",
+      "noPreload": true,
+      "contact": {
+        "height": 900,
+        "docHeight": 900,
+        "gridH": 374,
+        "gridScroll": 374,
+        "frame": {
+          "x": 64.796875,
+          "y": 275.734375,
+          "width": 1215.203125,
+          "height": 532.265625,
+          "top": 275.734375,
+          "right": 1280,
+          "bottom": 808,
+          "left": 64.796875
+        },
+        "actions": [
+          {
+            "id": "resume-view",
+            "rect": {
+              "x": 928.359375,
+              "y": 597.078125,
+              "width": 70.90625,
+              "height": 44,
+              "top": 597.078125,
+              "right": 999.265625,
+              "bottom": 641.078125,
+              "left": 928.359375
+            }
+          },
+          {
+            "id": "resume-download",
+            "rect": {
+              "x": 1009.265625,
+              "y": 597.078125,
+              "width": 71.3125,
+              "height": 44,
+              "top": 597.078125,
+              "right": 1080.578125,
+              "bottom": 641.078125,
+              "left": 1009.265625
+            }
+          },
+          {
+            "id": "capture-control",
+            "rect": {
+              "x": 613.171875,
+              "y": 750.609375,
+              "width": 118.453125,
+              "height": 49.390625,
+              "top": 750.609375,
+              "right": 731.625,
+              "bottom": 800,
+              "left": 613.171875
+            }
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "viewTabs": true,
+      "bothDownloadNames": true,
+      "bothDownloadHash": "5cf942123907aea90ed251bcfc73bae075dc2fda2e7a62c3a180689fe3f979e9",
+      "noPreload": true,
+      "contact": {
+        "height": 844,
+        "docHeight": 844,
+        "gridH": 368,
+        "gridScroll": 368,
+        "frame": {
+          "x": 24,
+          "y": 251.984375,
+          "width": 326,
+          "height": 500.015625,
+          "top": 251.984375,
+          "right": 350,
+          "bottom": 752,
+          "left": 24
+        },
+        "actions": [
+          {
+            "id": "resume-view",
+            "rect": {
+              "x": 98,
+              "y": 566.484375,
+              "width": 64,
+              "height": 44,
+              "top": 566.484375,
+              "right": 162,
+              "bottom": 610.484375,
+              "left": 98
+            }
+          },
+          {
+            "id": "resume-download",
+            "rect": {
+              "x": 170,
+              "y": 566.484375,
+              "width": 64.375,
+              "height": 44,
+              "top": 566.484375,
+              "right": 234.375,
+              "bottom": 610.484375,
+              "left": 170
+            }
+          },
+          {
+            "id": "capture-control",
+            "rect": {
+              "x": 134.4375,
+              "y": 697.5,
+              "width": 105.125,
+              "height": 46.5,
+              "top": 697.5,
+              "right": 239.5625,
+              "bottom": 744,
+              "left": 134.4375
+            }
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "viewTabs": true,
+      "bothDownloadNames": true,
+      "bothDownloadHash": "5cf942123907aea90ed251bcfc73bae075dc2fda2e7a62c3a180689fe3f979e9",
+      "noPreload": true,
+      "contact": {
+        "height": 568,
+        "docHeight": 568,
+        "gridH": 198,
+        "gridScroll": 198,
+        "frame": {
+          "x": 24,
+          "y": 174.1875,
+          "width": 256,
+          "height": 329.8125,
+          "top": 174.1875,
+          "right": 280,
+          "bottom": 504,
+          "left": 24
+        },
+        "actions": [
+          {
+            "id": "resume-view",
+            "rect": {
+              "x": 98,
+              "y": 403.6875,
+              "width": 64,
+              "height": 44,
+              "top": 403.6875,
+              "right": 162,
+              "bottom": 447.6875,
+              "left": 98
+            }
+          },
+          {
+            "id": "resume-download",
+            "rect": {
+              "x": 170,
+              "y": 403.6875,
+              "width": 64.375,
+              "height": 44,
+              "top": 403.6875,
+              "right": 234.375,
+              "bottom": 447.6875,
+              "left": 170
+            }
+          },
+          {
+            "id": "capture-control",
+            "rect": {
+              "x": 99.4375,
+              "y": 449.5,
+              "width": 105.125,
+              "height": 46.5,
+              "top": 449.5,
+              "right": 204.5625,
+              "bottom": 496,
+              "left": 99.4375
+            }
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "viewTabs": true,
+      "bothDownloadNames": true,
+      "bothDownloadHash": "5cf942123907aea90ed251bcfc73bae075dc2fda2e7a62c3a180689fe3f979e9",
+      "noPreload": true,
+      "contact": {
+        "height": 390,
+        "docHeight": 390,
+        "gridH": 113,
+        "gridScroll": 113,
+        "frame": {
+          "x": 37.96875,
+          "y": 93.484375,
+          "width": 646.03125,
+          "height": 220.515625,
+          "top": 93.484375,
+          "right": 684,
+          "bottom": 314,
+          "left": 37.96875
+        },
+        "actions": [
+          {
+            "id": "resume-view",
+            "rect": {
+              "x": 498.828125,
+              "y": 206.984375,
+              "width": 44,
+              "height": 44,
+              "top": 206.984375,
+              "right": 542.828125,
+              "bottom": 250.984375,
+              "left": 498.828125
+            }
+          },
+          {
+            "id": "resume-download",
+            "rect": {
+              "x": 548.828125,
+              "y": 206.984375,
+              "width": 44,
+              "height": 44,
+              "top": 206.984375,
+              "right": 592.828125,
+              "bottom": 250.984375,
+              "left": 548.828125
+            }
+          },
+          {
+            "id": "capture-control",
+            "rect": {
+              "x": 301.75,
+              "y": 256.609375,
+              "width": 118.453125,
+              "height": 49.390625,
+              "top": 256.609375,
+              "right": 420.203125,
+              "bottom": 306,
+              "left": 301.75
+            }
+          }
+        ]
+      },
+      "errors": []
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "viewTabs": true,
+      "bothDownloadNames": true,
+      "bothDownloadHash": "5cf942123907aea90ed251bcfc73bae075dc2fda2e7a62c3a180689fe3f979e9",
+      "noPreload": true,
+      "contact": {
+        "height": 375,
+        "docHeight": 375,
+        "gridH": 98,
+        "gridScroll": 99,
+        "frame": {
+          "x": 30,
+          "y": 93.484375,
+          "width": 477,
+          "height": 205.515625,
+          "top": 93.484375,
+          "right": 507,
+          "bottom": 299,
+          "left": 30
+        },
+        "actions": [
+          {
+            "id": "resume-view",
+            "rect": {
+              "x": 359.03125,
+              "y": 199.484375,
+              "width": 44,
+              "height": 44,
+              "top": 199.484375,
+              "right": 403.03125,
+              "bottom": 243.484375,
+              "left": 359.03125
+            }
+          },
+          {
+            "id": "resume-download",
+            "rect": {
+              "x": 409.03125,
+              "y": 199.484375,
+              "width": 44,
+              "height": 44,
+              "top": 199.484375,
+              "right": 453.03125,
+              "bottom": 243.484375,
+              "left": 409.03125
+            }
+          },
+          {
+            "id": "capture-control",
+            "rect": {
+              "x": 209.265625,
+              "y": 241.609375,
+              "width": 118.453125,
+              "height": 49.390625,
+              "top": 241.609375,
+              "right": 327.71875,
+              "bottom": 291,
+              "left": 209.265625
+            }
+          }
+        ]
+      },
+      "errors": []
+    }
+  ],
+  "limits": "Native view tabs and downloads tested locally; no hosted-origin browser verification claimed"
+}

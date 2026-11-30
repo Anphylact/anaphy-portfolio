@@ -1,0 +1,57 @@
+{
+  "browser": "Local HTTP Chromium; touch/viewport emulation, not physical devices",
+  "runs": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "bilingualTitles": true,
+      "correctProjectLinks": true,
+      "toolSwitch": true,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "bilingualTitles": true,
+      "correctProjectLinks": true,
+      "toolSwitch": true,
+      "errors": []
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "bilingualTitles": true,
+      "correctProjectLinks": true,
+      "toolSwitch": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "bilingualTitles": true,
+      "correctProjectLinks": true,
+      "toolSwitch": true,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "bilingualTitles": true,
+      "correctProjectLinks": true,
+      "toolSwitch": true,
+      "errors": []
+    }
+  ],
+  "shortScreenFinal": [
+    {
+      "width": 320,
+      "height": 568,
+      "bilingualTitles": true,
+      "correctProjectLinks": true,
+      "toolSwitch": true,
+      "errors": []
+    }
+  ],
+  "unchanged": "SVG geometry/timing, Premiere Pro text, all software descriptions, PROFILE; no projects data/media changes",
+  "onlineLimit": "Hosted preview not browser-verified due environment network restrictions"
+}

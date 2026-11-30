@@ -1,0 +1,116 @@
+{
+  "browser": "Local HTTP Chromium, mobile touch/viewport emulation; not physical hardware",
+  "runs": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "toolsUnchanged": true,
+      "noRelatedOrPlaceholder": true,
+      "scroll": {
+        "top": 84,
+        "max": 84,
+        "rect": {
+          "x": 691.1875,
+          "y": 388.796875,
+          "width": 921.59375,
+          "height": 518.390625,
+          "top": 388.796875,
+          "right": 1612.78125,
+          "bottom": 907.1875,
+          "left": 691.1875
+        }
+      },
+      "profileReopenResets": true,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "toolsUnchanged": true,
+      "noRelatedOrPlaceholder": true,
+      "scroll": {
+        "top": 199,
+        "max": 199,
+        "rect": {
+          "x": 518.390625,
+          "y": 324,
+          "width": 691.1875,
+          "height": 432,
+          "top": 324,
+          "right": 1209.578125,
+          "bottom": 756,
+          "left": 518.390625
+        }
+      },
+      "profileReopenResets": true,
+      "errors": []
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "toolsUnchanged": true,
+      "noRelatedOrPlaceholder": true,
+      "scroll": {
+        "top": 292,
+        "max": 292,
+        "rect": {
+          "x": 491.75,
+          "y": 276.46875,
+          "width": 655.671875,
+          "height": 368.625,
+          "top": 276.46875,
+          "right": 1147.421875,
+          "bottom": 645.09375,
+          "left": 491.75
+        }
+      },
+      "profileReopenResets": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "toolsUnchanged": true,
+      "noRelatedOrPlaceholder": true,
+      "scroll": {
+        "top": 431,
+        "max": 431,
+        "rect": {
+          "x": 74.09375,
+          "y": 278.515625,
+          "width": 276.890625,
+          "height": 438.875,
+          "top": 278.515625,
+          "right": 350.984375,
+          "bottom": 717.390625,
+          "left": 74.09375
+        }
+      },
+      "profileReopenResets": true,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "toolsUnchanged": true,
+      "noRelatedOrPlaceholder": true,
+      "scroll": {
+        "top": 676,
+        "max": 676,
+        "rect": {
+          "x": 60.796875,
+          "y": 204.953125,
+          "width": 227.1875,
+          "height": 277.828125,
+          "top": 204.953125,
+          "right": 287.984375,
+          "bottom": 482.78125,
+          "left": 60.796875
+        }
+      },
+      "profileReopenResets": true,
+      "errors": []
+    }
+  ],
+  "limits": "No hosted-domain browser verification or new performance benchmark"
+}

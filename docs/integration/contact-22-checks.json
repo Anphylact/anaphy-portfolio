@@ -1,0 +1,487 @@
+{
+  "browser": "Local HTTP Chromium; mobile viewport/touch emulation, not physical hardware",
+  "runs": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "before": {
+        "title": {
+          "x": 86.390625,
+          "y": 200,
+          "width": 1673.609375,
+          "height": 117.59375,
+          "top": 200,
+          "right": 1760,
+          "bottom": 317.59375,
+          "left": 86.390625
+        },
+        "frame": {
+          "x": 86.390625,
+          "y": 341.59375,
+          "width": 1673.609375,
+          "height": 634.40625,
+          "top": 341.59375,
+          "right": 1760,
+          "bottom": 976,
+          "left": 86.390625
+        },
+        "cross": {
+          "x": 899.1875,
+          "y": 634.796875,
+          "width": 48,
+          "height": 48,
+          "top": 634.796875,
+          "right": 947.1875,
+          "bottom": 682.796875,
+          "left": 899.1875
+        },
+        "prompt": {
+          "x": 863.96875,
+          "y": 688.796875,
+          "width": 118.453125,
+          "height": 49.390625,
+          "top": 688.796875,
+          "right": 982.421875,
+          "bottom": 738.1875,
+          "left": 863.96875
+        },
+        "opacity": "1",
+        "filter": "none",
+        "inside": false
+      },
+      "after": {
+        "title": {
+          "x": 86.390625,
+          "y": 200,
+          "width": 1673.609375,
+          "height": 117.59375,
+          "top": 200,
+          "right": 1760,
+          "bottom": 317.59375,
+          "left": 86.390625
+        },
+        "frame": {
+          "x": 86.390625,
+          "y": 341.59375,
+          "width": 1673.609375,
+          "height": 634.40625,
+          "top": 341.59375,
+          "right": 1760,
+          "bottom": 976,
+          "left": 86.390625
+        },
+        "cross": {
+          "x": 899.1875,
+          "y": 634.796875,
+          "width": 48,
+          "height": 48,
+          "top": 634.796875,
+          "right": 947.1875,
+          "bottom": 682.796875,
+          "left": 899.1875
+        },
+        "prompt": {
+          "x": 863.96875,
+          "y": 913.609375,
+          "width": 118.453125,
+          "height": 49.390625,
+          "top": 913.609375,
+          "right": 982.421875,
+          "bottom": 963,
+          "left": 863.96875
+        },
+        "opacity": "1",
+        "filter": "none",
+        "inside": false
+      },
+      "titleAlwaysClear": true,
+      "focusAndRefocus": true
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "before": {
+        "title": {
+          "x": 64.796875,
+          "y": 200,
+          "width": 1215.203125,
+          "height": 109.734375,
+          "top": 200,
+          "right": 1280,
+          "bottom": 309.734375,
+          "left": 64.796875
+        },
+        "frame": {
+          "x": 64.796875,
+          "y": 333.734375,
+          "width": 1215.203125,
+          "height": 462.265625,
+          "top": 333.734375,
+          "right": 1280,
+          "bottom": 796,
+          "left": 64.796875
+        },
+        "cross": {
+          "x": 648.390625,
+          "y": 540.859375,
+          "width": 48,
+          "height": 48,
+          "top": 540.859375,
+          "right": 696.390625,
+          "bottom": 588.859375,
+          "left": 648.390625
+        },
+        "prompt": {
+          "x": 613.171875,
+          "y": 594.859375,
+          "width": 118.453125,
+          "height": 49.390625,
+          "top": 594.859375,
+          "right": 731.625,
+          "bottom": 644.25,
+          "left": 613.171875
+        },
+        "opacity": "1",
+        "filter": "none",
+        "inside": false
+      },
+      "after": {
+        "title": {
+          "x": 64.796875,
+          "y": 200,
+          "width": 1215.203125,
+          "height": 109.734375,
+          "top": 200,
+          "right": 1280,
+          "bottom": 309.734375,
+          "left": 64.796875
+        },
+        "frame": {
+          "x": 64.796875,
+          "y": 333.734375,
+          "width": 1215.203125,
+          "height": 462.265625,
+          "top": 333.734375,
+          "right": 1280,
+          "bottom": 796,
+          "left": 64.796875
+        },
+        "cross": {
+          "x": 648.390625,
+          "y": 540.859375,
+          "width": 48,
+          "height": 48,
+          "top": 540.859375,
+          "right": 696.390625,
+          "bottom": 588.859375,
+          "left": 648.390625
+        },
+        "prompt": {
+          "x": 613.171875,
+          "y": 733.609375,
+          "width": 118.453125,
+          "height": 49.390625,
+          "top": 733.609375,
+          "right": 731.625,
+          "bottom": 783,
+          "left": 613.171875
+        },
+        "opacity": "1",
+        "filter": "none",
+        "inside": false
+      },
+      "titleAlwaysClear": true,
+      "focusAndRefocus": true
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "before": {
+        "title": {
+          "x": 61.46875,
+          "y": 200,
+          "width": 1144.53125,
+          "height": 104.8125,
+          "top": 200,
+          "right": 1206,
+          "bottom": 304.8125,
+          "left": 61.46875
+        },
+        "frame": {
+          "x": 61.46875,
+          "y": 328.8125,
+          "width": 1144.53125,
+          "height": 335.1875,
+          "top": 328.8125,
+          "right": 1206,
+          "bottom": 664,
+          "left": 61.46875
+        },
+        "cross": {
+          "x": 609.734375,
+          "y": 472.40625,
+          "width": 48,
+          "height": 48,
+          "top": 472.40625,
+          "right": 657.734375,
+          "bottom": 520.40625,
+          "left": 609.734375
+        },
+        "prompt": {
+          "x": 574.5,
+          "y": 526.40625,
+          "width": 118.453125,
+          "height": 49.390625,
+          "top": 526.40625,
+          "right": 692.953125,
+          "bottom": 575.796875,
+          "left": 574.5
+        },
+        "opacity": "1",
+        "filter": "none",
+        "inside": false
+      },
+      "after": {
+        "title": {
+          "x": 61.46875,
+          "y": 200,
+          "width": 1144.53125,
+          "height": 104.8125,
+          "top": 200,
+          "right": 1206,
+          "bottom": 304.8125,
+          "left": 61.46875
+        },
+        "frame": {
+          "x": 61.46875,
+          "y": 328.8125,
+          "width": 1144.53125,
+          "height": 335.1875,
+          "top": 328.8125,
+          "right": 1206,
+          "bottom": 664,
+          "left": 61.46875
+        },
+        "cross": {
+          "x": 609.734375,
+          "y": 472.40625,
+          "width": 48,
+          "height": 48,
+          "top": 472.40625,
+          "right": 657.734375,
+          "bottom": 520.40625,
+          "left": 609.734375
+        },
+        "prompt": {
+          "x": 574.5,
+          "y": 601.609375,
+          "width": 118.453125,
+          "height": 49.390625,
+          "top": 601.609375,
+          "right": 692.953125,
+          "bottom": 651,
+          "left": 574.5
+        },
+        "opacity": "1",
+        "filter": "none",
+        "inside": false
+      },
+      "titleAlwaysClear": true,
+      "focusAndRefocus": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "before": {
+        "title": {
+          "x": 24,
+          "y": 190,
+          "width": 326,
+          "height": 69.984375,
+          "top": 190,
+          "right": 350,
+          "bottom": 259.984375,
+          "left": 24
+        },
+        "frame": {
+          "x": 24,
+          "y": 283.984375,
+          "width": 326,
+          "height": 456.015625,
+          "top": 283.984375,
+          "right": 350,
+          "bottom": 740,
+          "left": 24
+        },
+        "cross": {
+          "x": 163,
+          "y": 487.984375,
+          "width": 48,
+          "height": 48,
+          "top": 487.984375,
+          "right": 211,
+          "bottom": 535.984375,
+          "left": 163
+        },
+        "prompt": {
+          "x": 134.4375,
+          "y": 541.984375,
+          "width": 105.125,
+          "height": 46.5,
+          "top": 541.984375,
+          "right": 239.5625,
+          "bottom": 588.484375,
+          "left": 134.4375
+        },
+        "opacity": "1",
+        "filter": "none",
+        "inside": false
+      },
+      "after": {
+        "title": {
+          "x": 24,
+          "y": 190,
+          "width": 326,
+          "height": 69.984375,
+          "top": 190,
+          "right": 350,
+          "bottom": 259.984375,
+          "left": 24
+        },
+        "frame": {
+          "x": 24,
+          "y": 283.984375,
+          "width": 326,
+          "height": 456.015625,
+          "top": 283.984375,
+          "right": 350,
+          "bottom": 740,
+          "left": 24
+        },
+        "cross": {
+          "x": 163,
+          "y": 487.984375,
+          "width": 48,
+          "height": 48,
+          "top": 487.984375,
+          "right": 211,
+          "bottom": 535.984375,
+          "left": 163
+        },
+        "prompt": {
+          "x": 134.4375,
+          "y": 680.5,
+          "width": 105.125,
+          "height": 46.5,
+          "top": 680.5,
+          "right": 239.5625,
+          "bottom": 727,
+          "left": 134.4375
+        },
+        "opacity": "1",
+        "filter": "none",
+        "inside": false
+      },
+      "titleAlwaysClear": true,
+      "focusAndRefocus": true
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "before": {
+        "title": {
+          "x": 24,
+          "y": 176,
+          "width": 256,
+          "height": 69.984375,
+          "top": 176,
+          "right": 280,
+          "bottom": 245.984375,
+          "left": 24
+        },
+        "frame": {
+          "x": 24,
+          "y": 269.984375,
+          "width": 256,
+          "height": 440,
+          "top": 269.984375,
+          "right": 280,
+          "bottom": 709.984375,
+          "left": 24
+        },
+        "cross": {
+          "x": 128,
+          "y": 465.984375,
+          "width": 48,
+          "height": 48,
+          "top": 465.984375,
+          "right": 176,
+          "bottom": 513.984375,
+          "left": 128
+        },
+        "prompt": {
+          "x": 99.4375,
+          "y": 519.984375,
+          "width": 105.125,
+          "height": 46.5,
+          "top": 519.984375,
+          "right": 204.5625,
+          "bottom": 566.484375,
+          "left": 99.4375
+        },
+        "opacity": "1",
+        "filter": "none",
+        "inside": false
+      },
+      "after": {
+        "title": {
+          "x": 24,
+          "y": -66,
+          "width": 256,
+          "height": 69.984375,
+          "top": -66,
+          "right": 280,
+          "bottom": 3.984375,
+          "left": 24
+        },
+        "frame": {
+          "x": 24,
+          "y": 27.984375,
+          "width": 256,
+          "height": 440,
+          "top": 27.984375,
+          "right": 280,
+          "bottom": 467.984375,
+          "left": 24
+        },
+        "cross": {
+          "x": 128,
+          "y": 223.984375,
+          "width": 48,
+          "height": 48,
+          "top": 223.984375,
+          "right": 176,
+          "bottom": 271.984375,
+          "left": 128
+        },
+        "prompt": {
+          "x": 99.4375,
+          "y": 408.484375,
+          "width": 105.125,
+          "height": 46.5,
+          "top": 408.484375,
+          "right": 204.5625,
+          "bottom": 454.984375,
+          "left": 99.4375
+        },
+        "opacity": "1",
+        "filter": "none",
+        "inside": false
+      },
+      "titleAlwaysClear": true,
+      "focusAndRefocus": true
+    }
+  ],
+  "pixelCheck": "1440 and 390 title screenshot crops byte-identical in pixel values before/after focus",
+  "onlineLimit": "No hosted-domain browser verification claimed"
+}

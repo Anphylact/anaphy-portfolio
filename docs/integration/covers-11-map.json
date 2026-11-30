@@ -1,0 +1,32 @@
+[
+  {
+    "source": "FUSION PARK(FUSION选品会开幕视频)_封面.png",
+    "destination": "assets/covers/fusion.png",
+    "bytes": 170573,
+    "sha256": "7a92a0255ba6ed20b957ab401e9efb1ca68a6252a46eedf162865092ac6fbcdd"
+  },
+  {
+    "source": "第二届湖南旅发大会宣传视频_封面.png",
+    "destination": "assets/covers/hunan-tourism.png",
+    "bytes": 432173,
+    "sha256": "e67b3d065867de46f16f73011e789f84c76901d8d2f53bbb0d6fac2805ec17cc"
+  },
+  {
+    "source": "22.12.12 双子星出走计划_封面.png",
+    "destination": "assets/covers/gemini.png",
+    "bytes": 1463241,
+    "sha256": "d9ee13b5581af773fa49cc4838b4f64b4faab9bdd0929c12b5fba8afc0034145"
+  },
+  {
+    "source": "生物安全_封面.png",
+    "destination": "assets/covers/biosafety.png",
+    "bytes": 583995,
+    "sha256": "5585f68cefa7be0f6c1b7fd0fa692d9c2624df939cef3f8d14cc9f219f69ec3e"
+  },
+  {
+    "source": "21.12.30 黄湖雁鸭_封面.png",
+    "destination": "assets/covers/huanghu.png",
+    "bytes": 2111353,
+    "sha256": "9e8a5d41c8a46be06cac936e1799b6127603f000733ef3c0b10516df57eb3af7"
+  }
+]

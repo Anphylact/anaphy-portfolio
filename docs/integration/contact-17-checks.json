@@ -1,0 +1,184 @@
+{
+  "browser": "Local HTTP Chromium, real Clipboard API and native Control+V paste; mobile touch/viewport emulation, not physical devices",
+  "runs": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "copied": [
+        {
+          "target": "email",
+          "pasted": "gaomingyuan93@163.com"
+        },
+        {
+          "target": "copy-email",
+          "pasted": "gaomingyuan93@163.com"
+        },
+        {
+          "target": "wechat-value",
+          "pasted": "15111286075"
+        },
+        {
+          "target": "copy-wechat",
+          "pasted": "15111286075"
+        }
+      ],
+      "refocus": true,
+      "returnHome": true,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "copied": [
+        {
+          "target": "email",
+          "pasted": "gaomingyuan93@163.com"
+        },
+        {
+          "target": "copy-email",
+          "pasted": "gaomingyuan93@163.com"
+        },
+        {
+          "target": "wechat-value",
+          "pasted": "15111286075"
+        },
+        {
+          "target": "copy-wechat",
+          "pasted": "15111286075"
+        }
+      ],
+      "refocus": true,
+      "returnHome": true,
+      "errors": []
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "copied": [
+        {
+          "target": "email",
+          "pasted": "gaomingyuan93@163.com"
+        },
+        {
+          "target": "copy-email",
+          "pasted": "gaomingyuan93@163.com"
+        },
+        {
+          "target": "wechat-value",
+          "pasted": "15111286075"
+        },
+        {
+          "target": "copy-wechat",
+          "pasted": "15111286075"
+        }
+      ],
+      "refocus": true,
+      "returnHome": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "copied": [
+        {
+          "target": "email",
+          "pasted": "gaomingyuan93@163.com"
+        },
+        {
+          "target": "copy-email",
+          "pasted": "gaomingyuan93@163.com"
+        },
+        {
+          "target": "wechat-value",
+          "pasted": "15111286075"
+        },
+        {
+          "target": "copy-wechat",
+          "pasted": "15111286075"
+        }
+      ],
+      "refocus": true,
+      "returnHome": true,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "copied": [
+        {
+          "target": "email",
+          "pasted": "gaomingyuan93@163.com"
+        },
+        {
+          "target": "copy-email",
+          "pasted": "gaomingyuan93@163.com"
+        },
+        {
+          "target": "wechat-value",
+          "pasted": "15111286075"
+        },
+        {
+          "target": "copy-wechat",
+          "pasted": "15111286075"
+        }
+      ],
+      "refocus": true,
+      "returnHome": true,
+      "errors": []
+    }
+  ],
+  "finalDesktopRowAlignmentRetest": [
+    {
+      "width": 1440,
+      "height": 900,
+      "copied": [
+        {
+          "target": "email",
+          "pasted": "gaomingyuan93@163.com"
+        },
+        {
+          "target": "copy-email",
+          "pasted": "gaomingyuan93@163.com"
+        },
+        {
+          "target": "wechat-value",
+          "pasted": "15111286075"
+        },
+        {
+          "target": "copy-wechat",
+          "pasted": "15111286075"
+        }
+      ],
+      "refocus": true,
+      "returnHome": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "copied": [
+        {
+          "target": "email",
+          "pasted": "gaomingyuan93@163.com"
+        },
+        {
+          "target": "copy-email",
+          "pasted": "gaomingyuan93@163.com"
+        },
+        {
+          "target": "wechat-value",
+          "pasted": "15111286075"
+        },
+        {
+          "target": "copy-wechat",
+          "pasted": "15111286075"
+        }
+      ],
+      "refocus": true,
+      "returnHome": true,
+      "errors": []
+    }
+  ],
+  "keyboardAndReducedMotion": "passed focus activation, Enter on email, actual clipboard equality, filter none",
+  "onlineLimit": "Preview origin CONNECT blocked by environment proxy with HTTP 403; no hosted browser test claimed"
+}

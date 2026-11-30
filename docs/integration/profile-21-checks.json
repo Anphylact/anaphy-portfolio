@@ -1,0 +1,159 @@
+{
+  "browser": "Local HTTP Chromium; mobile viewport/touch emulation, not physical devices",
+  "runs": [
+    {
+      "width": 1440,
+      "height": 900,
+      "sizes": {
+        "zh": 20,
+        "name": 16,
+        "en": 12,
+        "weight": "700"
+      },
+      "state": {
+        "scroll": 288,
+        "max": 288,
+        "heading": {
+          "x": 518.390625,
+          "y": 681.53125,
+          "width": 667.1875,
+          "height": 28,
+          "top": 681.53125,
+          "right": 1185.578125,
+          "bottom": 709.53125,
+          "left": 518.390625
+        },
+        "scroller": {
+          "x": 518.390625,
+          "y": 324,
+          "width": 691.1875,
+          "height": 432,
+          "top": 324,
+          "right": 1209.578125,
+          "bottom": 756,
+          "left": 518.390625
+        },
+        "nodeY": 696,
+        "center": 695.53125
+      },
+      "noPdfButton": true,
+      "errors": []
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "sizes": {
+        "zh": 20,
+        "name": 16,
+        "en": 12,
+        "weight": "700"
+      },
+      "state": {
+        "scroll": 380,
+        "max": 380,
+        "heading": {
+          "x": 491.75,
+          "y": 571.59375,
+          "width": 631.671875,
+          "height": 28,
+          "top": 571.59375,
+          "right": 1123.421875,
+          "bottom": 599.59375,
+          "left": 491.75
+        },
+        "scroller": {
+          "x": 491.75,
+          "y": 276.46875,
+          "width": 655.671875,
+          "height": 368.625,
+          "top": 276.46875,
+          "right": 1147.421875,
+          "bottom": 645.09375,
+          "left": 491.75
+        },
+        "nodeY": 585.48,
+        "center": 585.59375
+      },
+      "noPdfButton": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "sizes": {
+        "zh": 18,
+        "name": 15,
+        "en": 12,
+        "weight": "700"
+      },
+      "state": {
+        "scroll": 501,
+        "max": 501,
+        "heading": {
+          "x": 74.09375,
+          "y": 655.828125,
+          "width": 261.890625,
+          "height": 25.1875,
+          "top": 655.828125,
+          "right": 335.984375,
+          "bottom": 681.015625,
+          "left": 74.09375
+        },
+        "scroller": {
+          "x": 74.09375,
+          "y": 278.515625,
+          "width": 276.890625,
+          "height": 438.875,
+          "top": 278.515625,
+          "right": 350.984375,
+          "bottom": 717.390625,
+          "left": 74.09375
+        },
+        "nodeY": 668.02,
+        "center": 668.421875
+      },
+      "noPdfButton": true,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "sizes": {
+        "zh": 18,
+        "name": 15,
+        "en": 12,
+        "weight": "700"
+      },
+      "state": {
+        "scroll": 745,
+        "max": 745,
+        "heading": {
+          "x": 60.796875,
+          "y": 421.515625,
+          "width": 212.1875,
+          "height": 25.1875,
+          "top": 421.515625,
+          "right": 272.984375,
+          "bottom": 446.703125,
+          "left": 60.796875
+        },
+        "scroller": {
+          "x": 60.796875,
+          "y": 204.953125,
+          "width": 227.1875,
+          "height": 277.828125,
+          "top": 204.953125,
+          "right": 287.984375,
+          "bottom": 482.78125,
+          "left": 60.796875
+        },
+        "nodeY": 434.46000000000004,
+        "center": 434.109375
+      },
+      "noPdfButton": true,
+      "errors": []
+    }
+  ],
+  "pdf": "No supplied public PDF found in repository; CONTACT resumeUrl remains null; no href or visible download control. Real download has not been tested.",
+  "scope": "PROFILE typography, final resume node and future filename; existing biography unchanged"
+}
