@@ -2,7 +2,7 @@
 (() => {
   const $ = id => document.getElementById(id);
   const root=$('contact'), frame=$('viewfinder'), autofocus=$('autofocus'), flash=$('shutter-flash'), trigger=$('focus-trigger'), panel=$('contact-panel');
-  const control=$('capture-control'), feedback=$('copy-feedback'), invitation=frame.querySelector('.headline');
+  const control=$('capture-control'), feedback=$('copy-feedback');
   let feedbackTimer=0;
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');
   let chapterVisible=parent===window||!document.documentElement.dataset.chapter,inactiveAt=performance.now();
@@ -27,7 +27,6 @@
     const blur=goal===0&&animation?animation.fromBlur+(20-animation.fromBlur)*reset:goal===0?20:sample(blurStops,playhead);
     const filter=blur===0?'none':`blur(${blur.toFixed(3)}px)`;
     if(panel.style.filter!==filter)panel.style.filter=filter;
-    if(invitation){invitation.style.opacity=String(1-phase(0,.25));invitation.setAttribute('aria-hidden',String(playhead>.25));}
     // A permanent cross and nearby corner strokes form one compact AF reticle.
     const tightening=phase(0,.18)*(1-phase(.25,.43))+.65*phase(.46,.64)*(1-phase(.72,.78));
     const inset=34-7*tightening, arm=12;

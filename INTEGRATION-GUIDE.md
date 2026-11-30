@@ -2,9 +2,19 @@
 
 本轮继续更新同一分支 integrate-approved-portfolio 和同一 PR #15，不创建重复 PR，不合并 main。
 
-预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=profile-21
+预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=contact-22
 
-## 本轮：PROFILE中文分组层级与简历末尾节点（profile-21）
+## 本轮：CONTACT标题移至框外并始终清晰（contact-22）
+
+「让我们一起创造 / LET'S MAKE SOMETHING.」整体从取景器DOM移到同一main中、框的上方，居中共用安全内容宽度，留24px间距。移除邀请语参与对焦的opacity/aria-hidden逻辑，因此对焦前、中、后都保持原文字及清晰度。左上联系/CONTACT和固定品牌保留。
+
+框内十字位于真正的几何中心，未完成对焦时状态提示在十字上方、CLICK TO FOCUS/点击对焦在下方，三者水平居中。完成后仍沿用原联系方式、上方IN FOCUS与底部重新对焦。原二次寻焦、锁定、快门、复制及返回首页逻辑不变。框随剩余高度自适应；320短屏仍允许内文档滚动。
+
+实际本地HTTP Chromium检查1920×1080、1440×900、1366×768、390×844、320×568：标题在框外且与框横向中心误差<1px，十字与框中心误差<1px，提示水平居中；初始/对焦中/完成后标题opacity=1且filter=none，联系方式正确，辅助标记拍摄后消失，重新对焦正常。1440和390截图标题区域对焦前后像素完全相同；截图已查看。手机为触屏仿真，未声称线上域名浏览器验收。其余页面与资料未改。
+
+[桌面初始](docs/integration/previews/contact-22/before-1440.png) · [桌面完成](docs/integration/previews/contact-22/after-1440.png) · [手机初始](docs/integration/previews/contact-22/before-390.png) · [手机完成](docs/integration/previews/contact-22/after-390.png) · [验收](docs/integration/contact-22-checks.json)。
+
+## 历史：PROFILE中文分组层级与简历末尾节点（profile-21）
 
 教育背景、实践经历、创作兴趣改为中文在前且加粗（桌面20px、手机18px/700），学校/单位仍16px、15px。英文EDUCATION/EXPERIENCE/INTERESTS保留为旁边12px辅助文字，基线对齐；节点改为对齐分组标题中心。新增第四节「个人简历 / RESUME」。原正文、独立滚动、关闭恢复与时间轴实现保持。
 
