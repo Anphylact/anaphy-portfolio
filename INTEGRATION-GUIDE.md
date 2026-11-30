@@ -2,9 +2,19 @@
 
 本轮继续更新同一分支 integrate-approved-portfolio 和同一 PR #15，不创建重复 PR，不合并 main。
 
-预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=profile-20
+预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=profile-21
 
-## 本轮：工具箱去除作品入口与真实个人经历（profile-20）
+## 本轮：PROFILE中文分组层级与简历末尾节点（profile-21）
+
+教育背景、实践经历、创作兴趣改为中文在前且加粗（桌面20px、手机18px/700），学校/单位仍16px、15px。英文EDUCATION/EXPERIENCE/INTERESTS保留为旁边12px辅助文字，基线对齐；节点改为对齐分组标题中心。新增第四节「个人简历 / RESUME」。原正文、独立滚动、关闭恢复与时间轴实现保持。
+
+仓库未找到用户提供的公开版PDF，CONTACT resumeUrl仍为null。因此末尾节点显示，但下载按钮hidden且无href，没有创建假文件/链接。未来setResume接入真实地址时显示「下载简历（PDF） ↓」，download明确为「高明媛-个人简历.pdf」；当前没有实际PDF，未声称下载已验收。独立原型原接口兼容保留。
+
+本地HTTP Chromium 1440×900、1366×768、390×844、320×568：中文标题大于条目名称且英文较小，四分组标题正确；确认无下载按钮及href。实际滚动至最后节点，其完整位于滚动区内，时间轴节点与标题中心误差<1px；ABOUT展开状态NEXT保持隐藏，关闭正常，无JS错误。查看桌面/手机顶部和末尾截图；手机为触屏仿真非实机，不声称线上预览浏览器验证。其他模块/章节、媒体与项目资料未改。
+
+[桌面](docs/integration/previews/profile-21/top-1440.png) · [手机](docs/integration/previews/profile-21/top-390.png) · [手机末尾](docs/integration/previews/profile-21/end-390.png) · [验收](docs/integration/profile-21-checks.json)。
+
+## 历史：工具箱去除作品入口与真实个人经历（profile-20）
 
 TOOLKIT保留原主文案、八个软件说明和切换，移除右下作品入口。PROFILE沿前四项补「个人经历」中文标题（展开与概览同规则），删除作品入口及跳转反馈；共享事件处理还阻止不可用模块触发旧跳转。
 

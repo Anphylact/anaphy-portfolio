@@ -41,15 +41,16 @@ window.createAboutAdditions = ({ root, svg, copy, request, reduced }) => {
   const profile = document.createElement('section'); profile.id = 'profile-scroll'; profile.hidden = true;
   profile.tabIndex = 0; profile.setAttribute('aria-label', '个人经历时间轴，可独立纵向滚动');
   profile.innerHTML = root.dataset.chapterHeading ? `<div class="profile-track">
-    <section><h3>EDUCATION <span>/ 教育背景</span></h3>
+    <section><h3 class="profile-group-title"><span class="profile-group-zh">教育背景</span><span class="profile-group-en" lang="en">EDUCATION</span></h3>
       <div class="profile-entry"><p class="profile-entry-title">韩国东西大学（동서대학교）｜影像内容学 · 艺术学硕士</p><p>研究方向：生成式 AI 动态影像与观众认同机制。</p></div>
       <div class="profile-entry"><p class="profile-entry-title">中南财经政法大学｜电影学 · 本科</p></div>
     </section>
-    <section><h3>EXPERIENCE <span>/ 实践经历</span></h3>
+    <section><h3 class="profile-group-title"><span class="profile-group-zh">实践经历</span><span class="profile-group-en" lang="en">EXPERIENCE</span></h3>
       <div class="profile-entry"><p class="profile-entry-title">湖南经视｜后期制作实习</p><p>制作过《霍元甲》《精武门》《回家的诱惑》等电视剧的宣传片，多数项目从素材筛选到成片输出由我独立完成。也参与每日新闻直播的图文包装，在播出前和直播过程中，根据最新信息及时更新画面。</p></div>
       <div class="profile-entry"><p class="profile-entry-title">动画学术趴（B 站）｜文案</p><p>独立完成动画评论视频的资料整理、内容分析与文案撰写。写稿时会标注适配的画面、集数和时间点，也参与预成片审片，就内容节奏、画面衔接及视听内容与文案的匹配提出修改建议。</p></div>
     </section>
-    <section><h3>INTERESTS <span>/ 创作兴趣</span></h3><p>关注影像叙事、动画与游戏文化，尤其喜欢观察作品怎样通过画面和节奏塑造人物。</p></section>
+    <section><h3 class="profile-group-title"><span class="profile-group-zh">创作兴趣</span><span class="profile-group-en" lang="en">INTERESTS</span></h3><p>关注影像叙事、动画与游戏文化，尤其喜欢观察作品怎样通过画面和节奏塑造人物。</p></section>
+    <section><h3 class="profile-group-title"><span class="profile-group-zh">个人简历</span><span class="profile-group-en" lang="en">RESUME</span></h3><a id="resume-link" hidden download="高明媛-个人简历.pdf">下载简历（PDF） ↓</a></section>
   </div>` : `<div class="profile-track">
     <section><h3>EDUCATION <span>/ 教育背景</span></h3><p>东西大学（동서대학교）<br>影像内容学科<br>艺术学硕士</p></section>
     <section><h3>EXPERIENCE <span>/ 项目经历</span></h3><p class="profile-placeholder">项目经历待补充</p><p class="profile-note">保留可编辑区域，后续填写真实项目。</p></section>
@@ -65,11 +66,12 @@ window.createAboutAdditions = ({ root, svg, copy, request, reduced }) => {
   window.AboutPrototype = Object.freeze({
     setResume(value) {
       const link = profile.querySelector('#resume-link'), status = profile.querySelector('#resume-status');
-      if(!link||!status)return;
-      if (!value) { link.removeAttribute('href'); link.setAttribute('aria-disabled','true'); status.textContent='简历文件待接入'; return; }
+      if(!link)return;
+      const integrated=!!root.dataset.chapterHeading;
+      if (!value) { link.removeAttribute('href'); link.setAttribute('aria-disabled','true');if(integrated)link.hidden=true;if(status)status.textContent='简历文件待接入';request();return; }
       const url = new URL(value, document.baseURI);
       if (!['https:','http:'].includes(url.protocol) && !(url.protocol === 'file:' && location.protocol === 'file:')) throw new TypeError('简历仅支持真实文件路径或 HTTP(S) 链接');
-      link.href = url.href; link.removeAttribute('aria-disabled'); status.textContent = '简历已接入';
+      link.href = url.href; link.removeAttribute('aria-disabled');if(integrated){link.download='高明媛-个人简历.pdf';link.hidden=false;}if(status)status.textContent = '简历已接入';request();
     }
   });
   reduced.addEventListener('change', () => {
@@ -127,7 +129,8 @@ window.createAboutAdditions = ({ root, svg, copy, request, reduced }) => {
         });
         shape.firstChild.setAttribute('d',points.join(' '));
         profile.querySelectorAll('.profile-track > section').forEach((section,i)=>{
-          const y=g.top+section.offsetTop-profile.scrollTop+8;
+          const center=root.dataset.chapterHeading?section.querySelector('h3').offsetHeight/2:8;
+          const y=g.top+section.offsetTop-profile.scrollTop+center;
           markerNodes[i].setAttribute('cx',g.x); markerNodes[i].setAttribute('cy',y);
           markerNodes[i].setAttribute('visibility',y>=g.top+2&&y<=g.top+g.length-2?'visible':'hidden');
         });

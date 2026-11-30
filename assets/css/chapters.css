@@ -107,3 +107,11 @@ html[data-chapter='about'] .profile-entry{margin-top:22px}
 html[data-chapter='about'] .profile-entry-title{font-weight:600;margin-bottom:8px}
 @media(max-width:650px){html[data-chapter='about'] .profile-track p{font-size:15px}}
 @media(max-width:650px) and (max-height:700px){html[data-chapter='about'] #profile-scroll{top:calc(22svh + 80px);height:calc(63svh - 80px)}}
+
+/* Chinese groups lead, with a smaller English companion on the same baseline. */
+html[data-chapter='about'] .profile-track .profile-group-title{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;line-height:1.4;letter-spacing:0}
+html[data-chapter='about'] .profile-track .profile-group-zh{font-size:20px;font-weight:700;line-height:1.4;opacity:1}
+html[data-chapter='about'] .profile-track .profile-group-en{font-size:12px;font-weight:400;line-height:1.4;letter-spacing:1px;opacity:1}
+html[data-chapter='about'] #resume-link{font-size:16px;line-height:1.6;min-height:44px;padding:10px 0}
+@media(max-width:650px){html[data-chapter='about'] .profile-track .profile-group-zh{font-size:18px}html[data-chapter='about'] #resume-link{font-size:15px}}
+html[data-chapter='about'] #resume-link[hidden]{display:none!important}
