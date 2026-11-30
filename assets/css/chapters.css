@@ -125,3 +125,74 @@ html[data-chapter='contact'] .contact-shell:not([data-state='focused']) .focus-m
 html[data-chapter='contact'] .contact-shell:not([data-state='focused']) .frame-controls{top:calc(50% + 30px);bottom:auto}
 @media(max-width:650px){html[data-chapter='contact'] main{padding-top:190px}html[data-chapter='contact'] .viewfinder{min-height:400px}}
 @media(max-width:650px) and (max-height:700px){html[data-chapter='contact'] main{padding-top:176px}html[data-chapter='contact'] .viewfinder{height:440px;flex:none}}
+
+/* Single-screen CONTACT: reserve fixed bands rather than scrolling the chapter or grid. */
+html[data-chapter='contact'],html[data-chapter='contact'] body{height:100%;overflow:hidden}
+html[data-chapter='contact'] .contact-shell{height:100svh;min-height:0;overflow:hidden}
+html[data-chapter='contact'] main{height:100%;padding:150px 0 calc(92px + env(safe-area-inset-bottom,0px));justify-content:flex-start;min-height:0}
+html[data-chapter='contact'] .headline{margin-bottom:16px}
+html[data-chapter='contact'] .viewfinder{flex:1 1 0;height:auto;min-height:0;max-height:none}
+html[data-chapter='contact'] .contact-grid{overflow:visible}
+html[data-chapter='contact'] .contact-shell[data-state='focused'] .focus-message{top:18px}
+html[data-chapter='contact'] .contact-panel{padding-block:8px}
+html[data-chapter='contact'] .frame-controls{bottom:8px}
+html[data-chapter='contact'] .copy-feedback{bottom:-3px}
+@media(max-width:650px){
+ html[data-chapter='contact'] main{padding-top:172px}
+ html[data-chapter='contact'] .headline .contact-invitation-en{margin-top:8px}
+ html[data-chapter='contact'] .contact-panel{padding:0}
+ html[data-chapter='contact'] .contact-grid{grid-template-rows:repeat(3,minmax(64px,1fr));gap:2px}
+ html[data-chapter='contact'] .contact-item{grid-template-columns:64px minmax(0,1fr) 44px;grid-template-rows:auto;grid-template-areas:'heading value actions';gap:0 6px;align-items:center;align-content:center}
+ html[data-chapter='contact'] .contact-item .contact-value{align-self:center}
+ html[data-chapter='contact'] .contact-grid .item-actions{align-self:center;justify-content:center;gap:0}
+ html[data-chapter='contact'] .contact-grid .inline-action{flex-direction:column;justify-content:center;gap:0;min-width:44px;padding:0}
+ html[data-chapter='contact'] #resume-view[aria-disabled='true'],html[data-chapter='contact'] #resume-download[aria-disabled='true']{display:none}
+ html[data-chapter='contact'] .copy-feedback{bottom:-2px}
+ html[data-chapter='contact'] .copy-feedback span{display:inline;margin-inline:3px}
+}
+@media(max-width:650px) and (max-height:700px){
+ html[data-chapter='contact'] .chapter-heading{top:56px}
+ html[data-chapter='contact'] .chapter-heading h1{font-size:28px}
+ html[data-chapter='contact'] .chapter-heading p{font-size:14px;margin-top:4px}
+ html[data-chapter='contact'] main{padding-top:116px;padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+ html[data-chapter='contact'] .headline{margin-bottom:10px}
+}
+
+@media(max-width:650px){
+ /* Mobile success stays on the copy control, with a live-region announcement. */
+ html[data-chapter='contact'] .copy-feedback{width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+}
+
+html[data-chapter='contact'] .contact-panel{display:block}
+html[data-chapter='contact'] .contact-grid{height:100%}
+@media(max-width:650px){
+ html[data-chapter='contact'] .contact-shell[data-state='focused'] .focus-message{top:30px}
+ html[data-chapter='contact'] .contact-grid{grid-template-rows:repeat(3,minmax(64px,max-content));align-content:center}
+}
+@media(max-width:650px) and (max-height:700px){
+ html[data-chapter='contact'] main{padding-top:112px;padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+ html[data-chapter='contact'] .headline{margin-bottom:8px}
+ html[data-chapter='contact'] .headline .contact-invitation{font-size:24px;line-height:1.25}
+ html[data-chapter='contact'] .headline .contact-invitation-en{margin-top:6px;line-height:1.3}
+}
+
+/* Short landscape screens retain three columns with actions beside their values. */
+@media(min-width:651px) and (max-height:500px){
+ html[data-chapter='contact'] .chapter-heading{top:58px;display:flex;gap:8px;align-items:baseline}
+ html[data-chapter='contact'] .chapter-heading h1{font-size:24px}
+ html[data-chapter='contact'] .chapter-heading p{font-size:12px;margin:0}
+ html[data-chapter='contact'] main{padding-top:36px;padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+ html[data-chapter='contact'] .headline{margin-bottom:8px}
+ html[data-chapter='contact'] .headline .contact-invitation{font-size:26px;line-height:1.15}
+ html[data-chapter='contact'] .headline .contact-invitation-en{font-size:12px;line-height:1.3;margin-top:4px}
+ html[data-chapter='contact'] .contact-panel{padding:0}
+ html[data-chapter='contact'] .contact-shell[data-state='focused'] .focus-message{top:34px;flex-direction:row;justify-content:center;gap:12px}
+ html[data-chapter='contact'] .contact-grid{gap:12px}
+ html[data-chapter='contact'] .contact-item{grid-template-columns:minmax(0,1fr) 44px;grid-template-rows:auto auto;grid-template-areas:'heading heading' 'value actions';gap:4px 6px}
+ html[data-chapter='contact'] .contact-item h2{flex-direction:row;justify-content:center;align-items:baseline;gap:8px}
+ html[data-chapter='contact'] .item-actions{align-self:center}
+ html[data-chapter='contact'] .contact-grid .inline-action{flex-direction:column;justify-content:center;gap:0;min-width:44px;padding:0}
+ html[data-chapter='contact'] #resume-view[aria-disabled='true'],html[data-chapter='contact'] #resume-download[aria-disabled='true']{display:none}
+ html[data-chapter='contact'] .copy-feedback{width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+}
+@media(min-width:651px) and (max-height:500px){html[data-chapter='contact'] .contact-item{grid-template-rows:26px 66px}}

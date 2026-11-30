@@ -2,9 +2,19 @@
 
 本轮继续更新同一分支 integrate-approved-portfolio 和同一 PR #15，不创建重复 PR，不合并 main。
 
-预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=contact-22
+预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=contact-23
 
-## 本轮：CONTACT标题移至框外并始终清晰（contact-22）
+## 本轮：CONTACT一屏完整展示（contact-23）
+
+取消短屏CONTACT iframe减去76px的旧滚动文档模式；整合章使用完整视口，标题和框按剩余高度分配。邀请语继续在框外居中且始终清晰，但整体上移；左上联系/CONTACT保留。收紧状态栏、信息区和重新对焦间距，不缩小联系方式字号。desktop保持三列；手机三项紧凑纵排，标签、号码/邮箱、44px复制入口在同一行，简历待接入仍显示，无文件时不在手机占用虚假的查看/下载按钮。
+
+移除contact-grid内部滚动，实际内容尺寸适配而非仅裁切。手机复制成功直接在原复制按钮显示COPIED/已复制，1.8秒后恢复；aria-live仍播报，避免反馈挤压重新对焦。原API复制与失败反馈、二次寻焦/锁定/快门、原声媒体及其他章节不变。框内信息布局只在整合CONTACT启用，独立原型布局保持。短横屏保留三列，复制入口移到对应内容旁边，适配有限高度。
+
+真实本地HTTP Chromium：1920×1080、1440×900、1366×768；手机390×844、375×667、360×640、320×568、430×932；横屏844×390、667×375。对焦完成检查文档scrollHeight不超过视口、scrollTop=0、信息网格无溢出或滚动条，所有邮箱/微信/复制/简历占位/重新对焦实际矩形在取景框内，取景框避开底部按钮。十个视口逐一点击邮箱、微信本体及两个复制按钮，用真实Clipboard API读回核对（非mock）；重新对焦和向上回HOME正常、JS错误0。联系方式字号数据附记录，未靠缩小联系信息实现。实际查看桌面、手机与横屏截图。手机为视口仿真非实机，不声称线上预览域名内验收或新增性能基准。其他HTML入口仅刷新共享CSS缓存。
+
+[桌面](docs/integration/previews/contact-23/focused-1366x768.png) · [手机](docs/integration/previews/contact-23/focused-390x844.png) · [320px](docs/integration/previews/contact-23/focused-320x568.png) · [横屏](docs/integration/previews/contact-23/focused-844x390.png) · [验收](docs/integration/contact-23-checks.json)。
+
+## 历史：CONTACT标题移至框外并始终清晰（contact-22）
 
 「让我们一起创造 / LET'S MAKE SOMETHING.」整体从取景器DOM移到同一main中、框的上方，居中共用安全内容宽度，留24px间距。移除邀请语参与对焦的opacity/aria-hidden逻辑，因此对焦前、中、后都保持原文字及清晰度。左上联系/CONTACT和固定品牌保留。
 

@@ -62,7 +62,7 @@
   }
   function go(next) {
     cancelAnimationFrame(raf);raf=0;
-    feedbackToken++;clearTimeout(feedbackTimer);feedback.replaceChildren();
+    feedbackToken++;clearTimeout(feedbackTimer);feedback.replaceChildren();resetCopyLabels();
     const fromBlur=panel.style.filter==='none'?0:parseFloat(panel.style.filter.match(/[\d.]+/)?.[0]||'20');
     goal=next;
     if(reduced.matches){finish(next);return;}
@@ -102,7 +102,7 @@
   function configure(next={}) {
     const merged={...contact,...next};
     const valid={email:emailValue(merged.email),wechat:wechatValue(merged.wechat),resumeUrl:assetValue(merged.resumeUrl),wechatQrUrl:assetValue(merged.wechatQrUrl)};
-    contact=valid;copyEpoch++;feedbackToken++;clearTimeout(feedbackTimer);feedback.replaceChildren();
+    contact=valid;copyEpoch++;feedbackToken++;clearTimeout(feedbackTimer);feedback.replaceChildren();resetCopyLabels();
     $('email-value').textContent=contact.email||'邮箱待接入';$('wechat-value').textContent=contact.wechat||'微信号待接入';$('resume-note').textContent=contact.resumeUrl?'PDF 个人简历':'PDF 简历待接入';
     if($('email').tagName==='BUTTON'){$('email').disabled=!contact.email;}
     else if(contact.email){$('email').href=`mailto:${encodeURIComponent(contact.email)}`;$('email').removeAttribute('aria-disabled');}else{$('email').removeAttribute('href');$('email').setAttribute('aria-disabled','true');}
@@ -114,17 +114,19 @@
   function showFeedback(english,chinese) {
     feedback.replaceChildren();const en=document.createElement('span'),zh=document.createElement('span');en.lang='en';en.textContent=english;zh.textContent=chinese;feedback.append(en,zh);
   }
+  function resetCopyLabels(){for(const field of ['email','wechat']){const button=$('copy-'+field);text(button.children[0],'COPY');text(button.children[1],'/ 复制');}}
   async function copyContact(field,event) {
     event?.preventDefault();
     if(!contact[field]||playhead!==1||goal!==1)return;
     const epoch=copyEpoch,ticket=++feedbackToken,value=contact[field];
-    clearTimeout(feedbackTimer);feedback.replaceChildren();
+    clearTimeout(feedbackTimer);feedback.replaceChildren();resetCopyLabels();
     try{
       if(!navigator.clipboard?.writeText)throw new Error('clipboard_unavailable');
       await navigator.clipboard.writeText(value);
       if(epoch===copyEpoch&&ticket===feedbackToken){
         showFeedback(field==='email'?'EMAIL COPIED.':'WECHAT COPIED.','已复制');
-        feedbackTimer=setTimeout(()=>{if(ticket===feedbackToken)feedback.replaceChildren();},1800);
+        text($('copy-'+field).children[0],'COPIED');text($('copy-'+field).children[1],'已复制');
+        feedbackTimer=setTimeout(()=>{if(ticket===feedbackToken){feedback.replaceChildren();resetCopyLabels();}},1800);
       }
     }catch{
       if(epoch===copyEpoch&&ticket===feedbackToken)showFeedback('PLEASE COPY MANUALLY.','未能自动复制，请选中上方信息手动复制。');
@@ -146,7 +148,10 @@
   function layout() {
     // Preserve the approved final geometry, including its integer clientWidth rounding.
     const w=frame.clientWidth,h=frame.clientHeight,mobile=innerWidth<=650;
-    Object.assign(panel.style,{left:`${mobile?16:w*.08}px`,top:'100px',width:`${mobile?w-32:w*.84}px`,height:`${h-182}px`});
+    if(document.documentElement.dataset.chapter==='contact'){
+      const landscape=!mobile&&innerHeight<=500;
+      Object.assign(panel.style,{left:`${mobile?4:w*.08}px`,top:`${mobile?76:landscape?64:78}px`,width:`${mobile?w-8:w*.84}px`,height:`${Math.max(0,h-(mobile?132:landscape?108:142))}px`});
+    }else Object.assign(panel.style,{left:`${mobile?16:w*.08}px`,top:'100px',width:`${mobile?w-32:w*.84}px`,height:`${h-182}px`});
   }
   window.addEventListener('resize',layout);layout();render();
 })();

@@ -1,0 +1,1698 @@
+{
+  "browser": "Local HTTP Chromium, real Clipboard API; mobile viewport/touch emulation, not physical devices",
+  "runs": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "data": {
+        "height": 1080,
+        "documentHeight": 1080,
+        "scrollTop": 0,
+        "frame": {
+          "x": 86.390625,
+          "y": 283.59375,
+          "width": 1673.609375,
+          "height": 704.40625,
+          "top": 283.59375,
+          "right": 1760,
+          "bottom": 988,
+          "left": 86.390625
+        },
+        "grid": {
+          "x": 244.296875,
+          "y": 369.59375,
+          "width": 1358.15625,
+          "height": 546,
+          "top": 369.59375,
+          "right": 1602.453125,
+          "bottom": 915.59375,
+          "left": 244.296875
+        },
+        "gridHeight": 546,
+        "gridScroll": 546,
+        "gridOverflow": "visible",
+        "items": [
+          {
+            "x": 244.296875,
+            "y": 550.25,
+            "width": 436.71875,
+            "height": 184.6875,
+            "top": 550.25,
+            "right": 681.015625,
+            "bottom": 734.9375,
+            "left": 244.296875
+          },
+          {
+            "x": 705.015625,
+            "y": 550.25,
+            "width": 436.71875,
+            "height": 184.6875,
+            "top": 550.25,
+            "right": 1141.734375,
+            "bottom": 734.9375,
+            "left": 705.015625
+          },
+          {
+            "x": 1165.734375,
+            "y": 550.25,
+            "width": 436.71875,
+            "height": 184.6875,
+            "top": 550.25,
+            "right": 1602.453125,
+            "bottom": 734.9375,
+            "left": 1165.734375
+          }
+        ],
+        "controls": [
+          {
+            "id": "email",
+            "rect": {
+              "x": 244.296875,
+              "y": 622.9375,
+              "width": 436.71875,
+              "height": 44,
+              "top": 622.9375,
+              "right": 681.015625,
+              "bottom": 666.9375,
+              "left": 244.296875
+            },
+            "font": "16px"
+          },
+          {
+            "id": "wechat-value",
+            "rect": {
+              "x": 878.59375,
+              "y": 612.4375,
+              "width": 89.546875,
+              "height": 44,
+              "top": 612.4375,
+              "right": 968.140625,
+              "bottom": 656.4375,
+              "left": 878.59375
+            },
+            "font": "15px"
+          },
+          {
+            "id": "copy-email",
+            "rect": {
+              "x": 425.671875,
+              "y": 690.9375,
+              "width": 73.96875,
+              "height": 44,
+              "top": 690.9375,
+              "right": 499.640625,
+              "bottom": 734.9375,
+              "left": 425.671875
+            },
+            "font": "16px"
+          },
+          {
+            "id": "copy-wechat",
+            "rect": {
+              "x": 886.390625,
+              "y": 690.9375,
+              "width": 73.96875,
+              "height": 44,
+              "top": 690.9375,
+              "right": 960.359375,
+              "bottom": 734.9375,
+              "left": 886.390625
+            },
+            "font": "16px"
+          },
+          {
+            "id": "resume-note",
+            "rect": {
+              "x": 1165.734375,
+              "y": 632.9375,
+              "width": 436.71875,
+              "height": 24,
+              "top": 632.9375,
+              "right": 1602.453125,
+              "bottom": 656.9375,
+              "left": 1165.734375
+            },
+            "font": "15px"
+          },
+          {
+            "id": "capture-control",
+            "rect": {
+              "x": 863.96875,
+              "y": 930.609375,
+              "width": 118.453125,
+              "height": 49.390625,
+              "top": 930.609375,
+              "right": 982.421875,
+              "bottom": 980,
+              "left": 863.96875
+            },
+            "font": "16px"
+          }
+        ],
+        "heading": {
+          "x": 86.390625,
+          "y": 150,
+          "width": 1673.609375,
+          "height": 117.59375,
+          "top": 150,
+          "right": 1760,
+          "bottom": 267.59375,
+          "left": 86.390625
+        }
+      },
+      "next": {
+        "x": 887.3359375,
+        "y": 1004,
+        "width": 145.328125,
+        "height": 48
+      },
+      "copyCorrect": true,
+      "refocusAndHome": true,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "data": {
+        "height": 900,
+        "documentHeight": 900,
+        "scrollTop": 0,
+        "frame": {
+          "x": 64.796875,
+          "y": 275.734375,
+          "width": 1215.203125,
+          "height": 532.265625,
+          "top": 275.734375,
+          "right": 1280,
+          "bottom": 808,
+          "left": 64.796875
+        },
+        "grid": {
+          "x": 185.984375,
+          "y": 361.734375,
+          "width": 972.59375,
+          "height": 374,
+          "top": 361.734375,
+          "right": 1158.578125,
+          "bottom": 735.734375,
+          "left": 185.984375
+        },
+        "gridHeight": 374,
+        "gridScroll": 374,
+        "gridOverflow": "visible",
+        "items": [
+          {
+            "x": 185.984375,
+            "y": 456.390625,
+            "width": 308.1875,
+            "height": 184.6875,
+            "top": 456.390625,
+            "right": 494.171875,
+            "bottom": 641.078125,
+            "left": 185.984375
+          },
+          {
+            "x": 518.171875,
+            "y": 456.390625,
+            "width": 308.203125,
+            "height": 184.6875,
+            "top": 456.390625,
+            "right": 826.375,
+            "bottom": 641.078125,
+            "left": 518.171875
+          },
+          {
+            "x": 850.375,
+            "y": 456.390625,
+            "width": 308.1875,
+            "height": 184.6875,
+            "top": 456.390625,
+            "right": 1158.5625,
+            "bottom": 641.078125,
+            "left": 850.375
+          }
+        ],
+        "controls": [
+          {
+            "id": "email",
+            "rect": {
+              "x": 185.984375,
+              "y": 529.078125,
+              "width": 308.1875,
+              "height": 44,
+              "top": 529.078125,
+              "right": 494.171875,
+              "bottom": 573.078125,
+              "left": 185.984375
+            },
+            "font": "16px"
+          },
+          {
+            "id": "wechat-value",
+            "rect": {
+              "x": 627.5,
+              "y": 518.578125,
+              "width": 89.546875,
+              "height": 44,
+              "top": 518.578125,
+              "right": 717.046875,
+              "bottom": 562.578125,
+              "left": 627.5
+            },
+            "font": "15px"
+          },
+          {
+            "id": "copy-email",
+            "rect": {
+              "x": 303.09375,
+              "y": 597.078125,
+              "width": 73.96875,
+              "height": 44,
+              "top": 597.078125,
+              "right": 377.0625,
+              "bottom": 641.078125,
+              "left": 303.09375
+            },
+            "font": "16px"
+          },
+          {
+            "id": "copy-wechat",
+            "rect": {
+              "x": 635.28125,
+              "y": 597.078125,
+              "width": 73.96875,
+              "height": 44,
+              "top": 597.078125,
+              "right": 709.25,
+              "bottom": 641.078125,
+              "left": 635.28125
+            },
+            "font": "16px"
+          },
+          {
+            "id": "resume-note",
+            "rect": {
+              "x": 850.375,
+              "y": 539.078125,
+              "width": 308.1875,
+              "height": 24,
+              "top": 539.078125,
+              "right": 1158.5625,
+              "bottom": 563.078125,
+              "left": 850.375
+            },
+            "font": "15px"
+          },
+          {
+            "id": "capture-control",
+            "rect": {
+              "x": 613.171875,
+              "y": 750.609375,
+              "width": 118.453125,
+              "height": 49.390625,
+              "top": 750.609375,
+              "right": 731.625,
+              "bottom": 800,
+              "left": 613.171875
+            },
+            "font": "16px"
+          }
+        ],
+        "heading": {
+          "x": 64.796875,
+          "y": 150,
+          "width": 1215.203125,
+          "height": 109.734375,
+          "top": 150,
+          "right": 1280,
+          "bottom": 259.734375,
+          "left": 64.796875
+        }
+      },
+      "next": {
+        "x": 647.3359375,
+        "y": 824,
+        "width": 145.328125,
+        "height": 48
+      },
+      "copyCorrect": true,
+      "refocusAndHome": true,
+      "errors": []
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "data": {
+        "height": 768,
+        "documentHeight": 768,
+        "scrollTop": 0,
+        "frame": {
+          "x": 61.46875,
+          "y": 270.8125,
+          "width": 1144.53125,
+          "height": 405.1875,
+          "top": 270.8125,
+          "right": 1206,
+          "bottom": 676,
+          "left": 61.46875
+        },
+        "grid": {
+          "x": 177.0625,
+          "y": 356.8125,
+          "width": 913.796875,
+          "height": 247,
+          "top": 356.8125,
+          "right": 1090.859375,
+          "bottom": 603.8125,
+          "left": 177.0625
+        },
+        "gridHeight": 247,
+        "gridScroll": 247,
+        "gridOverflow": "visible",
+        "items": [
+          {
+            "x": 177.0625,
+            "y": 387.96875,
+            "width": 288.59375,
+            "height": 184.6875,
+            "top": 387.96875,
+            "right": 465.65625,
+            "bottom": 572.65625,
+            "left": 177.0625
+          },
+          {
+            "x": 489.65625,
+            "y": 387.96875,
+            "width": 288.59375,
+            "height": 184.6875,
+            "top": 387.96875,
+            "right": 778.25,
+            "bottom": 572.65625,
+            "left": 489.65625
+          },
+          {
+            "x": 802.25,
+            "y": 387.96875,
+            "width": 288.609375,
+            "height": 184.6875,
+            "top": 387.96875,
+            "right": 1090.859375,
+            "bottom": 572.65625,
+            "left": 802.25
+          }
+        ],
+        "controls": [
+          {
+            "id": "email",
+            "rect": {
+              "x": 177.0625,
+              "y": 460.65625,
+              "width": 288.59375,
+              "height": 44,
+              "top": 460.65625,
+              "right": 465.65625,
+              "bottom": 504.65625,
+              "left": 177.0625
+            },
+            "font": "16px"
+          },
+          {
+            "id": "wechat-value",
+            "rect": {
+              "x": 589.171875,
+              "y": 450.15625,
+              "width": 89.546875,
+              "height": 44,
+              "top": 450.15625,
+              "right": 678.71875,
+              "bottom": 494.15625,
+              "left": 589.171875
+            },
+            "font": "15px"
+          },
+          {
+            "id": "copy-email",
+            "rect": {
+              "x": 284.375,
+              "y": 528.65625,
+              "width": 73.96875,
+              "height": 44,
+              "top": 528.65625,
+              "right": 358.34375,
+              "bottom": 572.65625,
+              "left": 284.375
+            },
+            "font": "16px"
+          },
+          {
+            "id": "copy-wechat",
+            "rect": {
+              "x": 596.96875,
+              "y": 528.65625,
+              "width": 73.96875,
+              "height": 44,
+              "top": 528.65625,
+              "right": 670.9375,
+              "bottom": 572.65625,
+              "left": 596.96875
+            },
+            "font": "16px"
+          },
+          {
+            "id": "resume-note",
+            "rect": {
+              "x": 802.25,
+              "y": 470.65625,
+              "width": 288.609375,
+              "height": 24,
+              "top": 470.65625,
+              "right": 1090.859375,
+              "bottom": 494.65625,
+              "left": 802.25
+            },
+            "font": "15px"
+          },
+          {
+            "id": "capture-control",
+            "rect": {
+              "x": 574.5,
+              "y": 618.609375,
+              "width": 118.453125,
+              "height": 49.390625,
+              "top": 618.609375,
+              "right": 692.953125,
+              "bottom": 668,
+              "left": 574.5
+            },
+            "font": "16px"
+          }
+        ],
+        "heading": {
+          "x": 61.46875,
+          "y": 150,
+          "width": 1144.53125,
+          "height": 104.8125,
+          "top": 150,
+          "right": 1206,
+          "bottom": 254.8125,
+          "left": 61.46875
+        }
+      },
+      "next": {
+        "x": 610.3359375,
+        "y": 692,
+        "width": 145.328125,
+        "height": 48
+      },
+      "copyCorrect": true,
+      "refocusAndHome": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "data": {
+        "height": 844,
+        "documentHeight": 844,
+        "scrollTop": 0,
+        "frame": {
+          "x": 24,
+          "y": 251.984375,
+          "width": 326,
+          "height": 500.015625,
+          "top": 251.984375,
+          "right": 350,
+          "bottom": 752,
+          "left": 24
+        },
+        "grid": {
+          "x": 28,
+          "y": 327.984375,
+          "width": 318,
+          "height": 368,
+          "top": 327.984375,
+          "right": 346,
+          "bottom": 695.984375,
+          "left": 28
+        },
+        "gridHeight": 368,
+        "gridScroll": 368,
+        "gridOverflow": "visible",
+        "items": [
+          {
+            "x": 28,
+            "y": 413.484375,
+            "width": 318,
+            "height": 64,
+            "top": 413.484375,
+            "right": 346,
+            "bottom": 477.484375,
+            "left": 28
+          },
+          {
+            "x": 28,
+            "y": 479.484375,
+            "width": 318,
+            "height": 65,
+            "top": 479.484375,
+            "right": 346,
+            "bottom": 544.484375,
+            "left": 28
+          },
+          {
+            "x": 28,
+            "y": 546.484375,
+            "width": 318,
+            "height": 64,
+            "top": 546.484375,
+            "right": 346,
+            "bottom": 610.484375,
+            "left": 28
+          }
+        ],
+        "controls": [
+          {
+            "id": "email",
+            "rect": {
+              "x": 98,
+              "y": 423.484375,
+              "width": 198,
+              "height": 44,
+              "top": 423.484375,
+              "right": 296,
+              "bottom": 467.484375,
+              "left": 98
+            },
+            "font": "16px"
+          },
+          {
+            "id": "wechat-value",
+            "rect": {
+              "x": 98,
+              "y": 479.484375,
+              "width": 83.578125,
+              "height": 44,
+              "top": 479.484375,
+              "right": 181.578125,
+              "bottom": 523.484375,
+              "left": 98
+            },
+            "font": "14px"
+          },
+          {
+            "id": "copy-email",
+            "rect": {
+              "x": 302,
+              "y": 423.484375,
+              "width": 44,
+              "height": 44,
+              "top": 423.484375,
+              "right": 346,
+              "bottom": 467.484375,
+              "left": 302
+            },
+            "font": "16px"
+          },
+          {
+            "id": "copy-wechat",
+            "rect": {
+              "x": 302,
+              "y": 489.984375,
+              "width": 44,
+              "height": 44,
+              "top": 489.984375,
+              "right": 346,
+              "bottom": 533.984375,
+              "left": 302
+            },
+            "font": "16px"
+          },
+          {
+            "id": "resume-note",
+            "rect": {
+              "x": 98,
+              "y": 568.46875,
+              "width": 198,
+              "height": 20,
+              "top": 568.46875,
+              "right": 296,
+              "bottom": 588.46875,
+              "left": 98
+            },
+            "font": "14px"
+          },
+          {
+            "id": "capture-control",
+            "rect": {
+              "x": 134.4375,
+              "y": 697.5,
+              "width": 105.125,
+              "height": 46.5,
+              "top": 697.5,
+              "right": 239.5625,
+              "bottom": 744,
+              "left": 134.4375
+            },
+            "font": "16px"
+          }
+        ],
+        "heading": {
+          "x": 24,
+          "y": 172,
+          "width": 326,
+          "height": 63.984375,
+          "top": 172,
+          "right": 350,
+          "bottom": 235.984375,
+          "left": 24
+        }
+      },
+      "next": {
+        "x": 127.15625,
+        "y": 768,
+        "width": 135.6875,
+        "height": 48
+      },
+      "copyCorrect": true,
+      "refocusAndHome": true,
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "data": {
+        "height": 667,
+        "documentHeight": 667,
+        "scrollTop": 0,
+        "frame": {
+          "x": 24,
+          "y": 174.1875,
+          "width": 311,
+          "height": 428.8125,
+          "top": 174.1875,
+          "right": 335,
+          "bottom": 603,
+          "left": 24
+        },
+        "grid": {
+          "x": 28,
+          "y": 250.1875,
+          "width": 303,
+          "height": 297,
+          "top": 250.1875,
+          "right": 331,
+          "bottom": 547.1875,
+          "left": 28
+        },
+        "gridHeight": 297,
+        "gridScroll": 297,
+        "gridOverflow": "visible",
+        "items": [
+          {
+            "x": 28,
+            "y": 300.1875,
+            "width": 303,
+            "height": 64,
+            "top": 300.1875,
+            "right": 331,
+            "bottom": 364.1875,
+            "left": 28
+          },
+          {
+            "x": 28,
+            "y": 366.1875,
+            "width": 303,
+            "height": 65,
+            "top": 366.1875,
+            "right": 331,
+            "bottom": 431.1875,
+            "left": 28
+          },
+          {
+            "x": 28,
+            "y": 433.1875,
+            "width": 303,
+            "height": 64,
+            "top": 433.1875,
+            "right": 331,
+            "bottom": 497.1875,
+            "left": 28
+          }
+        ],
+        "controls": [
+          {
+            "id": "email",
+            "rect": {
+              "x": 98,
+              "y": 310.1875,
+              "width": 183,
+              "height": 44,
+              "top": 310.1875,
+              "right": 281,
+              "bottom": 354.1875,
+              "left": 98
+            },
+            "font": "16px"
+          },
+          {
+            "id": "wechat-value",
+            "rect": {
+              "x": 98,
+              "y": 366.1875,
+              "width": 83.578125,
+              "height": 44,
+              "top": 366.1875,
+              "right": 181.578125,
+              "bottom": 410.1875,
+              "left": 98
+            },
+            "font": "14px"
+          },
+          {
+            "id": "copy-email",
+            "rect": {
+              "x": 287,
+              "y": 310.1875,
+              "width": 44,
+              "height": 44,
+              "top": 310.1875,
+              "right": 331,
+              "bottom": 354.1875,
+              "left": 287
+            },
+            "font": "16px"
+          },
+          {
+            "id": "copy-wechat",
+            "rect": {
+              "x": 287,
+              "y": 376.6875,
+              "width": 44,
+              "height": 44,
+              "top": 376.6875,
+              "right": 331,
+              "bottom": 420.6875,
+              "left": 287
+            },
+            "font": "16px"
+          },
+          {
+            "id": "resume-note",
+            "rect": {
+              "x": 98,
+              "y": 455.171875,
+              "width": 183,
+              "height": 20,
+              "top": 455.171875,
+              "right": 281,
+              "bottom": 475.171875,
+              "left": 98
+            },
+            "font": "14px"
+          },
+          {
+            "id": "capture-control",
+            "rect": {
+              "x": 126.9375,
+              "y": 548.5,
+              "width": 105.125,
+              "height": 46.5,
+              "top": 548.5,
+              "right": 232.0625,
+              "bottom": 595,
+              "left": 126.9375
+            },
+            "font": "16px"
+          }
+        ],
+        "heading": {
+          "x": 24,
+          "y": 112,
+          "width": 311,
+          "height": 54.1875,
+          "top": 112,
+          "right": 335,
+          "bottom": 166.1875,
+          "left": 24
+        }
+      },
+      "next": {
+        "x": 119.65625,
+        "y": 607,
+        "width": 135.6875,
+        "height": 48
+      },
+      "copyCorrect": true,
+      "refocusAndHome": true,
+      "errors": []
+    },
+    {
+      "width": 360,
+      "height": 640,
+      "data": {
+        "height": 640,
+        "documentHeight": 640,
+        "scrollTop": 0,
+        "frame": {
+          "x": 24,
+          "y": 174.1875,
+          "width": 296,
+          "height": 401.8125,
+          "top": 174.1875,
+          "right": 320,
+          "bottom": 576,
+          "left": 24
+        },
+        "grid": {
+          "x": 28,
+          "y": 250.1875,
+          "width": 288,
+          "height": 270,
+          "top": 250.1875,
+          "right": 316,
+          "bottom": 520.1875,
+          "left": 28
+        },
+        "gridHeight": 270,
+        "gridScroll": 270,
+        "gridOverflow": "visible",
+        "items": [
+          {
+            "x": 28,
+            "y": 286.6875,
+            "width": 288,
+            "height": 64,
+            "top": 286.6875,
+            "right": 316,
+            "bottom": 350.6875,
+            "left": 28
+          },
+          {
+            "x": 28,
+            "y": 352.6875,
+            "width": 288,
+            "height": 65,
+            "top": 352.6875,
+            "right": 316,
+            "bottom": 417.6875,
+            "left": 28
+          },
+          {
+            "x": 28,
+            "y": 419.6875,
+            "width": 288,
+            "height": 64,
+            "top": 419.6875,
+            "right": 316,
+            "bottom": 483.6875,
+            "left": 28
+          }
+        ],
+        "controls": [
+          {
+            "id": "email",
+            "rect": {
+              "x": 98,
+              "y": 296.6875,
+              "width": 168,
+              "height": 44,
+              "top": 296.6875,
+              "right": 266,
+              "bottom": 340.6875,
+              "left": 98
+            },
+            "font": "16px"
+          },
+          {
+            "id": "wechat-value",
+            "rect": {
+              "x": 98,
+              "y": 352.6875,
+              "width": 83.578125,
+              "height": 44,
+              "top": 352.6875,
+              "right": 181.578125,
+              "bottom": 396.6875,
+              "left": 98
+            },
+            "font": "14px"
+          },
+          {
+            "id": "copy-email",
+            "rect": {
+              "x": 272,
+              "y": 296.6875,
+              "width": 44,
+              "height": 44,
+              "top": 296.6875,
+              "right": 316,
+              "bottom": 340.6875,
+              "left": 272
+            },
+            "font": "16px"
+          },
+          {
+            "id": "copy-wechat",
+            "rect": {
+              "x": 272,
+              "y": 363.1875,
+              "width": 44,
+              "height": 44,
+              "top": 363.1875,
+              "right": 316,
+              "bottom": 407.1875,
+              "left": 272
+            },
+            "font": "16px"
+          },
+          {
+            "id": "resume-note",
+            "rect": {
+              "x": 98,
+              "y": 441.671875,
+              "width": 168,
+              "height": 20,
+              "top": 441.671875,
+              "right": 266,
+              "bottom": 461.671875,
+              "left": 98
+            },
+            "font": "14px"
+          },
+          {
+            "id": "capture-control",
+            "rect": {
+              "x": 119.4375,
+              "y": 521.5,
+              "width": 105.125,
+              "height": 46.5,
+              "top": 521.5,
+              "right": 224.5625,
+              "bottom": 568,
+              "left": 119.4375
+            },
+            "font": "16px"
+          }
+        ],
+        "heading": {
+          "x": 24,
+          "y": 112,
+          "width": 296,
+          "height": 54.1875,
+          "top": 112,
+          "right": 320,
+          "bottom": 166.1875,
+          "left": 24
+        }
+      },
+      "next": {
+        "x": 112.15625,
+        "y": 580,
+        "width": 135.6875,
+        "height": 48
+      },
+      "copyCorrect": true,
+      "refocusAndHome": true,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "data": {
+        "height": 568,
+        "documentHeight": 568,
+        "scrollTop": 0,
+        "frame": {
+          "x": 24,
+          "y": 174.1875,
+          "width": 256,
+          "height": 329.8125,
+          "top": 174.1875,
+          "right": 280,
+          "bottom": 504,
+          "left": 24
+        },
+        "grid": {
+          "x": 28,
+          "y": 250.1875,
+          "width": 248,
+          "height": 198,
+          "top": 250.1875,
+          "right": 276,
+          "bottom": 448.1875,
+          "left": 28
+        },
+        "gridHeight": 198,
+        "gridScroll": 198,
+        "gridOverflow": "visible",
+        "items": [
+          {
+            "x": 28,
+            "y": 250.6875,
+            "width": 248,
+            "height": 64,
+            "top": 250.6875,
+            "right": 276,
+            "bottom": 314.6875,
+            "left": 28
+          },
+          {
+            "x": 28,
+            "y": 316.6875,
+            "width": 248,
+            "height": 65,
+            "top": 316.6875,
+            "right": 276,
+            "bottom": 381.6875,
+            "left": 28
+          },
+          {
+            "x": 28,
+            "y": 383.6875,
+            "width": 248,
+            "height": 64,
+            "top": 383.6875,
+            "right": 276,
+            "bottom": 447.6875,
+            "left": 28
+          }
+        ],
+        "controls": [
+          {
+            "id": "email",
+            "rect": {
+              "x": 98,
+              "y": 260.6875,
+              "width": 128,
+              "height": 44,
+              "top": 260.6875,
+              "right": 226,
+              "bottom": 304.6875,
+              "left": 98
+            },
+            "font": "16px"
+          },
+          {
+            "id": "wechat-value",
+            "rect": {
+              "x": 98,
+              "y": 316.6875,
+              "width": 83.578125,
+              "height": 44,
+              "top": 316.6875,
+              "right": 181.578125,
+              "bottom": 360.6875,
+              "left": 98
+            },
+            "font": "14px"
+          },
+          {
+            "id": "copy-email",
+            "rect": {
+              "x": 232,
+              "y": 260.6875,
+              "width": 44,
+              "height": 44,
+              "top": 260.6875,
+              "right": 276,
+              "bottom": 304.6875,
+              "left": 232
+            },
+            "font": "16px"
+          },
+          {
+            "id": "copy-wechat",
+            "rect": {
+              "x": 232,
+              "y": 327.1875,
+              "width": 44,
+              "height": 44,
+              "top": 327.1875,
+              "right": 276,
+              "bottom": 371.1875,
+              "left": 232
+            },
+            "font": "16px"
+          },
+          {
+            "id": "resume-note",
+            "rect": {
+              "x": 98,
+              "y": 405.671875,
+              "width": 128,
+              "height": 20,
+              "top": 405.671875,
+              "right": 226,
+              "bottom": 425.671875,
+              "left": 98
+            },
+            "font": "14px"
+          },
+          {
+            "id": "capture-control",
+            "rect": {
+              "x": 99.4375,
+              "y": 449.5,
+              "width": 105.125,
+              "height": 46.5,
+              "top": 449.5,
+              "right": 204.5625,
+              "bottom": 496,
+              "left": 99.4375
+            },
+            "font": "16px"
+          }
+        ],
+        "heading": {
+          "x": 24,
+          "y": 112,
+          "width": 256,
+          "height": 54.1875,
+          "top": 112,
+          "right": 280,
+          "bottom": 166.1875,
+          "left": 24
+        }
+      },
+      "next": {
+        "x": 92.15625,
+        "y": 508,
+        "width": 135.6875,
+        "height": 48
+      },
+      "copyCorrect": true,
+      "refocusAndHome": true,
+      "errors": []
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "data": {
+        "height": 932,
+        "documentHeight": 932,
+        "scrollTop": 0,
+        "frame": {
+          "x": 24,
+          "y": 251.984375,
+          "width": 366,
+          "height": 588.015625,
+          "top": 251.984375,
+          "right": 390,
+          "bottom": 840,
+          "left": 24
+        },
+        "grid": {
+          "x": 28,
+          "y": 327.984375,
+          "width": 358,
+          "height": 456,
+          "top": 327.984375,
+          "right": 386,
+          "bottom": 783.984375,
+          "left": 28
+        },
+        "gridHeight": 456,
+        "gridScroll": 456,
+        "gridOverflow": "visible",
+        "items": [
+          {
+            "x": 28,
+            "y": 457.484375,
+            "width": 358,
+            "height": 64,
+            "top": 457.484375,
+            "right": 386,
+            "bottom": 521.484375,
+            "left": 28
+          },
+          {
+            "x": 28,
+            "y": 523.484375,
+            "width": 358,
+            "height": 65,
+            "top": 523.484375,
+            "right": 386,
+            "bottom": 588.484375,
+            "left": 28
+          },
+          {
+            "x": 28,
+            "y": 590.484375,
+            "width": 358,
+            "height": 64,
+            "top": 590.484375,
+            "right": 386,
+            "bottom": 654.484375,
+            "left": 28
+          }
+        ],
+        "controls": [
+          {
+            "id": "email",
+            "rect": {
+              "x": 98,
+              "y": 467.484375,
+              "width": 238,
+              "height": 44,
+              "top": 467.484375,
+              "right": 336,
+              "bottom": 511.484375,
+              "left": 98
+            },
+            "font": "16px"
+          },
+          {
+            "id": "wechat-value",
+            "rect": {
+              "x": 98,
+              "y": 523.484375,
+              "width": 83.578125,
+              "height": 44,
+              "top": 523.484375,
+              "right": 181.578125,
+              "bottom": 567.484375,
+              "left": 98
+            },
+            "font": "14px"
+          },
+          {
+            "id": "copy-email",
+            "rect": {
+              "x": 342,
+              "y": 467.484375,
+              "width": 44,
+              "height": 44,
+              "top": 467.484375,
+              "right": 386,
+              "bottom": 511.484375,
+              "left": 342
+            },
+            "font": "16px"
+          },
+          {
+            "id": "copy-wechat",
+            "rect": {
+              "x": 342,
+              "y": 533.984375,
+              "width": 44,
+              "height": 44,
+              "top": 533.984375,
+              "right": 386,
+              "bottom": 577.984375,
+              "left": 342
+            },
+            "font": "16px"
+          },
+          {
+            "id": "resume-note",
+            "rect": {
+              "x": 98,
+              "y": 612.46875,
+              "width": 238,
+              "height": 20,
+              "top": 612.46875,
+              "right": 336,
+              "bottom": 632.46875,
+              "left": 98
+            },
+            "font": "14px"
+          },
+          {
+            "id": "capture-control",
+            "rect": {
+              "x": 154.4375,
+              "y": 785.5,
+              "width": 105.125,
+              "height": 46.5,
+              "top": 785.5,
+              "right": 259.5625,
+              "bottom": 832,
+              "left": 154.4375
+            },
+            "font": "16px"
+          }
+        ],
+        "heading": {
+          "x": 24,
+          "y": 172,
+          "width": 366,
+          "height": 63.984375,
+          "top": 172,
+          "right": 390,
+          "bottom": 235.984375,
+          "left": 24
+        }
+      },
+      "next": {
+        "x": 147.15625,
+        "y": 856,
+        "width": 135.6875,
+        "height": 48
+      },
+      "copyCorrect": true,
+      "refocusAndHome": true,
+      "errors": []
+    }
+  ],
+  "landscape": [
+    {
+      "width": 844,
+      "height": 390,
+      "data": {
+        "height": 390,
+        "documentHeight": 390,
+        "scrollTop": 0,
+        "frame": {
+          "x": 37.96875,
+          "y": 93.484375,
+          "width": 646.03125,
+          "height": 220.515625,
+          "top": 93.484375,
+          "right": 684,
+          "bottom": 314,
+          "left": 37.96875
+        },
+        "grid": {
+          "x": 89.640625,
+          "y": 157.484375,
+          "width": 542.625,
+          "height": 113,
+          "top": 157.484375,
+          "right": 632.265625,
+          "bottom": 270.484375,
+          "left": 89.640625
+        },
+        "gridHeight": 113,
+        "gridScroll": 113,
+        "gridOverflow": "visible",
+        "items": [
+          {
+            "x": 89.640625,
+            "y": 165.984375,
+            "width": 172.875,
+            "height": 96,
+            "top": 165.984375,
+            "right": 262.515625,
+            "bottom": 261.984375,
+            "left": 89.640625
+          },
+          {
+            "x": 274.515625,
+            "y": 165.984375,
+            "width": 172.875,
+            "height": 96,
+            "top": 165.984375,
+            "right": 447.390625,
+            "bottom": 261.984375,
+            "left": 274.515625
+          },
+          {
+            "x": 459.390625,
+            "y": 165.984375,
+            "width": 172.875,
+            "height": 96,
+            "top": 165.984375,
+            "right": 632.265625,
+            "bottom": 261.984375,
+            "left": 459.390625
+          }
+        ],
+        "controls": [
+          {
+            "id": "email",
+            "rect": {
+              "x": 89.640625,
+              "y": 206.984375,
+              "width": 122.875,
+              "height": 44,
+              "top": 206.984375,
+              "right": 212.515625,
+              "bottom": 250.984375,
+              "left": 89.640625
+            },
+            "font": "16px"
+          },
+          {
+            "id": "wechat-value",
+            "rect": {
+              "x": 291.171875,
+              "y": 196.484375,
+              "width": 89.546875,
+              "height": 44,
+              "top": 196.484375,
+              "right": 380.71875,
+              "bottom": 240.484375,
+              "left": 291.171875
+            },
+            "font": "15px"
+          },
+          {
+            "id": "copy-email",
+            "rect": {
+              "x": 218.515625,
+              "y": 206.984375,
+              "width": 44,
+              "height": 44,
+              "top": 206.984375,
+              "right": 262.515625,
+              "bottom": 250.984375,
+              "left": 218.515625
+            },
+            "font": "16px"
+          },
+          {
+            "id": "copy-wechat",
+            "rect": {
+              "x": 403.390625,
+              "y": 206.984375,
+              "width": 44,
+              "height": 44,
+              "top": 206.984375,
+              "right": 447.390625,
+              "bottom": 250.984375,
+              "left": 403.390625
+            },
+            "font": "16px"
+          },
+          {
+            "id": "resume-note",
+            "rect": {
+              "x": 459.390625,
+              "y": 216.984375,
+              "width": 122.875,
+              "height": 24,
+              "top": 216.984375,
+              "right": 582.265625,
+              "bottom": 240.984375,
+              "left": 459.390625
+            },
+            "font": "15px"
+          },
+          {
+            "id": "capture-control",
+            "rect": {
+              "x": 301.75,
+              "y": 256.609375,
+              "width": 118.453125,
+              "height": 49.390625,
+              "top": 256.609375,
+              "right": 420.203125,
+              "bottom": 306,
+              "left": 301.75
+            },
+            "font": "16px"
+          }
+        ],
+        "heading": {
+          "x": 37.96875,
+          "y": 36,
+          "width": 646.03125,
+          "height": 49.484375,
+          "top": 36,
+          "right": 684,
+          "bottom": 85.484375,
+          "left": 37.96875
+        }
+      },
+      "next": {
+        "x": 349.3359375,
+        "y": 330,
+        "width": 145.328125,
+        "height": 48
+      },
+      "copyCorrect": true,
+      "refocusAndHome": true,
+      "errors": []
+    },
+    {
+      "width": 667,
+      "height": 375,
+      "data": {
+        "height": 375,
+        "documentHeight": 375,
+        "scrollTop": 0,
+        "frame": {
+          "x": 30,
+          "y": 93.484375,
+          "width": 477,
+          "height": 205.515625,
+          "top": 93.484375,
+          "right": 507,
+          "bottom": 299,
+          "left": 30
+        },
+        "grid": {
+          "x": 68.15625,
+          "y": 157.484375,
+          "width": 400.671875,
+          "height": 98,
+          "top": 157.484375,
+          "right": 468.828125,
+          "bottom": 255.484375,
+          "left": 68.15625
+        },
+        "gridHeight": 98,
+        "gridScroll": 99,
+        "gridOverflow": "visible",
+        "items": [
+          {
+            "x": 68.15625,
+            "y": 158.484375,
+            "width": 125.546875,
+            "height": 96,
+            "top": 158.484375,
+            "right": 193.703125,
+            "bottom": 254.484375,
+            "left": 68.15625
+          },
+          {
+            "x": 205.703125,
+            "y": 158.484375,
+            "width": 125.5625,
+            "height": 96,
+            "top": 158.484375,
+            "right": 331.265625,
+            "bottom": 254.484375,
+            "left": 205.703125
+          },
+          {
+            "x": 343.265625,
+            "y": 158.484375,
+            "width": 125.546875,
+            "height": 96,
+            "top": 158.484375,
+            "right": 468.8125,
+            "bottom": 254.484375,
+            "left": 343.265625
+          }
+        ],
+        "controls": [
+          {
+            "id": "email",
+            "rect": {
+              "x": 68.15625,
+              "y": 194.484375,
+              "width": 75.546875,
+              "height": 54,
+              "top": 194.484375,
+              "right": 143.703125,
+              "bottom": 248.484375,
+              "left": 68.15625
+            },
+            "font": "16px"
+          },
+          {
+            "id": "wechat-value",
+            "rect": {
+              "x": 205.703125,
+              "y": 186.984375,
+              "width": 75.5625,
+              "height": 48,
+              "top": 186.984375,
+              "right": 281.265625,
+              "bottom": 234.984375,
+              "left": 205.703125
+            },
+            "font": "15px"
+          },
+          {
+            "id": "copy-email",
+            "rect": {
+              "x": 149.703125,
+              "y": 199.484375,
+              "width": 44,
+              "height": 44,
+              "top": 199.484375,
+              "right": 193.703125,
+              "bottom": 243.484375,
+              "left": 149.703125
+            },
+            "font": "16px"
+          },
+          {
+            "id": "copy-wechat",
+            "rect": {
+              "x": 287.265625,
+              "y": 199.484375,
+              "width": 44,
+              "height": 44,
+              "top": 199.484375,
+              "right": 331.265625,
+              "bottom": 243.484375,
+              "left": 287.265625
+            },
+            "font": "16px"
+          },
+          {
+            "id": "resume-note",
+            "rect": {
+              "x": 343.265625,
+              "y": 197.484375,
+              "width": 75.546875,
+              "height": 48,
+              "top": 197.484375,
+              "right": 418.8125,
+              "bottom": 245.484375,
+              "left": 343.265625
+            },
+            "font": "15px"
+          },
+          {
+            "id": "capture-control",
+            "rect": {
+              "x": 209.265625,
+              "y": 241.609375,
+              "width": 118.453125,
+              "height": 49.390625,
+              "top": 241.609375,
+              "right": 327.71875,
+              "bottom": 291,
+              "left": 209.265625
+            },
+            "font": "16px"
+          }
+        ],
+        "heading": {
+          "x": 30,
+          "y": 36,
+          "width": 477,
+          "height": 49.484375,
+          "top": 36,
+          "right": 507,
+          "bottom": 85.484375,
+          "left": 30
+        }
+      },
+      "next": {
+        "x": 260.8359375,
+        "y": 315,
+        "width": 145.328125,
+        "height": 48
+      },
+      "copyCorrect": true,
+      "refocusAndHome": true,
+      "errors": []
+    }
+  ],
+  "scope": "CONTACT single-screen layout and mobile copy feedback; contact text sizes not reduced; no hosted-origin browser verification claimed"
+}
