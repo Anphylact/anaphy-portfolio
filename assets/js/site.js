@@ -67,7 +67,7 @@
         const url=new URL(a.href),index=pages.findIndex(p=>url.origin===location.origin&&pathKey(url.pathname)===pathKey(new URL(p[1],base).pathname));
         if(index>=0){event.preventDefault();send('jump',{index,selected:url.searchParams.get('selected')});}
       });
-      document.addEventListener('about:related-works',()=>{const feedback=document.getElementById('feedback');if(feedback)feedback.textContent='正在前往作品选集…';send('jump',{index:1});});
+      document.addEventListener('about:related-works',()=>{const id=document.getElementById('related')?.dataset.project;if(id){send('project',{href:absolute('project.html')+'?id='+encodeURIComponent(id)});return;}const feedback=document.getElementById('feedback');if(feedback)feedback.textContent='正在前往作品选集…';send('jump',{index:1});});
       if(chapter==='about'){
         closeControl(document.getElementById('close'),'关闭模块，返回关于概览 / Close module, back to About');
         const about=document.getElementById('about');

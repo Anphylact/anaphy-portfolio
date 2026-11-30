@@ -20,6 +20,17 @@
     ['从创作到后期，<br>选择适合表达的工具。', '熟练使用，主要用于视频剪辑、素材管理、节奏调整和完整后期制作。', 'SELECT / MAKE / REFINE'],
     ['', '', 'BACKGROUND / PRACTICE / CURIOSITY']
   ];
+  const integrated=!!root.dataset.chapterHeading;
+  const chineseNames=['剪辑','摄影','导演','工具箱'];
+  const projectLinks={0:['placeholder-03','查看《双子星出走计划》'],2:['placeholder-05','查看《黄湖雁鸭》']};
+  if(integrated){
+    content[0][0]='剪辑不只要连接画面，<br>也要组织节奏和叙事。';
+    content[1][0]='拍摄时，我会考虑构图和现场光线，也会提前想好这些镜头在剪辑中的衔接。';
+    content[1][1]='有独立摄影和现场拍摄经验，会根据内容安排镜头，并为后期剪辑留出可选择的素材。';
+    content[2][1]='有短片和企业宣传片的导演经验，能把创意整理成可执行的方案，与团队明确每场戏的重点，并在实际条件变化时判断哪些内容必须保留、哪些可以调整。';
+    content[3][0]='从创作到后期，<br>善用工具，让想法落地。';
+  }
+  function relatedAvailable(){return !(integrated&&active===1);}
   function element(tag, parent, attributes = {}) {
     const node = document.createElementNS(NS, tag);
     Object.entries(attributes).forEach(([key, value]) => node.setAttribute(key, value));
@@ -29,7 +40,8 @@
   const modules = names.map((name, index) => {
     const button = document.createElement('button'); button.type = 'button'; button.className = 'module'; button.dataset.index = index;
     button.innerHTML = `<span class="caption">${String(index + 1).padStart(2, '0')} / ${name}</span><span class="explore" aria-hidden="true">EXPLORE ↗</span>`;
-    button.setAttribute('aria-label', `展开 ${name}`);
+    if(integrated&&chineseNames[index]){const zh=document.createElement('span');zh.className='module-zh';zh.textContent=chineseNames[index];button.querySelector('.caption').append(zh);}
+    button.setAttribute('aria-label', `展开 ${chineseNames[index]||name}`);
     button.setAttribute('aria-expanded', 'false'); button.setAttribute('aria-controls', 'editing-copy');
     button.addEventListener('click', () => animateTo(1, index));
     button.addEventListener('pointerenter', () => { hovering = index; request(); });
@@ -244,6 +256,8 @@
       active = index;
       if (active >= 3) additions.prepare(active, modules[active].circle);
       document.getElementById('editing-title').textContent = `${String(active+1).padStart(2,'0')} / ${names[active]}`;
+      if(integrated&&chineseNames[active]){const zh=document.createElement('span');zh.className='module-title-zh';zh.textContent=chineseNames[active];document.getElementById('editing-title').append(zh);}
+      if(integrated){const link=projectLinks[active];related.dataset.project=link?link[0]:'';related.textContent=link?link[1]:'↗ VIEW RELATED WORKS / 查看相关作品';}
       copy.querySelector('.lead').innerHTML = content[active][0];
       copy.querySelector('.detail').textContent = content[active][1];
       related.dataset.module = names[active].toLowerCase();
@@ -251,7 +265,7 @@
     aim = { x: 0, y: 0 };
     destination = next; hovering = -1; pointer = { x: 0, y: 0 };
     feedback.textContent = ''; related.removeAttribute('aria-pressed');
-    copy.hidden = close.hidden = related.hidden = false;
+    copy.hidden = close.hidden = false;related.hidden=!relatedAvailable();
     close.disabled = related.disabled = true;
     root.dataset.state = next ? 'opening' : 'closing'; root.setAttribute('aria-busy', 'true');
     modules[active].button.setAttribute('aria-expanded', String(!!next));
@@ -260,7 +274,7 @@
   }
   function finish() {
     transition = null; progress = destination; root.dataset.state = progress ? names[active].toLowerCase() : 'overview'; root.removeAttribute('aria-busy');
-    copy.hidden = close.hidden = related.hidden = !progress;
+    copy.hidden = close.hidden = !progress;related.hidden=!progress||!relatedAvailable();
     close.disabled = related.disabled = false;
     document.getElementById('footer-note').textContent = progress ? content[active][2] : 'SELECT A PRACTICE ↗';
     if (!progress) additions.restore();
@@ -294,7 +308,7 @@
   reduced.addEventListener('change', () => { pointer = offset = aim = aimOffset = { x: 0, y: 0 }; if (transition && reduced.matches) { progress = destination; finish(); } render(); });
   close.addEventListener('click', () => animateTo(0));
   document.addEventListener('keydown', event => { if (event.key === 'Escape' && progress === 1 && !transition) animateTo(0); });
-  related.addEventListener('click', () => { feedback.textContent = '作品链接将在正式接入时启用'; related.setAttribute('aria-pressed', 'true'); root.dispatchEvent(new CustomEvent('about:related-works', { bubbles: true, detail: { module: names[active].toLowerCase(), index: active } })); });
+  related.addEventListener('click', () => { feedback.textContent = integrated?'':'作品链接将在正式接入时启用'; related.setAttribute('aria-pressed', 'true'); root.dispatchEvent(new CustomEvent('about:related-works', { bubbles: true, detail: { module: names[active].toLowerCase(), index: active } })); });
   window.PortfolioAbout=Object.freeze({setActive(value){
     value=!!value;if(value===chapterVisible)return;
     if(!value){inactiveAt=performance.now();cancelAnimationFrame(raf);raf=0;last=0;}

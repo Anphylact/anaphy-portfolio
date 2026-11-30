@@ -2,9 +2,23 @@
 
 本轮继续更新同一分支 integrate-approved-portfolio 和同一 PR #15，不创建重复 PR，不合并 main。
 
-预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=contact-17
+预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=about-18
 
-## 本轮：CONTACT中央邀请与真实联系方式（contact-17）
+## 本轮：ABOUT 01–04双语标题、原文更新与指定作品入口（about-18）
+
+仅在整合ABOUT启用更新，独立原型和PROFILE保持原版。四个模块英文标题下新增统一中文：剪辑、摄影、导演、工具箱；概览圆环和展开标题都补充，英文/中文各自保持统一字号与对齐。展开中文标题桌面20px、手机18px，圆环中文14px。
+
+按用户原文更新剪辑主文案、摄影主/小字、导演小字、工具箱主文案。剪辑Premiere Pro小字、导演主文案和全部软件说明不变。圆环起点、SVG路径、图形、1100ms展开/关闭节奏、工具点击切换逻辑均未改。
+
+剪辑右下「查看《双子星出走计划》」绑定placeholder-03，导演「查看《黄湖雁鸭》」绑定placeholder-05，经现有同源消息桥直接打开原共享详情层；未新建详情页或作品数据数组。摄影右下入口在打开中、展开后、关闭中均隐藏；工具箱旧入口保持。详情X沿现有逻辑回到对应WORKS轮盘，不改变详情设计。
+
+真实本地HTTP Chromium：1920×1080、1440×900、1366×768、390×844、320×568逐一打开01–04，验证统一中文标题、摄影无入口、工具箱软件切换，实际点击两个作品入口并核对详情title为指定作品，再X返回WORKS、回ABOUT关闭模块，JS错误0。查看桌面/手机截图。短屏新增中文标题挤近正文，因此保留图形坐标，只将正文上边界设在标题之后，配合克制的18px主文案与可独立滚动的正文上限；320再次回归。
+
+手机为触屏仿真，非实机。当前执行网络此前对线上预览域名CONNECT 403，因此不声称线上浏览器验收；独立Sites预览沿原路径更新，正式站点/main不变。临时脚本不提交。
+
+[桌面剪辑](docs/integration/previews/about-18/module-1-1440.png) · [桌面导演](docs/integration/previews/about-18/module-3-1440.png) · [手机摄影](docs/integration/previews/about-18/module-2-390.png) · [手机工具箱](docs/integration/previews/about-18/module-4-390.png) · [验收](docs/integration/about-18-checks.json)。
+
+## 历史：CONTACT中央邀请与真实联系方式（contact-17）
 
 保留左上「GAO MINGYUAN / CONTACT」和「联系 / CONTACT」，邀请语「让我们一起创造 / LET'S MAKE SOMETHING.」移回取景器中央；沿原对焦进度退出，信息仍在固定DOM中按原二次寻焦→锁定→快门变清晰。四角固定清晰，最终显示真实联系方式。单独的整合章contact-config.js配置真实邮箱和微信，简历/二维码保持null；没有改独立原型的配置。
 
