@@ -2,9 +2,19 @@
 
 本轮继续更新同一分支 integrate-approved-portfolio 和同一 PR #15，不创建重复 PR，不合并 main。
 
-预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=about-18
+预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=profile-20
 
-## 本轮：ABOUT 01–04双语标题、原文更新与指定作品入口（about-18）
+## 本轮：工具箱去除作品入口与真实个人经历（profile-20）
+
+TOOLKIT保留原主文案、八个软件说明和切换，移除右下作品入口。PROFILE沿前四项补「个人经历」中文标题（展开与概览同规则），删除作品入口及跳转反馈；共享事件处理还阻止不可用模块触发旧跳转。
+
+PROFILE按用户原文替换为三节：教育背景（韩国东西大学硕士与研究方向、中南财经政法大学本科）、实践经历（湖南经视后期制作实习、动画学术趴文案）、创作兴趣。移除旧项目经历占位、编辑提示和未提供的简历占位段；CONTACT的简历待接入不受影响。正文桌面16px、手机15px，标题适当强调。时间轴、标记随滚动延伸、独立滚动、关闭反向动画仍用原实现。320短屏仅将滚动区起点及对应时间轴目标下移到中文标题之后；其他图形路径/节奏、01–03内容和链接均不改。只启用在整合章，独立旧原型保持。
+
+本地HTTP Chromium实际检查1920×1080、1440×900、1366×768、390×844、320×568：八个软件逐一点击，说明与修改前逐字一致；TOOLKIT按钮隐藏且程序触发也不产生跳转或反馈。PROFILE标题正确、三节实际信息存在且无占位文本；独立滚动到末尾，章节保持ABOUT，关闭/重新展开回到顶部，无JS错误。已查看桌面/手机顶部与末尾截图。手机为触屏视口仿真、非实机；不声称线上域名浏览器验收或新增性能基准。HOME、WORKS、CONTACT、项目数据/视频未改。
+
+[桌面顶部](docs/integration/previews/profile-20/top-1440.png) · [手机顶部](docs/integration/previews/profile-20/top-390.png) · [手机末尾](docs/integration/previews/profile-20/end-390.png) · [验收](docs/integration/profile-20-checks.json)。
+
+## 历史：ABOUT 01–04双语标题、原文更新与指定作品入口（about-18）
 
 仅在整合ABOUT启用更新，独立原型和PROFILE保持原版。四个模块英文标题下新增统一中文：剪辑、摄影、导演、工具箱；概览圆环和展开标题都补充，英文/中文各自保持统一字号与对齐。展开中文标题桌面20px、手机18px，圆环中文14px。
 

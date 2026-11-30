@@ -40,7 +40,17 @@ window.createAboutAdditions = ({ root, svg, copy, request, reduced }) => {
   });
   const profile = document.createElement('section'); profile.id = 'profile-scroll'; profile.hidden = true;
   profile.tabIndex = 0; profile.setAttribute('aria-label', '个人经历时间轴，可独立纵向滚动');
-  profile.innerHTML = `<div class="profile-track">
+  profile.innerHTML = root.dataset.chapterHeading ? `<div class="profile-track">
+    <section><h3>EDUCATION <span>/ 教育背景</span></h3>
+      <div class="profile-entry"><p class="profile-entry-title">韩国东西大学（동서대학교）｜影像内容学 · 艺术学硕士</p><p>研究方向：生成式 AI 动态影像与观众认同机制。</p></div>
+      <div class="profile-entry"><p class="profile-entry-title">中南财经政法大学｜电影学 · 本科</p></div>
+    </section>
+    <section><h3>EXPERIENCE <span>/ 实践经历</span></h3>
+      <div class="profile-entry"><p class="profile-entry-title">湖南经视｜后期制作实习</p><p>制作过《霍元甲》《精武门》《回家的诱惑》等电视剧的宣传片，多数项目从素材筛选到成片输出由我独立完成。也参与每日新闻直播的图文包装，在播出前和直播过程中，根据最新信息及时更新画面。</p></div>
+      <div class="profile-entry"><p class="profile-entry-title">动画学术趴（B 站）｜文案</p><p>独立完成动画评论视频的资料整理、内容分析与文案撰写。写稿时会标注适配的画面、集数和时间点，也参与预成片审片，就内容节奏、画面衔接及视听内容与文案的匹配提出修改建议。</p></div>
+    </section>
+    <section><h3>INTERESTS <span>/ 创作兴趣</span></h3><p>关注影像叙事、动画与游戏文化，尤其喜欢观察作品怎样通过画面和节奏塑造人物。</p></section>
+  </div>` : `<div class="profile-track">
     <section><h3>EDUCATION <span>/ 教育背景</span></h3><p>东西大学（동서대학교）<br>影像内容学科<br>艺术学硕士</p></section>
     <section><h3>EXPERIENCE <span>/ 项目经历</span></h3><p class="profile-placeholder">项目经历待补充</p><p class="profile-note">保留可编辑区域，后续填写真实项目。</p></section>
     <section><h3>INTERESTS <span>/ 创作兴趣</span></h3><p>影像叙事、动画、游戏文化与视觉表达。</p></section>
@@ -55,6 +65,7 @@ window.createAboutAdditions = ({ root, svg, copy, request, reduced }) => {
   window.AboutPrototype = Object.freeze({
     setResume(value) {
       const link = profile.querySelector('#resume-link'), status = profile.querySelector('#resume-status');
+      if(!link||!status)return;
       if (!value) { link.removeAttribute('href'); link.setAttribute('aria-disabled','true'); status.textContent='简历文件待接入'; return; }
       const url = new URL(value, document.baseURI);
       if (!['https:','http:'].includes(url.protocol) && !(url.protocol === 'file:' && location.protocol === 'file:')) throw new TypeError('简历仅支持真实文件路径或 HTTP(S) 链接');
@@ -73,7 +84,8 @@ window.createAboutAdditions = ({ root, svg, copy, request, reduced }) => {
   const markers = document.createElementNS(NS, 'g'); markers.id='profile-markers'; markers.setAttribute('fill','white'); markers.setAttribute('opacity','0'); svg.append(markers);
   const markerNodes = Array.from(profile.querySelectorAll('.profile-track > section'), () => { const dot = document.createElementNS(NS,'circle'); dot.setAttribute('r','2'); markers.append(dot); return dot; });
   function profileGeometry(W,H) {
-    const mobile = W<=650, top = H*(mobile?.33:.36), height = H*(mobile?.52:.48);
+    const mobile = W<=650, short=!!root.dataset.chapterHeading&&mobile&&H<700;
+    const top=short?H*.22+80:H*(mobile?.33:.36),height=short?H*.85-top:H*(mobile?.52:.48);
     const fits = profile.clientHeight > 0 && profile.scrollHeight <= profile.clientHeight + 1;
     return { x: W*(mobile?.125:.31), top, height, length: height*(.88+.12*(fits ? 1 : scrollRatio)) };
   }

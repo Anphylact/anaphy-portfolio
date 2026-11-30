@@ -21,7 +21,7 @@
     ['', '', 'BACKGROUND / PRACTICE / CURIOSITY']
   ];
   const integrated=!!root.dataset.chapterHeading;
-  const chineseNames=['剪辑','摄影','导演','工具箱'];
+  const chineseNames=['剪辑','摄影','导演','工具箱','个人经历'];
   const projectLinks={0:['placeholder-03','查看《双子星出走计划》'],2:['placeholder-05','查看《黄湖雁鸭》']};
   if(integrated){
     content[0][0]='剪辑不只要连接画面，<br>也要组织节奏和叙事。';
@@ -30,7 +30,7 @@
     content[2][1]='有短片和企业宣传片的导演经验，能把创意整理成可执行的方案，与团队明确每场戏的重点，并在实际条件变化时判断哪些内容必须保留、哪些可以调整。';
     content[3][0]='从创作到后期，<br>善用工具，让想法落地。';
   }
-  function relatedAvailable(){return !(integrated&&active===1);}
+  function relatedAvailable(){return !integrated||active===0||active===2;}
   function element(tag, parent, attributes = {}) {
     const node = document.createElementNS(NS, tag);
     Object.entries(attributes).forEach(([key, value]) => node.setAttribute(key, value));
@@ -308,7 +308,7 @@
   reduced.addEventListener('change', () => { pointer = offset = aim = aimOffset = { x: 0, y: 0 }; if (transition && reduced.matches) { progress = destination; finish(); } render(); });
   close.addEventListener('click', () => animateTo(0));
   document.addEventListener('keydown', event => { if (event.key === 'Escape' && progress === 1 && !transition) animateTo(0); });
-  related.addEventListener('click', () => { feedback.textContent = integrated?'':'作品链接将在正式接入时启用'; related.setAttribute('aria-pressed', 'true'); root.dispatchEvent(new CustomEvent('about:related-works', { bubbles: true, detail: { module: names[active].toLowerCase(), index: active } })); });
+  related.addEventListener('click', () => { if(!relatedAvailable()||transition||progress!==1)return; feedback.textContent = integrated?'':'作品链接将在正式接入时启用'; related.setAttribute('aria-pressed', 'true'); root.dispatchEvent(new CustomEvent('about:related-works', { bubbles: true, detail: { module: names[active].toLowerCase(), index: active } })); });
   window.PortfolioAbout=Object.freeze({setActive(value){
     value=!!value;if(value===chapterVisible)return;
     if(!value){inactiveAt=performance.now();cancelAnimationFrame(raf);raf=0;last=0;}
