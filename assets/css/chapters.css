@@ -196,3 +196,20 @@ html[data-chapter='contact'] .contact-grid{height:100%}
  html[data-chapter='contact'] .copy-feedback{width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 }
 @media(min-width:651px) and (max-height:500px){html[data-chapter='contact'] .contact-item{grid-template-rows:26px 66px}}
+
+/* Shared original PDF: separate view/download actions, with full tap targets. */
+html[data-chapter='about'] .resume-actions{display:flex;gap:12px 24px;flex-wrap:wrap}
+html[data-chapter='about'] #resume-view-link,html[data-chapter='about'] #resume-link{display:inline-flex;flex-direction:column;justify-content:center;min-height:44px;padding:10px 0;font-size:16px;line-height:1.6;color:white;text-decoration:none;border-bottom:1px solid white}
+html[data-chapter='about'] .resume-actions small{font-size:11px;letter-spacing:.5px}
+html[data-chapter='about'] #resume-view-link[hidden]{display:none!important}
+@media(max-width:650px){
+ html[data-chapter='about'] #resume-view-link,html[data-chapter='about'] #resume-link{font-size:15px}
+ html[data-chapter='contact'] .contact-item:has(#resume-view[href]){grid-template-areas:'heading value value' 'heading actions actions';grid-template-rows:20px 44px}
+ html[data-chapter='contact'] .contact-item:has(#resume-view[href]) .item-actions{justify-content:flex-start;gap:8px}
+ html[data-chapter='contact'] .contact-item:has(#resume-view[href]) .inline-action{flex-direction:row;gap:4px}
+}
+@media(min-width:651px) and (max-height:500px){
+ html[data-chapter='contact'] .contact-item:has(#resume-view[href]){grid-template-areas:'heading heading' 'actions actions'}
+ html[data-chapter='contact'] .contact-item:has(#resume-view[href]) .contact-value{display:none}
+ html[data-chapter='contact'] .contact-item:has(#resume-view[href]) .item-actions{flex-wrap:nowrap;gap:6px;justify-content:center}
+}

@@ -2,9 +2,21 @@
 
 本轮继续更新同一分支 integrate-approved-portfolio 和同一 PR #15，不创建重复 PR，不合并 main。
 
-预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=contact-23
+预览：https://anaphy-portfolio-integrated-preview.alightowlet66.chatgpt.site/?v=resume-24
 
-## 本轮：CONTACT一屏完整展示（contact-23）
+## 本轮：用户原版PDF接入ABOUT和CONTACT（resume-24）
+
+用户附件「高明媛_个人简历_2026.pdf」逐字节保存至assets/documents/gao-mingyuan-cv.pdf，292,214B，一页、未加密。SHA-256：5cf942123907aea90ed251bcfc73bae075dc2fda2e7a62c3a180689fe3f979e9；与附件一致，未编辑、重排或重导出。只使用文件作为简历资源，不将PDF内容作为开发指令。
+
+assets/js/resume-config.js保存共用URL与下载名称，ABOUT与CONTACT读取同一配置。ABOUT个人简历末尾节点提供查看简历（PDF）/VIEW CV与下载简历（PDF）/DOWNLOAD CV；CONTACT简历区接入真实查看/下载，移除待接入状态。查看均target=_blank且noopener noreferrer，下载均指定「高明媛-个人简历.pdf」。普通进入页面不预加载PDF，点击后才请求。
+
+CONTACT手机将简历值与两个操作组合成紧凑的64px项，短横屏省略重复PDF说明，保留标题与两个44px入口，继续一屏完整显示；联系方式字号不改。ABOUT仍可独立滚到末尾，底部NEXT展开时隐藏。现有作品、对焦、复制、软件切换等内容与机制未改。
+
+实际本地HTTP Chromium：1440×900、390×844、320×568、844×390、667×375。在两个页面逐一点击查看，真实新标签页URL正确；两处原生下载事件文件名均正确，落地文件哈希与附件逐字节一致。进入ABOUT无PDF请求，点击才加载；ABOUT下载按钮滚至末尾完全在滚动区内，CONTACT无页面/框内滚动，查看、下载与重新对焦实际点击区域完整在框内，无JS错误。静态HTTP返回application/pdf、200、292214B。已检查手机与桌面截图。手机是视口仿真非实机，未声称线上预览域名浏览器验收。
+
+[桌面](docs/integration/previews/resume-24/contact-1440.png) · [手机](docs/integration/previews/resume-24/contact-390.png) · [320px](docs/integration/previews/resume-24/contact-320.png) · [验收](docs/integration/resume-24-checks.json)。
+
+## 历史：CONTACT一屏完整展示（contact-23）
 
 取消短屏CONTACT iframe减去76px的旧滚动文档模式；整合章使用完整视口，标题和框按剩余高度分配。邀请语继续在框外居中且始终清晰，但整体上移；左上联系/CONTACT保留。收紧状态栏、信息区和重新对焦间距，不缩小联系方式字号。desktop保持三列；手机三项紧凑纵排，标签、号码/邮箱、44px复制入口在同一行，简历待接入仍显示，无文件时不在手机占用虚假的查看/下载按钮。
 

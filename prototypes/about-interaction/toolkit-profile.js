@@ -50,7 +50,7 @@ window.createAboutAdditions = ({ root, svg, copy, request, reduced }) => {
       <div class="profile-entry"><p class="profile-entry-title">动画学术趴（B 站）｜文案</p><p>独立完成动画评论视频的资料整理、内容分析与文案撰写。写稿时会标注适配的画面、集数和时间点，也参与预成片审片，就内容节奏、画面衔接及视听内容与文案的匹配提出修改建议。</p></div>
     </section>
     <section><h3 class="profile-group-title"><span class="profile-group-zh">创作兴趣</span><span class="profile-group-en" lang="en">INTERESTS</span></h3><p>关注影像叙事、动画与游戏文化，尤其喜欢观察作品怎样通过画面和节奏塑造人物。</p></section>
-    <section><h3 class="profile-group-title"><span class="profile-group-zh">个人简历</span><span class="profile-group-en" lang="en">RESUME</span></h3><a id="resume-link" hidden download="高明媛-个人简历.pdf">下载简历（PDF） ↓</a></section>
+    <section><h3 class="profile-group-title"><span class="profile-group-zh">个人简历</span><span class="profile-group-en" lang="en">RESUME</span></h3><div class="resume-actions"><a id="resume-view-link" hidden target="_blank" rel="noopener noreferrer">查看简历（PDF）<small lang="en">VIEW CV</small></a><a id="resume-link" hidden download="高明媛-个人简历.pdf">下载简历（PDF） ↓<small lang="en">DOWNLOAD CV</small></a></div></section>
   </div>` : `<div class="profile-track">
     <section><h3>EDUCATION <span>/ 教育背景</span></h3><p>东西大学（동서대학교）<br>影像内容学科<br>艺术学硕士</p></section>
     <section><h3>EXPERIENCE <span>/ 项目经历</span></h3><p class="profile-placeholder">项目经历待补充</p><p class="profile-note">保留可编辑区域，后续填写真实项目。</p></section>
@@ -67,13 +67,14 @@ window.createAboutAdditions = ({ root, svg, copy, request, reduced }) => {
     setResume(value) {
       const link = profile.querySelector('#resume-link'), status = profile.querySelector('#resume-status');
       if(!link)return;
-      const integrated=!!root.dataset.chapterHeading;
-      if (!value) { link.removeAttribute('href'); link.setAttribute('aria-disabled','true');if(integrated)link.hidden=true;if(status)status.textContent='简历文件待接入';request();return; }
+      const integrated=!!root.dataset.chapterHeading,view=profile.querySelector('#resume-view-link');
+      if (!value) { link.removeAttribute('href'); link.setAttribute('aria-disabled','true');if(integrated)link.hidden=true;if(view){view.hidden=true;view.removeAttribute('href');}if(status)status.textContent='简历文件待接入';request();return; }
       const url = new URL(value, document.baseURI);
       if (!['https:','http:'].includes(url.protocol) && !(url.protocol === 'file:' && location.protocol === 'file:')) throw new TypeError('简历仅支持真实文件路径或 HTTP(S) 链接');
-      link.href = url.href; link.removeAttribute('aria-disabled');if(integrated){link.download='高明媛-个人简历.pdf';link.hidden=false;}if(status)status.textContent = '简历已接入';request();
+      link.href = url.href; link.removeAttribute('aria-disabled');if(integrated){link.download=window.PORTFOLIO_RESUME?.downloadName||'高明媛-个人简历.pdf';link.hidden=false;if(view){view.href=url.href;view.hidden=false;}}if(status)status.textContent = '简历已接入';request();
     }
   });
+  if(root.dataset.chapterHeading&&window.PORTFOLIO_RESUME?.url)window.AboutPrototype.setResume(window.PORTFOLIO_RESUME.url);
   reduced.addEventListener('change', () => {
     if (reduced.matches) { cancelDescription(); if (mounted?.index === 3) detail.textContent = tools[selected][1]; }
   });

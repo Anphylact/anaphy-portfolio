@@ -96,7 +96,7 @@
     if(!['https:','http:'].includes(url.protocol)&&!(url.protocol==='file:'&&location.protocol==='file:'))throw new TypeError('文件只支持 HTTP(S) 或本地路径');return url.href;
   }
   function link(element,url,{download=false}={}) {
-    if(url){element.href=url;element.removeAttribute('aria-disabled');if(download){element.setAttribute('download','');element.removeAttribute('target');element.removeAttribute('rel');}else{element.target='_blank';element.rel='noopener noreferrer';}}
+    if(url){element.href=url;element.removeAttribute('aria-disabled');if(download){element.setAttribute('download',window.PORTFOLIO_RESUME?.downloadName||'高明媛-个人简历.pdf');element.removeAttribute('target');element.removeAttribute('rel');}else{element.target='_blank';element.rel='noopener noreferrer';}}
     else{for(const attr of ['href','target','rel','download'])element.removeAttribute(attr);element.setAttribute('aria-disabled','true');}
   }
   function configure(next={}) {
