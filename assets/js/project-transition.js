@@ -165,7 +165,7 @@
         }
         document.title = frame.contentDocument.title;
         build(); await drive(true);
-      } catch (e) { if (version === operation) { ++motion; cleanup(); error(); } }
+      } catch (e) { if (version === operation) { ++motion; cleanup(); error(e); } }
     }
     async function close(after = () => {}) {
       if (!active()) { after(); return; }

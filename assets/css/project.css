@@ -43,3 +43,14 @@ video[hidden],.placeholder[hidden],.project-poster[hidden],.play-video[hidden]{d
 
 .project-award{margin-top:22px;font-size:15px;line-height:1.8;overflow-wrap:anywhere}
 .project-award[hidden]{display:none}.project-award p{margin:0}.project-award .award-label{font-size:14px;opacity:.7;margin-bottom:6px}
+
+/* Compact mobile top spacing; long biographies and awards still scroll naturally. */
+@media(max-width:650px){
+ header{min-height:104px}
+ .project-content{min-height:calc(100svh - 104px);padding-top:16px}
+ h1{margin-bottom:12px}
+ .project-role{margin-bottom:16px}
+ .project-award{margin-top:16px}
+ main{gap:20px}
+ .project-navigation{margin-top:20px}
+}

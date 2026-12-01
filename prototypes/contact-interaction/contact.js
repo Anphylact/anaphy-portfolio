@@ -150,7 +150,7 @@
     const w=frame.clientWidth,h=frame.clientHeight,mobile=innerWidth<=650;
     if(document.documentElement.dataset.chapter==='contact'){
       const landscape=!mobile&&innerHeight<=500;
-      Object.assign(panel.style,{left:`${mobile?4:w*.08}px`,top:`${mobile?(innerHeight<=700?54:76):landscape?64:78}px`,width:`${mobile?w-8:w*.84}px`,height:`${Math.max(0,h-(mobile?(innerHeight<=700?108:132):landscape?108:142))}px`});
+      Object.assign(panel.style,{left:`${mobile?4:w*.08}px`,top:`${mobile?36:landscape?64:78}px`,width:`${mobile?w-8:w*.84}px`,height:`${Math.max(0,h-(mobile?110:landscape?108:142))}px`});
     }else Object.assign(panel.style,{left:`${mobile?16:w*.08}px`,top:'100px',width:`${mobile?w-32:w*.84}px`,height:`${h-182}px`});
   }
   window.addEventListener('resize',layout);layout();render();

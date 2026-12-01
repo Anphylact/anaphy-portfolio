@@ -244,3 +244,28 @@ html[data-chapter='about'] #resume-view-link[hidden]{display:none!important}
  html[data-chapter='contact'] .contact-item h2 span{line-height:20px}
  html[data-chapter='contact'] .copy-value{min-height:20px;line-height:20px}
 }
+
+/* Mobile spacing pass: separate the carousel's title and controls without changing its geometry. */
+@media(max-width:650px){
+ html[data-chapter='works'] #app{padding-bottom:124px}
+ html[data-chapter='works'] .current-project-title{position:relative;top:-12px}
+ html[data-chapter='works'] .controls{position:relative;top:12px}
+ html[data-chapter='contact'] main{padding-top:164px}
+ html[data-chapter='contact'] .contact-shell[data-state='focused'] .focus-message{display:none}
+ html[data-chapter='contact'] .contact-shell[data-state='focused'] .camera-left{visibility:hidden}
+ html[data-chapter='contact'] .contact-shell[data-state='focused'] .camera-right{left:0;right:0;top:12px;text-align:center}
+ html[data-chapter='contact'] .contact-grid{grid-template-rows:none;grid-auto-rows:max-content;gap:12px;align-content:center}
+ html[data-chapter='contact'] .contact-item,html[data-chapter='contact'] .contact-item:has(#resume-view[href]){grid-template-rows:auto auto auto;row-gap:2px}
+ html[data-chapter='contact'] .copy-value{min-height:24px;line-height:20px}
+ html[data-chapter='contact'] .contact-value{align-self:center}
+ html[data-chapter='contact'] .frame-controls{bottom:12px}
+}
+@media(max-width:650px) and (max-height:700px){
+ html[data-chapter='works'] #app{padding-bottom:100px}
+ html[data-chapter='contact'] main{padding-top:76px}
+ html[data-chapter='contact'] .contact-grid{gap:4px}
+ html[data-chapter='contact'] .contact-item,html[data-chapter='contact'] .contact-item:has(#resume-view[href]){row-gap:0}
+ html[data-chapter='contact'] .copy-value{min-height:20px}
+}
+@media(max-width:650px) and (max-height:620px){html[data-chapter='works'] #app{padding-bottom:152px}}
+@media(max-width:650px){html[data-chapter='works'] .controls{left:auto;right:auto}}
