@@ -45,7 +45,7 @@
     if(panel.inert===focused)panel.inert=!focused;
     if(trigger.disabled!==(focused||!!animation))trigger.disabled=focused||!!animation;
     text($('camera-state'),({focused:'FOCUSED / 已对焦',standby:'STANDBY / 待机',defocusing:'STANDBY / 待机',focusing:'FOCUSING / 对焦中',locked:'LOCKED / 已锁定',shutter:'CAPTURE / 拍摄'})[state]);
-    const message=focused?["IN FOCUS. LET'S CONNECT.",'已对焦，期待与你联系。']:!animation||goal===0?['OUT OF FOCUS','尚未对焦']:state==='locked'?['FOCUS LOCKED','焦点已锁定']:state==='shutter'?['CAPTURING...','正在拍摄…']:['FOCUSING...','正在对焦…'];
+    const message=focused?[innerWidth<=650&&innerHeight<=700?'IN FOCUS':"IN FOCUS. LET'S CONNECT.",'已对焦，期待与你联系。']:!animation||goal===0?['OUT OF FOCUS','尚未对焦']:state==='locked'?['FOCUS LOCKED','焦点已锁定']:state==='shutter'?['CAPTURING...','正在拍摄…']:['FOCUSING...','正在对焦…'];
     if($('focus-en').textContent!==message[0])$('focus-en').textContent=message[0];
     if($('focus-zh').textContent!==message[1])$('focus-zh').textContent=message[1];
     text(control.children[0],focused?'REFOCUS':'CLICK TO FOCUS');
@@ -150,7 +150,7 @@
     const w=frame.clientWidth,h=frame.clientHeight,mobile=innerWidth<=650;
     if(document.documentElement.dataset.chapter==='contact'){
       const landscape=!mobile&&innerHeight<=500;
-      Object.assign(panel.style,{left:`${mobile?4:w*.08}px`,top:`${mobile?76:landscape?64:78}px`,width:`${mobile?w-8:w*.84}px`,height:`${Math.max(0,h-(mobile?132:landscape?108:142))}px`});
+      Object.assign(panel.style,{left:`${mobile?4:w*.08}px`,top:`${mobile?36:landscape?64:78}px`,width:`${mobile?w-8:w*.84}px`,height:`${Math.max(0,h-(mobile?110:landscape?108:142))}px`});
     }else Object.assign(panel.style,{left:`${mobile?16:w*.08}px`,top:'100px',width:`${mobile?w-32:w*.84}px`,height:`${h-182}px`});
   }
   window.addEventListener('resize',layout);layout();render();

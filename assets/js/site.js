@@ -115,11 +115,11 @@
     const status=document.createElement('p');status.id='site-status';status.setAttribute('role','status');status.setAttribute('aria-live','polite');
     document.body.append(chrome,status);
     const detail=window.PortfolioProjectTransition.create({base,root,works:()=>slots[1].frame,
-      prepare:async id=>{cancel();current=1;normalize();const ready=await load(1,id);if(!ready)throw Error('works unavailable');chromeState();activate();},
+      prepare:async id=>{status.textContent='';delete status.dataset.failure;cancel();current=1;normalize();const ready=await load(1,id);if(!ready)throw Error('works unavailable');chromeState();activate();},
       lock:()=>{slots.forEach(s=>s.frame.inert=true);chrome.inert=true;},
       unlock:()=>{chrome.inert=false;activate();},
       select:id=>{slots[1].selected=id;slots[1].frame.contentWindow?.PortfolioWorks?.select(id);},
-      error:()=>{status.textContent='作品详情未能加载，请重新选择 / Unable to load project, please try again';route(true);}
+      error:error=>{status.dataset.failure=error?.message||'unknown';status.textContent='作品详情未能加载，请重新选择 / Unable to load project, please try again';route(true);}
     });
     const height=()=>viewport.clientHeight;
     const transform=y=>`translate3d(0,${y}px,0)`;

@@ -1,0 +1,931 @@
+{
+  "browser": "Local HTTP Chromium; touch/viewport and iPhone WeChat UA emulation only. WebKit is not installed; no physical iPhone or WeChat validation.",
+  "baseline": [
+    {
+      "width": 1440,
+      "height": 900,
+      "fit": 0.6136792498538188,
+      "scene": {
+        "x": 64.796875,
+        "y": 282.28125,
+        "width": 1215.203125,
+        "height": 449.71875
+      }
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "fit": 0.5607619442430071,
+      "scene": {
+        "x": 24,
+        "y": 288.59375,
+        "width": 326,
+        "height": 359.40625
+      }
+    }
+  ],
+  "runs": [
+    {
+      "width": 1440,
+      "height": 900,
+      "contact": {
+        "height": 900,
+        "docHeight": 900,
+        "gridHeight": 374,
+        "gridScroll": 374,
+        "frame": {
+          "x": 64.796875,
+          "y": 275.734375,
+          "width": 1215.203125,
+          "height": 532.265625,
+          "top": 275.734375,
+          "right": 1280,
+          "bottom": 808,
+          "left": 64.796875
+        },
+        "items": [
+          {
+            "rect": {
+              "x": 185.984375,
+              "y": 456.390625,
+              "width": 308.1875,
+              "height": 184.6875,
+              "top": 456.390625,
+              "right": 494.171875,
+              "bottom": 641.078125,
+              "left": 185.984375
+            },
+            "title": {
+              "x": 185.984375,
+              "y": 456.390625,
+              "width": 308.1875,
+              "height": 48.6875,
+              "top": 456.390625,
+              "right": 494.171875,
+              "bottom": 505.078125,
+              "left": 185.984375
+            },
+            "value": {
+              "x": 185.984375,
+              "y": 529.078125,
+              "width": 308.1875,
+              "height": 44,
+              "top": 529.078125,
+              "right": 494.171875,
+              "bottom": 573.078125,
+              "left": 185.984375
+            },
+            "actions": {
+              "x": 185.984375,
+              "y": 597.078125,
+              "width": 308.1875,
+              "height": 44,
+              "top": 597.078125,
+              "right": 494.171875,
+              "bottom": 641.078125,
+              "left": 185.984375
+            }
+          },
+          {
+            "rect": {
+              "x": 518.171875,
+              "y": 456.390625,
+              "width": 308.203125,
+              "height": 184.6875,
+              "top": 456.390625,
+              "right": 826.375,
+              "bottom": 641.078125,
+              "left": 518.171875
+            },
+            "title": {
+              "x": 518.171875,
+              "y": 456.390625,
+              "width": 308.203125,
+              "height": 48.6875,
+              "top": 456.390625,
+              "right": 826.375,
+              "bottom": 505.078125,
+              "left": 518.171875
+            },
+            "value": {
+              "x": 518.171875,
+              "y": 518.578125,
+              "width": 308.203125,
+              "height": 65,
+              "top": 518.578125,
+              "right": 826.375,
+              "bottom": 583.578125,
+              "left": 518.171875
+            },
+            "actions": {
+              "x": 518.171875,
+              "y": 597.078125,
+              "width": 308.203125,
+              "height": 44,
+              "top": 597.078125,
+              "right": 826.375,
+              "bottom": 641.078125,
+              "left": 518.171875
+            }
+          },
+          {
+            "rect": {
+              "x": 850.375,
+              "y": 456.390625,
+              "width": 308.1875,
+              "height": 184.6875,
+              "top": 456.390625,
+              "right": 1158.5625,
+              "bottom": 641.078125,
+              "left": 850.375
+            },
+            "title": {
+              "x": 850.375,
+              "y": 456.390625,
+              "width": 308.1875,
+              "height": 48.6875,
+              "top": 456.390625,
+              "right": 1158.5625,
+              "bottom": 505.078125,
+              "left": 850.375
+            },
+            "value": {
+              "x": 850.375,
+              "y": 539.078125,
+              "width": 308.1875,
+              "height": 24,
+              "top": 539.078125,
+              "right": 1158.5625,
+              "bottom": 563.078125,
+              "left": 850.375
+            },
+            "actions": {
+              "x": 850.375,
+              "y": 597.078125,
+              "width": 308.1875,
+              "height": 44,
+              "top": 597.078125,
+              "right": 1158.5625,
+              "bottom": 641.078125,
+              "left": 850.375
+            }
+          }
+        ],
+        "capture": {
+          "x": 613.171875,
+          "y": 750.609375,
+          "width": 118.453125,
+          "height": 49.390625,
+          "top": 750.609375,
+          "right": 731.625,
+          "bottom": 800,
+          "left": 613.171875
+        }
+      },
+      "works": {
+        "fit": 0.6136792498538188,
+        "scene": {
+          "x": 64.796875,
+          "y": 282.28125,
+          "width": 1215.203125,
+          "height": 449.71875
+        },
+        "controls": {
+          "x": 610,
+          "y": 752,
+          "width": 220,
+          "height": 44
+        }
+      },
+      "player": true,
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "contact": {
+        "height": 844,
+        "docHeight": 844,
+        "gridHeight": 368,
+        "gridScroll": 368,
+        "frame": {
+          "x": 24,
+          "y": 251.984375,
+          "width": 326,
+          "height": 500.015625,
+          "top": 251.984375,
+          "right": 350,
+          "bottom": 752,
+          "left": 24
+        },
+        "items": [
+          {
+            "rect": {
+              "x": 28,
+              "y": 339.984375,
+              "width": 318,
+              "height": 112,
+              "top": 339.984375,
+              "right": 346,
+              "bottom": 451.984375,
+              "left": 28
+            },
+            "title": {
+              "x": 134.734375,
+              "y": 340.734375,
+              "width": 104.53125,
+              "height": 22.5,
+              "top": 340.734375,
+              "right": 239.265625,
+              "bottom": 363.234375,
+              "left": 134.734375
+            },
+            "value": {
+              "x": 28,
+              "y": 363.984375,
+              "width": 318,
+              "height": 44,
+              "top": 363.984375,
+              "right": 346,
+              "bottom": 407.984375,
+              "left": 28
+            },
+            "actions": {
+              "x": 153.609375,
+              "y": 407.984375,
+              "width": 66.78125,
+              "height": 44,
+              "top": 407.984375,
+              "right": 220.390625,
+              "bottom": 451.984375,
+              "left": 153.609375
+            }
+          },
+          {
+            "rect": {
+              "x": 28,
+              "y": 455.984375,
+              "width": 318,
+              "height": 112,
+              "top": 455.984375,
+              "right": 346,
+              "bottom": 567.984375,
+              "left": 28
+            },
+            "title": {
+              "x": 142.46875,
+              "y": 456.734375,
+              "width": 89.0625,
+              "height": 22.5,
+              "top": 456.734375,
+              "right": 231.53125,
+              "bottom": 479.234375,
+              "left": 142.46875
+            },
+            "value": {
+              "x": 28,
+              "y": 479.984375,
+              "width": 318,
+              "height": 44,
+              "top": 479.984375,
+              "right": 346,
+              "bottom": 523.984375,
+              "left": 28
+            },
+            "actions": {
+              "x": 153.609375,
+              "y": 523.984375,
+              "width": 66.78125,
+              "height": 44,
+              "top": 523.984375,
+              "right": 220.390625,
+              "bottom": 567.984375,
+              "left": 153.609375
+            }
+          },
+          {
+            "rect": {
+              "x": 28,
+              "y": 571.984375,
+              "width": 318,
+              "height": 112,
+              "top": 571.984375,
+              "right": 346,
+              "bottom": 683.984375,
+              "left": 28
+            },
+            "title": {
+              "x": 127.359375,
+              "y": 572.734375,
+              "width": 119.28125,
+              "height": 22.5,
+              "top": 572.734375,
+              "right": 246.640625,
+              "bottom": 595.234375,
+              "left": 127.359375
+            },
+            "value": {
+              "x": 28,
+              "y": 607.984375,
+              "width": 318,
+              "height": 20,
+              "top": 607.984375,
+              "right": 346,
+              "bottom": 627.984375,
+              "left": 28
+            },
+            "actions": {
+              "x": 116.8125,
+              "y": 639.984375,
+              "width": 140.375,
+              "height": 44,
+              "top": 639.984375,
+              "right": 257.1875,
+              "bottom": 683.984375,
+              "left": 116.8125
+            }
+          }
+        ],
+        "capture": {
+          "x": 134.4375,
+          "y": 697.5,
+          "width": 105.125,
+          "height": 46.5,
+          "top": 697.5,
+          "right": 239.5625,
+          "bottom": 744,
+          "left": 134.4375
+        }
+      },
+      "works": {
+        "fit": 0.7850667219402099,
+        "scene": {
+          "x": 24,
+          "y": 350.453125,
+          "width": 326,
+          "height": 185.671875
+        },
+        "controls": {
+          "x": 77,
+          "y": 544.125,
+          "width": 220,
+          "height": 44
+        }
+      },
+      "player": true,
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 667,
+      "contact": {
+        "height": 667,
+        "docHeight": 667,
+        "gridHeight": 362,
+        "gridScroll": 362,
+        "frame": {
+          "x": 24,
+          "y": 133.09375,
+          "width": 311,
+          "height": 469.90625,
+          "top": 133.09375,
+          "right": 335,
+          "bottom": 603,
+          "left": 24
+        },
+        "items": [
+          {
+            "rect": {
+              "x": 28,
+              "y": 238.09375,
+              "width": 303,
+              "height": 84,
+              "top": 238.09375,
+              "right": 331,
+              "bottom": 322.09375,
+              "left": 28
+            },
+            "title": {
+              "x": 127.234375,
+              "y": 237.59375,
+              "width": 104.53125,
+              "height": 21,
+              "top": 237.59375,
+              "right": 231.765625,
+              "bottom": 258.59375,
+              "left": 127.234375
+            },
+            "value": {
+              "x": 28,
+              "y": 258.09375,
+              "width": 303,
+              "height": 20,
+              "top": 258.09375,
+              "right": 331,
+              "bottom": 278.09375,
+              "left": 28
+            },
+            "actions": {
+              "x": 146.109375,
+              "y": 278.09375,
+              "width": 66.78125,
+              "height": 44,
+              "top": 278.09375,
+              "right": 212.890625,
+              "bottom": 322.09375,
+              "left": 146.109375
+            }
+          },
+          {
+            "rect": {
+              "x": 28,
+              "y": 326.09375,
+              "width": 303,
+              "height": 84,
+              "top": 326.09375,
+              "right": 331,
+              "bottom": 410.09375,
+              "left": 28
+            },
+            "title": {
+              "x": 134.96875,
+              "y": 325.59375,
+              "width": 89.0625,
+              "height": 21,
+              "top": 325.59375,
+              "right": 224.03125,
+              "bottom": 346.59375,
+              "left": 134.96875
+            },
+            "value": {
+              "x": 28,
+              "y": 345.59375,
+              "width": 303,
+              "height": 21,
+              "top": 345.59375,
+              "right": 331,
+              "bottom": 366.59375,
+              "left": 28
+            },
+            "actions": {
+              "x": 146.109375,
+              "y": 366.09375,
+              "width": 66.78125,
+              "height": 44,
+              "top": 366.09375,
+              "right": 212.890625,
+              "bottom": 410.09375,
+              "left": 146.109375
+            }
+          },
+          {
+            "rect": {
+              "x": 28,
+              "y": 414.09375,
+              "width": 303,
+              "height": 84,
+              "top": 414.09375,
+              "right": 331,
+              "bottom": 498.09375,
+              "left": 28
+            },
+            "title": {
+              "x": 119.859375,
+              "y": 413.59375,
+              "width": 119.28125,
+              "height": 21,
+              "top": 413.59375,
+              "right": 239.140625,
+              "bottom": 434.59375,
+              "left": 119.859375
+            },
+            "value": {
+              "x": 28,
+              "y": 434.09375,
+              "width": 303,
+              "height": 20,
+              "top": 434.09375,
+              "right": 331,
+              "bottom": 454.09375,
+              "left": 28
+            },
+            "actions": {
+              "x": 109.3125,
+              "y": 454.09375,
+              "width": 140.375,
+              "height": 44,
+              "top": 454.09375,
+              "right": 249.6875,
+              "bottom": 498.09375,
+              "left": 109.3125
+            }
+          }
+        ],
+        "capture": {
+          "x": 126.9375,
+          "y": 548.5,
+          "width": 105.125,
+          "height": 46.5,
+          "top": 548.5,
+          "right": 232.0625,
+          "bottom": 595,
+          "left": 126.9375
+        }
+      },
+      "works": {
+        "fit": 0.7850667219402099,
+        "scene": {
+          "x": 24,
+          "y": 287.796875,
+          "width": 311,
+          "height": 150
+        },
+        "controls": {
+          "x": 69.5,
+          "y": 445.796875,
+          "width": 220,
+          "height": 44
+        }
+      },
+      "player": true,
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "contact": {
+        "height": 568,
+        "docHeight": 568,
+        "gridHeight": 263,
+        "gridScroll": 263,
+        "frame": {
+          "x": 24,
+          "y": 133.09375,
+          "width": 256,
+          "height": 370.90625,
+          "top": 133.09375,
+          "right": 280,
+          "bottom": 504,
+          "left": 24
+        },
+        "items": [
+          {
+            "rect": {
+              "x": 28,
+              "y": 188.59375,
+              "width": 248,
+              "height": 84,
+              "top": 188.59375,
+              "right": 276,
+              "bottom": 272.59375,
+              "left": 28
+            },
+            "title": {
+              "x": 99.734375,
+              "y": 188.09375,
+              "width": 104.53125,
+              "height": 21,
+              "top": 188.09375,
+              "right": 204.265625,
+              "bottom": 209.09375,
+              "left": 99.734375
+            },
+            "value": {
+              "x": 28,
+              "y": 208.59375,
+              "width": 248,
+              "height": 20,
+              "top": 208.59375,
+              "right": 276,
+              "bottom": 228.59375,
+              "left": 28
+            },
+            "actions": {
+              "x": 118.609375,
+              "y": 228.59375,
+              "width": 66.78125,
+              "height": 44,
+              "top": 228.59375,
+              "right": 185.390625,
+              "bottom": 272.59375,
+              "left": 118.609375
+            }
+          },
+          {
+            "rect": {
+              "x": 28,
+              "y": 276.59375,
+              "width": 248,
+              "height": 84,
+              "top": 276.59375,
+              "right": 276,
+              "bottom": 360.59375,
+              "left": 28
+            },
+            "title": {
+              "x": 107.46875,
+              "y": 276.09375,
+              "width": 89.0625,
+              "height": 21,
+              "top": 276.09375,
+              "right": 196.53125,
+              "bottom": 297.09375,
+              "left": 107.46875
+            },
+            "value": {
+              "x": 28,
+              "y": 296.09375,
+              "width": 248,
+              "height": 21,
+              "top": 296.09375,
+              "right": 276,
+              "bottom": 317.09375,
+              "left": 28
+            },
+            "actions": {
+              "x": 118.609375,
+              "y": 316.59375,
+              "width": 66.78125,
+              "height": 44,
+              "top": 316.59375,
+              "right": 185.390625,
+              "bottom": 360.59375,
+              "left": 118.609375
+            }
+          },
+          {
+            "rect": {
+              "x": 28,
+              "y": 364.59375,
+              "width": 248,
+              "height": 84,
+              "top": 364.59375,
+              "right": 276,
+              "bottom": 448.59375,
+              "left": 28
+            },
+            "title": {
+              "x": 92.359375,
+              "y": 364.09375,
+              "width": 119.28125,
+              "height": 21,
+              "top": 364.09375,
+              "right": 211.640625,
+              "bottom": 385.09375,
+              "left": 92.359375
+            },
+            "value": {
+              "x": 28,
+              "y": 384.59375,
+              "width": 248,
+              "height": 20,
+              "top": 384.59375,
+              "right": 276,
+              "bottom": 404.59375,
+              "left": 28
+            },
+            "actions": {
+              "x": 81.8125,
+              "y": 404.59375,
+              "width": 140.375,
+              "height": 44,
+              "top": 404.59375,
+              "right": 222.1875,
+              "bottom": 448.59375,
+              "left": 81.8125
+            }
+          }
+        ],
+        "capture": {
+          "x": 99.4375,
+          "y": 449.5,
+          "width": 105.125,
+          "height": 46.5,
+          "top": 449.5,
+          "right": 204.5625,
+          "bottom": 496,
+          "left": 99.4375
+        }
+      },
+      "works": {
+        "fit": 0.7850667219402097,
+        "scene": {
+          "x": 24,
+          "y": 238.296875,
+          "width": 256,
+          "height": 150
+        },
+        "controls": {
+          "x": 42,
+          "y": 396.296875,
+          "width": 220,
+          "height": 44
+        }
+      },
+      "player": true,
+      "errors": []
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "contact": {
+        "height": 932,
+        "docHeight": 932,
+        "gridHeight": 456,
+        "gridScroll": 456,
+        "frame": {
+          "x": 24,
+          "y": 251.984375,
+          "width": 366,
+          "height": 588.015625,
+          "top": 251.984375,
+          "right": 390,
+          "bottom": 840,
+          "left": 24
+        },
+        "items": [
+          {
+            "rect": {
+              "x": 28,
+              "y": 383.984375,
+              "width": 358,
+              "height": 112,
+              "top": 383.984375,
+              "right": 386,
+              "bottom": 495.984375,
+              "left": 28
+            },
+            "title": {
+              "x": 154.734375,
+              "y": 384.734375,
+              "width": 104.53125,
+              "height": 22.5,
+              "top": 384.734375,
+              "right": 259.265625,
+              "bottom": 407.234375,
+              "left": 154.734375
+            },
+            "value": {
+              "x": 28,
+              "y": 407.984375,
+              "width": 358,
+              "height": 44,
+              "top": 407.984375,
+              "right": 386,
+              "bottom": 451.984375,
+              "left": 28
+            },
+            "actions": {
+              "x": 173.609375,
+              "y": 451.984375,
+              "width": 66.78125,
+              "height": 44,
+              "top": 451.984375,
+              "right": 240.390625,
+              "bottom": 495.984375,
+              "left": 173.609375
+            }
+          },
+          {
+            "rect": {
+              "x": 28,
+              "y": 499.984375,
+              "width": 358,
+              "height": 112,
+              "top": 499.984375,
+              "right": 386,
+              "bottom": 611.984375,
+              "left": 28
+            },
+            "title": {
+              "x": 162.46875,
+              "y": 500.734375,
+              "width": 89.0625,
+              "height": 22.5,
+              "top": 500.734375,
+              "right": 251.53125,
+              "bottom": 523.234375,
+              "left": 162.46875
+            },
+            "value": {
+              "x": 28,
+              "y": 523.984375,
+              "width": 358,
+              "height": 44,
+              "top": 523.984375,
+              "right": 386,
+              "bottom": 567.984375,
+              "left": 28
+            },
+            "actions": {
+              "x": 173.609375,
+              "y": 567.984375,
+              "width": 66.78125,
+              "height": 44,
+              "top": 567.984375,
+              "right": 240.390625,
+              "bottom": 611.984375,
+              "left": 173.609375
+            }
+          },
+          {
+            "rect": {
+              "x": 28,
+              "y": 615.984375,
+              "width": 358,
+              "height": 112,
+              "top": 615.984375,
+              "right": 386,
+              "bottom": 727.984375,
+              "left": 28
+            },
+            "title": {
+              "x": 147.359375,
+              "y": 616.734375,
+              "width": 119.28125,
+              "height": 22.5,
+              "top": 616.734375,
+              "right": 266.640625,
+              "bottom": 639.234375,
+              "left": 147.359375
+            },
+            "value": {
+              "x": 28,
+              "y": 651.984375,
+              "width": 358,
+              "height": 20,
+              "top": 651.984375,
+              "right": 386,
+              "bottom": 671.984375,
+              "left": 28
+            },
+            "actions": {
+              "x": 136.8125,
+              "y": 683.984375,
+              "width": 140.375,
+              "height": 44,
+              "top": 683.984375,
+              "right": 277.1875,
+              "bottom": 727.984375,
+              "left": 136.8125
+            }
+          }
+        ],
+        "capture": {
+          "x": 154.4375,
+          "y": 785.5,
+          "width": 105.125,
+          "height": 46.5,
+          "top": 785.5,
+          "right": 259.5625,
+          "bottom": 832,
+          "left": 154.4375
+        }
+      },
+      "works": {
+        "fit": 0.7850667219402097,
+        "scene": {
+          "x": 24,
+          "y": 384.78125,
+          "width": 366,
+          "height": 205.03125
+        },
+        "controls": {
+          "x": 97,
+          "y": 597.8125,
+          "width": 220,
+          "height": 44
+        }
+      },
+      "player": true,
+      "errors": []
+    }
+  ],
+  "touch": [
+    {
+      "width": 375,
+      "height": 812,
+      "ua": "iPhone WeChat UA on Chromium; not real WebKit or WeChat",
+      "inline": true,
+      "nativeControls": false,
+      "tapDoesNotPause": true,
+      "touchSeek": true,
+      "resumeHidesImmediately": true,
+      "muted": false
+    },
+    {
+      "width": 844,
+      "height": 390,
+      "ua": "iPhone WeChat UA on Chromium; not real WebKit or WeChat",
+      "inline": true,
+      "nativeControls": false,
+      "tapDoesNotPause": true,
+      "touchSeek": true,
+      "resumeHidesImmediately": true,
+      "muted": false
+    }
+  ],
+  "desktop": "1440 WORKS fit and stage bounds exactly equal baseline; desktop native controls preserved",
+  "production": "No changes published to main or GitHub Pages",
+  "fullscreen": "390x844 Chromium touch: detail iframe fullscreen entry/exit, continued playback and X return passed; native iOS fallback not physically tested"
+}
