@@ -926,5 +926,6 @@
     }
   ],
   "desktop": "1440 WORKS fit and stage bounds exactly equal baseline; desktop native controls preserved",
-  "production": "No changes published to main or GitHub Pages"
+  "production": "No changes published to main or GitHub Pages",
+  "fullscreen": "390x844 Chromium touch: detail iframe fullscreen entry/exit, continued playback and X return passed; native iOS fallback not physically tested"
 }

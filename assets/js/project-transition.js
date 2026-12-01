@@ -111,7 +111,7 @@
     function ensureFrame(url) {
       if(frameReady)return frameReady;
       layer=document.createElement('section');layer.id='site-project-layer';layer.setAttribute('aria-label','作品详情 / Project details');layer.style.visibility='hidden';
-      frame=document.createElement('iframe');frame.name='portfolio-project';frame.title='作品详情 / Project details';frame.inert=true;layer.append(frame);document.body.append(layer);
+      frame=document.createElement('iframe');frame.allowFullscreen=true;frame.allow='fullscreen';frame.name='portfolio-project';frame.title='作品详情 / Project details';frame.inert=true;layer.append(frame);document.body.append(layer);
       frameReady=new Promise((resolve,reject)=>{
         const timer=setTimeout(()=>reject(Error('detail unavailable')),15000);
         cancelLoad=()=>{clearTimeout(timer);reject(Error('detail cancelled'));};

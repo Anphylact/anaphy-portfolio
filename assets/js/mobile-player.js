@@ -32,7 +32,7 @@
   const endSeek=()=>{scrubbing=false;update();autoHide();};
   seek.addEventListener('change',endSeek);seek.addEventListener('pointerup',event=>{if(scrubbing)scrubAt(event);endSeek();scrubRect=null;});seek.addEventListener('pointercancel',()=>{endSeek();scrubRect=null;});
   bar.addEventListener('focusin',()=>clearTimeout(timer));bar.addEventListener('focusout',autoHide);
-  full.addEventListener('click',async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else if(frame.requestFullscreen)await frame.requestFullscreen();else if(video.webkitEnterFullscreen)video.webkitEnterFullscreen();}catch{/* Inline playback remains available if the host refuses fullscreen. */}});
+  full.addEventListener('click',async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else if(document.fullscreenEnabled&&frame.requestFullscreen)await frame.requestFullscreen();else if(video.webkitEnterFullscreen)video.webkitEnterFullscreen();}catch{if(video.webkitEnterFullscreen){try{video.webkitEnterFullscreen();}catch{/* Inline playback remains available if the host refuses fullscreen. */}}}});
   video.addEventListener('play',()=>{if(mobile.matches){surface.hidden=false;hide();}update();});
   video.addEventListener('pause',()=>{if(video.hasAttribute('src'))show();update();});
   for(const event of ['timeupdate','loadedmetadata','durationchange','ended'])video.addEventListener(event,update);
