@@ -15,7 +15,7 @@
     generation++;
     video.pause();
     if (video.hasAttribute('src')) { video.removeAttribute('src'); video.load(); }
-    video.removeAttribute('poster'); video.hidden = true;
+    video.removeAttribute('poster'); video.hidden = true;window.MobileProjectPlayer?.reset();
   }
   function cancel() { animations.forEach(a => a.cancel()); animations = []; }
   function render(id) {
@@ -78,10 +78,11 @@
   poster.addEventListener('error',()=>{poster.hidden=true;placeholder.hidden=!!projects[index]?.video;});
   play.addEventListener('click',()=>{
     const project=projects[index];if(!project?.video||busy)return;
+    window.MobileProjectPlayer?.prepare();
     video.src=project.video;video.hidden=false;poster.hidden=true;placeholder.hidden=true;play.hidden=true;
     const playing=video.play();
-    // If play() is blocked, the visible native controls remain available.
-    playing?.catch(()=>{});
+    // A blocked play remains recoverable through native desktop or custom mobile controls.
+    playing?.catch(()=>window.MobileProjectPlayer?.show());
   });
   video.addEventListener('error',()=>{
     if(!video.hasAttribute('src'))return;

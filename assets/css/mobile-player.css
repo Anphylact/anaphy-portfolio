@@ -1,0 +1,10 @@
+.mobile-video-surface,.mobile-video-controls{display:none}
+@media(max-width:650px), (max-width:950px) and (pointer:coarse){
+ .mobile-video-surface{display:block;position:absolute;inset:0;z-index:3;width:100%;height:100%;padding:0;border:0;background:transparent;touch-action:manipulation;cursor:pointer}
+ .mobile-video-controls{position:absolute;inset:auto 0 0;z-index:4;display:flex;align-items:center;gap:4px;padding:0 4px;background:#00102ce8;color:white}
+ .mobile-video-controls button{flex:none;min-width:44px;min-height:44px;padding:0 4px;border:0;background:none;color:inherit;font:13px Arial,'Microsoft YaHei',sans-serif;touch-action:manipulation}
+ .mobile-video-controls input{min-width:0;width:100%;height:44px;margin:0;accent-color:white;touch-action:none}
+ .mobile-video-time{font:10px Arial,sans-serif;white-space:nowrap;font-variant-numeric:tabular-nums}
+ .mobile-video-controls button:focus-visible,.mobile-video-controls input:focus-visible,.mobile-video-surface:focus-visible{outline:1px dashed white;outline-offset:-2px}
+}
+.mobile-video-surface[hidden],.mobile-video-controls[hidden]{display:none!important}
